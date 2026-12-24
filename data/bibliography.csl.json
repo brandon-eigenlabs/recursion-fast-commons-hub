@@ -1,0 +1,63 @@
+[
+  {
+    "id": "kung1975",
+    "type": "article-journal",
+    "title": "On Finding the Maxima of a Set of Vectors",
+    "container-title": "Journal of the ACM",
+    "DOI": "10.1145/321906.321910",
+    "URL": "https://doi.org/10.1145/321906.321910",
+    "issued": {
+      "date-parts": [
+        [
+          1975,
+          10
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "H. T.",
+        "family": "Kung"
+      },
+      {
+        "given": "F.",
+        "family": "Luccio"
+      },
+      {
+        "given": "F. P.",
+        "family": "Preparata"
+      }
+    ],
+    "page": "469-476",
+    "volume": "22",
+    "issue": "4"
+  },
+  {
+    "id": "hoefler2015",
+    "type": "paper-conference",
+    "title": "Scientific benchmarking of parallel computing systems: twelve ways to tell the masses when reporting performance results",
+    "container-title": "Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+    "DOI": "10.1145/2807591.2807644",
+    "URL": "https://doi.org/10.1145/2807591.2807644",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          11,
+          15
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Torsten",
+        "family": "Hoefler"
+      },
+      {
+        "given": "Roberto",
+        "family": "Belli"
+      }
+    ],
+    "page": "1-12"
+  }
+]
