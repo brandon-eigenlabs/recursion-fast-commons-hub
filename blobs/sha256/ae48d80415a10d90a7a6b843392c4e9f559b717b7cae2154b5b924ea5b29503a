@@ -1,0 +1,561 @@
+{
+  "captured_at": "2026-12-24T22:25:25Z",
+  "challenge": "eigenlabs/recursion-fast",
+  "collection": "065976fbfd6db195f43e41d97fd2f79ced471be715a5cc55afd8f879d9f035d7",
+  "files": [
+    {
+      "content": "sha256:41bfefd653da347a2051bd353592b380d9f0d34e24345bdef3ffde219fdadb20",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "COMMONS.md",
+      "role": "contract",
+      "size": 9197,
+      "title": "Evidence for Recursion.fast · 001",
+      "type": "report"
+    },
+    {
+      "content": "sha256:f0a90504be0441d3dc8b46d70a4e1e5ae260ab9c1a06429adfebc4ce177c4169",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "README.md",
+      "role": "guide",
+      "size": 2730,
+      "title": "Recursion.fast · Edition 001",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:da715367ee1a2027450a8b374880181f96f0bc46d589fce7ac471e238fecd578",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/budget-frontier.md",
+      "role": "concept",
+      "size": 6118,
+      "title": "Choose a budget before choosing a winner",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f699138e0453b18e60f848e39e483b0c432b514d3ea1684e859a0168fa985a31",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "concepts/measurement-history.md",
+      "role": "concept",
+      "size": 3824,
+      "title": "When an old run has a new score",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f8d8738dee67a0a92d8ccfc03aa4e4ad31edda0b08cb1005a8995f9e167cc5ba",
+      "licence": "CC0-1.0",
+      "media_type": "application/x-bibtex",
+      "path": "data/bibliography.bib",
+      "role": "bibliography",
+      "size": 682,
+      "title": "bibliography.bib",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:4071f269fde7672fdb5bc280eb07e78963174a34ec6e6cd0f4e6f79f5bce9d03",
+      "licence": "CC0-1.0",
+      "media_type": "application/vnd.citationstyles.csl+json",
+      "path": "data/bibliography.csl.json",
+      "role": "bibliography",
+      "size": 1379,
+      "title": "bibliography.csl.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:738dcd4596d58ff32fe080f2707fa559b9f4998405d495d9afcedfc90f45f28c",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/bibliography.json",
+      "role": "bibliography",
+      "size": 2783,
+      "title": "bibliography.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:4429ef5b4517b9a00a45f2941c5f3b2268e52b247c538c3ab00ab81e5f00f36a",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/frontier.json",
+      "role": "frontier-data",
+      "size": 587809,
+      "title": "frontier.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:6b27fca5d786beab0066c7d2fad29ebaf40c6cb1d99506ee178833d7896512dc",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/leads.json",
+      "role": "leads-data",
+      "size": 4229,
+      "title": "leads.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:4a45df7dab9a72b39b4bd801b288713396898d4261ea140ad1057908956f5953",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/negatives.json",
+      "role": "leads-data",
+      "size": 8329,
+      "title": "negatives.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:ca9453c713bbc326aaf733695c8252a4caaa07751f414ee748d8170d120928b7",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/records.json",
+      "role": "frontier-data",
+      "size": 1651439,
+      "title": "records.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:3a8ee412c2fbb94c520af94e6499efe18f775018483f92589be33eb4c0ef8fee",
+      "licence": "CC0-1.0",
+      "media_type": "application/ld+json",
+      "path": "data/semantic-graph.jsonld",
+      "role": "semantic-graph",
+      "size": 62794,
+      "title": "eigenlabs/recursion-fast Semantic Graph (edition-001)",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:33394bc8889868de72bac06428be73e2a38adc5c68779e0210e3f176498e36a4",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/submission-credits.json",
+      "role": "lineage-data",
+      "size": 18193,
+      "title": "submission-credits.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:8febb15fe058cccebc8872f7f24c61b88eedf958e10feafb049b8e85121f8bc0",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/submissions.json",
+      "role": "lineage-data",
+      "size": 725426,
+      "title": "submissions.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:c942aa6716e21e16ef7103d0c923d75c21d017adb4dfc7d1f962e7ad872d328d",
+      "licence": "CC0-1.0",
+      "media_type": "application/json",
+      "path": "data/unaccepted.json",
+      "role": "lineage-data",
+      "size": 100126,
+      "title": "unaccepted.json",
+      "type": "dataset"
+    },
+    {
+      "content": "sha256:275ea88459312d9b2520bd56faf64fac2e2446322e5b257118487c54cb0747f1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/budget-gap.md",
+      "role": "lead",
+      "size": 1934,
+      "title": "Look for a faster final result at 50,981 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:6fa690db2e44802c55791fc511c84ce4c74e4916cd35cc10f542e3df2dd247ce",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/repeatability.md",
+      "role": "lead",
+      "size": 2267,
+      "title": "Separate a timing difference from a reproducible gain",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:840dfbe9ce1f89e58e43f8a00aff8633cde4406de7a2296df474284c63126ca3",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "leads/size-accounting.md",
+      "role": "lead",
+      "size": 1950,
+      "title": "Check that a results table charges the correct size",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:ebc323bfe96f5df883d1e1d5bce095d242d265921ceb41536f5ff8b4fcc366db",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/README.md",
+      "role": "guide",
+      "size": 2605,
+      "title": "What a run can rule out",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fb2c2f2ced7e5300665f81c056bc6796494d9c6794115134398c8eeb6f1f89b6",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/outcome-cancelled.md",
+      "role": "negative-result",
+      "size": 3120,
+      "title": "Cancelled runs",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:876cdf5651ffb847300a6d032d16ce90c794555fe478e245ad4faa6a99b35a69",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/outcome-failed-run.md",
+      "role": "negative-result",
+      "size": 9243,
+      "title": "The combined workflow step failed",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2ddb758f31a92365ca0a227c1039d711de539183f20439dfb3edb2d559a8429c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/outcome-failed-setup.md",
+      "role": "negative-result",
+      "size": 4936,
+      "title": "Setup stopped before measurement",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:4125d07e024138bfa78b72fa600aff0d959682712706e4caa75ea8033aa69724",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/outcome-failed-unknown.md",
+      "role": "negative-result",
+      "size": 1641,
+      "title": "No verified failure step",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1d343affc02f368da155ba310b4f67605e790f5c50b896f417238915c77039bb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/outcome-rejected-build.md",
+      "role": "negative-result",
+      "size": 6800,
+      "title": "Build or source checks",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:02770d9c59646867efc9e5ccf3acebe19e732b1d94b3cc4844e99290461801fb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/outcome-rejected-output.md",
+      "role": "negative-result",
+      "size": 2837,
+      "title": "Final output did not pass",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:276a50d3c27d60410a783094517599ebf9adeaec2f8ef28fa901d1a7539a1ad8",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/outcome-rejected-runtime.md",
+      "role": "negative-result",
+      "size": 9886,
+      "title": "A run stopped before scoring",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:28b26be04067fb1d60a7cf450ab0c9564b3520673fa8989b39e8e1f88226b005",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "negatives/tree-equality.md",
+      "role": "negative-result",
+      "size": 4672,
+      "title": "A Git tree alone cannot predict an exact result",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:d4dff3aff31dd618b090263d9fdafbf3bfaf986b4eae40406c676596a3a8c47c",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/00-contract-and-thresholds.md",
+      "role": "overview",
+      "size": 3936,
+      "title": "Two tracks, one decision about size",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2630f3494525fbcb677cf9bb7e9d9fa44aa5b7aa98cc6810e7ac838c24be007f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/01-evidence.md",
+      "role": "overview",
+      "size": 3708,
+      "title": "Two ways the minimum product changed",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:062afe8d44c658ce507d43b8bc02e46b46d75bf2de27d908c5007c61dc584b71",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/02-reproduce.md",
+      "role": "overview",
+      "size": 5863,
+      "title": "Reproduce the selection offline",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:fa234ab0760238ddcb8782d06a9b104f276ae2dc700839f5d5bc5cb0289d3647",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/final.md",
+      "role": "overview",
+      "size": 6996,
+      "title": "Final proof size · 18 tradeoffs",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b3f40b42566b5722f46a5dcd5d1ce5f4f28e95d40149a5201d87b860c7ca2a9d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "overview/maximum.md",
+      "role": "overview",
+      "size": 9979,
+      "title": "Maximum proof size · 29 tradeoffs",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:4104baa9ed983ca24766c4f01a088f13fd51dcfc28749c0292551af134fbdbdf",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/hoefler2015.md",
+      "role": "paper-note",
+      "size": 1864,
+      "title": "Scientific benchmarking of parallel computing systems: twelve ways to tell the masses when reporting performance results",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:4f440081c6927d3af44688b2f116757c833e88df65c5ea6850cec5c899daaf3f",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "papers/kung1975.md",
+      "role": "paper-note",
+      "size": 1690,
+      "title": "On Finding the Maxima of a Set of Vectors",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:787c8a6020ae483c856639987fafceb0f6487a87fe2fd4cd5b00440eea3a3d77",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/00f22fb7.md",
+      "role": "submission-note",
+      "size": 2447,
+      "title": "Final · 00f22fb7 · 57,940 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5322cc41396581ee7654be6225a409e7ceeafbe9a26e36d438c5c23b46109efb",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/01a36606.md",
+      "role": "submission-note",
+      "size": 2292,
+      "title": "Maximum · 01a36606 · 96,312 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:80ca513f76830217cd886b217951c4c7684121944215aa4f9891e6e53f2a1c92",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/03a4c955.md",
+      "role": "submission-note",
+      "size": 2533,
+      "title": "Maximum · 03a4c955 · 157,829 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:76f36a521a1212604c3cdc7304166f495d35ccf1c83e977241d57b259fbed807",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/1f095844.md",
+      "role": "submission-note",
+      "size": 2446,
+      "title": "Final · 1f095844 · 51,065 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:1609401e21cf65ce769c7a387551e204b9b442f46243a88f51b1e32507839219",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/29274b08.md",
+      "role": "submission-note",
+      "size": 2449,
+      "title": "Maximum · 29274b08 · 324,408 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:6c89110adefb87f0b73fb3f0c218de8d0d40520ed99a05768f89ad523057dbb7",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/481bc116.md",
+      "role": "submission-note",
+      "size": 2427,
+      "title": "Maximum · 481bc116 · 146,132 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:ee098f692c856604d271310458c8a36969171fcf787b33232f17d8100264f1c3",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/59637fe0.md",
+      "role": "submission-note",
+      "size": 2445,
+      "title": "Final · 59637fe0 · 51,432 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f4bd66b15e7daa5f0ec9d9d25543a30fa31ed4255328761540c5c459184bffe1",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/63235367.md",
+      "role": "submission-note",
+      "size": 2534,
+      "title": "Maximum · 63235367 · 157,829 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:4a5f3a2f42f199b75bbc216bbd75f37269c880e9b67db02d5a67c5cff9d88ae7",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/64522518.md",
+      "role": "submission-note",
+      "size": 2430,
+      "title": "Maximum · 64522518 · 120,864 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:2c474bc59dcfb49752e4fb99a24b384f9517603ee1c5c73c1387d152dc073d43",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/6fc613b7.md",
+      "role": "submission-note",
+      "size": 2358,
+      "title": "Final · 6fc613b7 · 281,976 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:b7c4d9b0caf0d6f77c35ed85c467ee203563412b8cf52d250d74495864bbe2c6",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/7045977d.md",
+      "role": "submission-note",
+      "size": 2418,
+      "title": "Maximum · 7045977d · 134,413 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:de9ea2adaa32e736ba7cb05d4e4e328331ace5438ff9129302e04696f5d37838",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/72341a2c.md",
+      "role": "submission-note",
+      "size": 2447,
+      "title": "Final · 72341a2c · 58,142 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:92b94f32ac0fbab6bc4a5e3f5f5d231c4c03c1ce84a41c7111c517cc06ece992",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/78257ca8.md",
+      "role": "submission-note",
+      "size": 2449,
+      "title": "Final · 78257ca8 · 51,182 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:5e30863de59ac61545101c4538dc9188bce2178cb9d7f06e319b5f4292a54fc8",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/82a2ebad.md",
+      "role": "submission-note",
+      "size": 2301,
+      "title": "Maximum · 82a2ebad · 324,408 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:0989083b9fbea5810fe39fb071180267cb76871e285d52c1b5150713d83c436d",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/a8d4a08f.md",
+      "role": "submission-note",
+      "size": 2313,
+      "title": "Maximum · a8d4a08f · 146,132 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:52727573c50fe8f6e7ca39092d3da6bcac9fc7fc3b72e874e33d0dea3fa11b0b",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/c2d00cb6.md",
+      "role": "submission-note",
+      "size": 2325,
+      "title": "Final · c2d00cb6 · 51,848 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:dcb6bdbfb257717a92f7f67a2eea25eeef2390219c0ebf47646dc6c7db5c5ffc",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/db6fc781.md",
+      "role": "submission-note",
+      "size": 2328,
+      "title": "Final · db6fc781 · 50,982 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:54357e5429d54a79db1b04ccbfdd7077d181675f29c303df737e988f5fc2f506",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/e7be2f02.md",
+      "role": "submission-note",
+      "size": 2279,
+      "title": "Final · e7be2f02 · 40,337 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:f9b163786053a0bb3f1a00b15ec88214e787a8055d2e60d10d46568fa67712c7",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/f077c80f.md",
+      "role": "submission-note",
+      "size": 2299,
+      "title": "Final · f077c80f · 324,408 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:3f4d05673918e4dc3332b33c87671db009147539eea24b3b577a8890b746a0c0",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/fdac5943.md",
+      "role": "submission-note",
+      "size": 2307,
+      "title": "Final · fdac5943 · 48,402 bytes",
+      "type": "synthesis"
+    },
+    {
+      "content": "sha256:ff286171627ebc1e1f8d2cfa36d957dab23749a13616d538f042e8c08447a1de",
+      "licence": "CC-BY-4.0",
+      "media_type": "text/markdown",
+      "path": "submissions/two-size-fields.md",
+      "role": "overview",
+      "size": 3490,
+      "title": "Why the last proof and the peak tell different stories",
+      "type": "synthesis"
+    }
+  ],
+  "prev_edition": "065976fbfd6db195f43e41d97fd2f79ced471be715a5cc55afd8f879d9f035d7",
+  "schema": "yukon-commons-inventory/1",
+  "self_role": "inventory",
+  "tag": "edition-001"
+}
