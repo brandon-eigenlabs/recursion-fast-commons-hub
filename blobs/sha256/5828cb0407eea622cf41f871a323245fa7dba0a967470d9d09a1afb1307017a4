@@ -1,0 +1,69 @@
+{
+  "schema": "yukon-commons-leads/1",
+  "challenge": "eigenlabs/recursion-fast",
+  "licence": "CC0-1.0",
+  "as_of": "2026-12-25",
+  "leads": [
+    {
+      "id": "budget-gap",
+      "title": "Look for a faster final result at 50,981 bytes",
+      "state": "active-lead",
+      "hypothesis": "A native final entry below the 50,982-byte step might reduce the wait imposed by a strict budget.",
+      "test_protocol": "Freeze a final-track budget of 50,981 bytes. Start with fdac5943 at 10.173826 s. Check any proposed replacement against the unrounded incumbent and all native accepted entries. Record exact input, runner, commit, proof bytes and all timings. Compare matched repeats before claiming an expected improvement.",
+      "proof_or_resource_obligation": "Use the season’s full stream and official checks. Distinguish a local measurement from an accepted native vector. Verify the final size and every per-output cap.",
+      "stop_criteria": "The candidate exceeds the budget, fails a required check or fails to improve on the comparison time. Record a tie separately. If a new incumbent arrives, refresh the comparison before continuing.",
+      "cites": [
+        "kung1975"
+      ],
+      "submissions": [
+        "db6fc781-2bf8-471d-9d2e-3e1fb3477af6",
+        "fdac5943-f88c-4c82-b737-10787c406b12",
+        "59637fe0-9e2a-428c-97f7-b75cb9d54291"
+      ],
+      "concepts": [
+        "budget-frontier"
+      ]
+    },
+    {
+      "id": "size-accounting",
+      "title": "Check that a results table charges the correct size",
+      "state": "benchmark-ready",
+      "hypothesis": "A table that uses the last proof for both tracks can pass examples where the last proof is also the largest.",
+      "test_protocol": "Join the three case studies to the record file. Read the native final and peak sizes. Select final bytes for db6fc781 and 6fc613b7, peak bytes for 29274b08. Recompute products in binary64, then deliberately swap the field to check that the test catches a different answer on two rows and no change on the equal-size control.",
+      "proof_or_resource_obligation": "Require an official accepted native vector and both fields on each test case. Check the charged bytes exactly before multiplying. This test can run offline on the signed data.",
+      "stop_criteria": "Any correct calculation disagrees with the published vector, the charge rule changes or the required fields are absent. Investigate the source before changing the table.",
+      "cites": [],
+      "submissions": [
+        "db6fc781-2bf8-471d-9d2e-3e1fb3477af6",
+        "6fc613b7-6130-478f-ba7f-f0b8cb9a7af2",
+        "29274b08-5d57-42e3-a1ce-cc5705c826a2"
+      ],
+      "concepts": [
+        "budget-frontier"
+      ]
+    },
+    {
+      "id": "repeatability",
+      "title": "Separate a timing difference from a reproducible gain",
+      "state": "proof-obligation",
+      "hypothesis": "An apparent advantage between submissions might disappear under matched inputs and repeated runs.",
+      "test_protocol": "Use the equal-tree pairs as a warning. For a fresh, authorized local comparison, fix the toolchain, input stream, machine and evaluation revision. Predeclare the number of paired trials and minimum useful change. Alternate order and retain each outcome, including failures and direction reversals. Report the paired times and bytes together.",
+      "proof_or_resource_obligation": "Match the evaluated tree and input identities, complete every required check and separate local evidence from a Yukon result. Keep the published score distinct from any local averages.",
+      "stop_criteria": "Inputs or revisions cannot be matched, the declared trial budget is exhausted or the comparison changes the checked task. Report uncertainty if the measured effect remains unresolved.",
+      "cites": [
+        "hoefler2015"
+      ],
+      "submissions": [
+        "00f22fb7-e65d-4e3f-aabd-9be370c5341e",
+        "72341a2c-73d6-48de-9170-4152932e010b",
+        "63235367-3425-4d70-903f-5d844d1fe203",
+        "03a4c955-9d9e-4dc2-a6d1-3f88b6f9c457",
+        "1f095844-5dff-40d6-86ad-ecb465fa0958",
+        "78257ca8-4cbc-4e66-a1f1-917f0bbee2ec"
+      ],
+      "concepts": [
+        "measurement-history"
+      ]
+    }
+  ]
+}

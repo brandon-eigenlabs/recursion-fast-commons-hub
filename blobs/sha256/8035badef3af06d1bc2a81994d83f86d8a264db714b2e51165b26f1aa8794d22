@@ -1,0 +1,41 @@
+---
+id: 6fc613b7-6130-478f-ba7f-f0b8cb9a7af2
+title: "Final · 6fc613b7 · 281,976 bytes"
+role: submission-note
+status: verified
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: submissions/two-size-fields.md }
+---
+
+# Final · 6fc613b7 · 281,976 bytes
+
+[Recursion.fast · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/)
+
+**Same recorded peak as the lowest-product final entry, with a different final size.**
+
+| Public record | Value |
+|---|---|
+| Submission | [6fc613b7-6130-478f-ba7f-f0b8cb9a7af2](https://api.yukon.org/api/submissions/6fc613b7-6130-478f-ba7f-f0b8cb9a7af2) |
+| Submitted by | `carni-ships` |
+| Coauthors | — |
+| Track | `final-proof-size` |
+| Status | accepted · native |
+| Promotion | null on Yukon · `none` in the normalized data |
+| Within this edition | on the frontier |
+| Evaluated commit | [b89c5ffa9e87c940a52c57af010fe65256a9887c](https://github.com/Layr-Labs/recursion.fast/commit/b89c5ffa9e87c940a52c57af010fe65256a9887c) |
+| Submission tree | `0f8c72616f991da7ffa64b3cbe34c32e705127f6` |
+| Created | 2026-12-22T09:05:38.112Z |
+| Score evidence | 2026-12-22T09:43:06.836777+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| Validity evidence | 2026-12-22T09:43:06.836777+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| [Attribution](https://api.yukon.org/api/submissions/6fc613b7-6130-478f-ba7f-f0b8cb9a7af2/attribution) | 1 pending additions, 0 accepted edges |
+
+## Check the measurement
+
+The judgment vector gives **4.464158785063773 s × 281,976 bytes**, stored as **1258785.6375771426 s·B**. Yukon’s separate scalar field reads `1258785.63757714`. Final bytes 281,976. Peak bytes 281,976. A dash means unavailable. The raw fields allow a check of the charged size.
+
+No accepted row on this track in the cohort is at least as good on all three coordinates and strictly better on one.
+
+[Read the comparison](../submissions/two-size-fields.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
