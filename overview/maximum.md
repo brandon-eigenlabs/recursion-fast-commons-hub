@@ -12,9 +12,9 @@ relations:
 
 # Maximum proof size · 30 tradeoffs
 
-[Recursion.fast · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/)
+[Recursion.fast · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/003/)
 
-Submissions created before **2026-12-25T03:50:00Z**. Statuses read through **2026-12-25T04:51:25Z**. Later submissions belong to a later edition.
+Submissions created before **2026-12-25T07:50:00Z**. Statuses read through **2026-12-25T08:45:18Z**. Later submissions belong to a later edition.
 
 For `max-proof-size`, use the **largest proof**. The product, prover time and size all go down for a strict improvement in all three objectives. A point can improve just one and remain useful.
 
@@ -28,7 +28,7 @@ For a tie on size the summary chooses the faster time. For a tie on time it choo
 
 ## Full boundary
 
-Of 404 accepted rows, **30** are nondominated. 12 of these use attested scores. Read down from the fastest until the size fits your budget. The first match gives a fastest result. The reader can recompute this list using [native results alone](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/?track=maximum&origin=native), which yields 22 boundary rows.
+Of 410 accepted rows, **30** are nondominated. 12 of these use attested scores. Read down from the fastest until the size fits your budget. The first match gives a fastest result. The reader can recompute this list using [native results alone](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/003/?track=maximum&origin=native), which yields 22 boundary rows.
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---:|---:|---:|---|
@@ -38,7 +38,7 @@ Of 404 accepted rows, **30** are nondominated. 12 of these use attested scores. 
 | [a629c8e3](https://api.yukon.org/api/submissions/a629c8e3-6e8b-46e1-aacb-a9879b50bb8a) | `carni-ships` | — | native | 4.381668 | 307,968 | 1,349,413.562 | [5fc2583f83](https://github.com/Layr-Labs/recursion.fast/commit/5fc2583f83648c33d6c9691e862ca8eb85c48404) |
 | [78be2d00](https://api.yukon.org/api/submissions/78be2d00-a323-417f-89bb-a526d4b5b50e) | `carni-ships` | — | native | 4.416312 | 306,968 | 1,355,666.440 | [0191e52a00](https://github.com/Layr-Labs/recursion.fast/commit/0191e52a008376b7a94224fae3e0d473e0300692) |
 | [a8d4a08f](https://api.yukon.org/api/submissions/a8d4a08f-7e9f-4995-8b4f-3462c1851188) | `carni-ships` | — | native | 4.449942 | 146,132 | 650,278.910 | [11ee911b91](https://github.com/Layr-Labs/recursion.fast/commit/11ee911b91cbe165944b89241a4e443887efb955) |
-| [12cfab1b](https://api.yukon.org/api/submissions/12cfab1b-6a72-4903-a28a-bcc82b7a5c86) | `GumbiiDigital` | — | native | 4.471398 | 145,786 | 651,867.184 | [2df1c4724c](https://github.com/Layr-Labs/recursion.fast/commit/2df1c4724cf4b8fac3178bd49b83b7010335e809) |
+| [c0703a30](https://api.yukon.org/api/submissions/c0703a30-9b1e-4dca-b27c-f4b1d2287fb1) | `carni-ships` | — | native | 4.468600 | 145,692 | 651,039.302 | [6b00e97e25](https://github.com/Layr-Labs/recursion.fast/commit/6b00e97e25641218e00092948bfd7dd186d13f89) |
 | [069d9b23](https://api.yukon.org/api/submissions/069d9b23-75b8-4ac6-ac20-82d3bac02264) | `carni-ships` | — | native | 4.479725 | 145,691 | 652,655.684 | [e7200c6144](https://github.com/Layr-Labs/recursion.fast/commit/e7200c6144e89a8d98407fb29c3c6d32472638fe) |
 | [65bf4793](https://api.yukon.org/api/submissions/65bf4793-bffe-4943-a147-4fa9bfdfff44) | `carni-ships` | — | native | 4.512432 | 145,632 | 657,154.430 | [97b294fd15](https://github.com/Layr-Labs/recursion.fast/commit/97b294fd15460b6d03a9d26e06bc3303dbb21303) |
 | [7ac9f1da](https://api.yukon.org/api/submissions/7ac9f1da-46ea-4879-96c5-bb7f0623f1b9) | `carni-ships` | — | native | 4.539888 | 145,132 | 658,883.097 | [78b2301af6](https://github.com/Layr-Labs/recursion.fast/commit/78b2301af65a03a629b27cc58bbd1d0de0cfc74b) |

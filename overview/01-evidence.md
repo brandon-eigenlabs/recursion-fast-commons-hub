@@ -11,7 +11,7 @@ relations:
 
 # Two ways the minimum product changed
 
-[Recursion.fast · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/)
+[Recursion.fast · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/003/)
 
 A smaller product can come from fewer bytes even if time rises. A different record may move on time alone. These examples use the lowest product on each track within this edition.
 

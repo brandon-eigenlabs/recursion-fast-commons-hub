@@ -12,7 +12,7 @@ relations:
 
 # Maximum · 82a2ebad · 324,408 bytes
 
-[Recursion.fast · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/)
+[Recursion.fast · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/003/)
 
 **Fastest accepted prover time.**
 
@@ -24,13 +24,13 @@ relations:
 | Track | `max-proof-size` |
 | Status | accepted · native |
 | Promotion | null on Yukon · `none` in the normalized data |
-| Within this edition | on the frontier |
+| Full track, both origins | on the frontier |
 | Evaluated commit | [1de1093c2c41e1ea243df469c29f53b5d772a689](https://github.com/Layr-Labs/recursion.fast/commit/1de1093c2c41e1ea243df469c29f53b5d772a689) |
 | Submission tree | `f013d2e3c0aa6ecc8a417ce5708fa425a50d33ef` |
 | Created | 2026-12-21T16:42:23.966Z |
 | Score evidence | 2026-12-21T17:18:38.888112+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
 | Validity evidence | 2026-12-21T17:18:38.888112+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
-| [Attribution](https://api.yukon.org/api/submissions/82a2ebad-94e8-47f4-9fe5-073bfab7dfcd/attribution) | 1 pending additions, 0 accepted edges |
+| [Attribution](https://api.yukon.org/api/submissions/82a2ebad-94e8-47f4-9fe5-073bfab7dfcd/attribution) | 1 pending addition, 0 accepted edges |
 
 ## Check the measurement
 
