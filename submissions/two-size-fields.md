@@ -12,7 +12,7 @@ relations:
 
 # Why the last proof and the peak tell different stories
 
-[Recursion.fast · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/003/)
+[Recursion.fast · 004](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/004/)
 
 A final-track result can have a small last proof and a much larger earlier one. Charge the size for the **submitted track**. Reserve any other calculation for sensitivity analysis. See the [scoring rule](https://github.com/Layr-Labs/recursion.fast/blob/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13/AGENTS.md#7-the-score).
 

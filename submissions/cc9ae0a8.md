@@ -12,9 +12,9 @@ relations:
 
 # Final · cc9ae0a8 · 39,655 bytes
 
-[Recursion.fast · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/003/)
+[Recursion.fast · 004](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/004/)
 
-**The smallest Final result in 002. A new result improves on all three coordinates.**
+**The Final minimum in 002. The smaller fdec5eea first beat it on all three coordinates in 003.**
 
 | Public record | Value |
 |---|---|

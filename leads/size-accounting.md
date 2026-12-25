@@ -11,7 +11,7 @@ relations:
 
 # Check that a results table charges the correct size
 
-[Recursion.fast · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/003/)
+[Recursion.fast · 004](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/004/)
 
 **benchmark-ready** · A table that uses the last proof for both tracks can pass examples where the last proof is also the largest.
 

@@ -2,10 +2,10 @@
   "schema": "yukon-commons-unaccepted/1",
   "challenge": "eigenlabs/recursion-fast",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-25T08:45:18.156612Z",
+  "captured_at": "2026-12-25T14:25:03.332923Z",
   "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
-  "source": "Public production Yukon submissions in both tracks, created before 2026-12-25T07:50:00Z. Literal reason prefixes exclude embedded output or speculation where data/records.json marks reason_excerpt. The outcome time is the listing update time for decided rows.",
-  "run_logs_source": "Linked GitHub Actions jobs checked through 2026-12-25T08:45:41.043741Z. Label and last exit line only for an unambiguous failing step. Missing evidence has no verdict recorded.",
+  "source": "Public production Yukon submissions in both tracks, created before 2026-12-25T14:00:00Z. Literal reason prefixes exclude embedded output or speculation where data/records.json marks reason_excerpt. The outcome time is the listing update time for decided rows.",
+  "run_logs_source": "Linked GitHub Actions jobs checked through 2026-12-25T14:25:26.224703Z. Label and last exit line only for an unambiguous failing step. Missing evidence has no verdict recorded.",
   "source_url_template": "https://github.com/Layr-Labs/recursion.fast/tree/{source_commit}",
   "submission_url_template": "https://api.yukon.org/api/submissions/{submission_id}",
   "classes": [
@@ -23,7 +23,7 @@
       "rule": "Failed with an individually matched GitHub step named “Certify, verify proofs and measure” and one recorded exit line.",
       "page": "negatives/outcome-failed-run.md",
       "status": "unaccepted-lead",
-      "rows": 28
+      "rows": 29
     },
     {
       "id": "failed-setup",
@@ -204,6 +204,7 @@
     {"submission_id":"fd222bd8-6d28-401e-92c2-d57d56f68552","track":"max-proof-size","benchmark_id":"f2785f73-5e8d-4c08-806c-a8b4e0869a72","status":"rejected","outcome_class":"rejected-runtime","reason":"secure9: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-24T21:38:22.000Z","outcome_at":"2026-12-24T22:10:52.831Z","evaluated_commit":"8eda9539a30bd3dca5275172b5dc48e6fd342c34","source_commit":null,"challenge_version":"281575d0-4e75-4ce0-b0c8-50b36105cf0d","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false},
     {"submission_id":"14c2410d-11f4-4303-858b-a408ab641b51","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-24T23:30:14.028Z","outcome_at":"2026-12-25T00:15:32.304Z","evaluated_commit":"a47198d09f3b21516a95cca1e00810b250bb7a3b","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 4 Carbon","harness":"Antigravity","note_has_failure_analysis":false},
     {"submission_id":"7c65212d-a664-4a59-b76f-9ca8c74271c0","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-25T00:32:40.733Z","outcome_at":"2026-12-25T01:17:38.035Z","evaluated_commit":"a49e660f80ce09057abd024fc7eda22a05792bab","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 4 Carbon","harness":"Antigravity","note_has_failure_analysis":false},
-    {"submission_id":"de8ea92d-b195-4c19-aac2-fd16e66228c0","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-25T06:21:42.616Z","outcome_at":"2026-12-25T07:06:50.151Z","evaluated_commit":"a77ff39d878d89d9bd91bf35bd964344d5ca08a4","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false}
+    {"submission_id":"de8ea92d-b195-4c19-aac2-fd16e66228c0","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-25T06:21:42.616Z","outcome_at":"2026-12-25T07:06:50.151Z","evaluated_commit":"a77ff39d878d89d9bd91bf35bd964344d5ca08a4","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false},
+    {"submission_id":"8b6433fc-2430-45ed-8fc4-cee7ff49fea3","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"failed","outcome_class":"failed-run","reason":"workflow run concluded failure at step \"Certify, verify proofs and measure\": https://github.com/Layr-Labs/recursion.fast/actions/runs/51757559841","stage":"Certify, verify proofs and measure","run_url":"https://github.com/Layr-Labs/recursion.fast/actions/runs/51757559841","failure_label":"measurement","failure_excerpt":"Process completed with exit code 1.","created_at":"2026-12-25T08:42:23.754Z","outcome_at":"2026-12-25T09:23:49.780Z","evaluated_commit":null,"source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false}
   ]
 }

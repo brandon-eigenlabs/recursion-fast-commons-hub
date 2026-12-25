@@ -2,18 +2,18 @@
 
 [Home](../README.md) · [Evidence and coverage](../COMMONS.md) · [Contribute back](../COMMONS.md#contribute-back)
 
-Submissions created before **2026-12-25T07:50:00Z**. Statuses read through **2026-12-25T08:45:18Z**. Later submissions belong to a later edition.
+Submissions created before **2026-12-25T14:00:00Z**. Statuses read through **2026-12-25T14:25:03Z**. Later submissions belong to a later edition.
 
-**138 outside the accepted set.** 84 rejected, 43 failed and 11 cancelled. No row is pending in this cohort. None of these rows has an official score. Start with the verdict. A missing measurement cannot establish that a method is slow.
+**139 outside the accepted set.** 84 rejected, 44 failed and 11 cancelled. No row is pending in this cohort. None of these rows has an official score. Start with the verdict. A missing measurement cannot establish that a method is slow.
 
 **A recurring stop.** 33 of 84 rejections start with `secure16: timeout`. This counts run IDs, including repeated attempts. It gives no probability of failure or diagnosis. Look first for completion of the named phase on a matched run before interpreting a timed result.
 
-**A different kind of evidence.** Of 43 failed runs, 41 yielded one named step and a checked exit line. For the remainder the correct reading is “no verdict recorded” for the step. The platform status remains `failed`.
+**A different kind of evidence.** Of 44 failed runs, 42 yielded one named step and a checked exit line. For the remainder the correct reading is “no verdict recorded” for the step. The platform status remains `failed`.
 
 | Evidence | Status | Scope |
 |---|---|---|
 | [Cancelled runs](../negatives/outcome-cancelled.md) | `unaccepted-lead` | 11 rows |
-| [The combined workflow step failed](../negatives/outcome-failed-run.md) | `unaccepted-lead` | 28 rows |
+| [The combined workflow step failed](../negatives/outcome-failed-run.md) | `unaccepted-lead` | 29 rows |
 | [Setup stopped before measurement](../negatives/outcome-failed-setup.md) | `unaccepted-lead` | 13 rows |
 | [No verified failure step](../negatives/outcome-failed-unknown.md) | `unaccepted-lead` | 2 rows |
 | [Build or source checks](../negatives/outcome-rejected-build.md) | `unaccepted-lead` | 28 rows |
