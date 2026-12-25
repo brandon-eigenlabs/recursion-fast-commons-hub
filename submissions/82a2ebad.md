@@ -12,7 +12,7 @@ relations:
 
 # Maximum · 82a2ebad · 324,408 bytes
 
-[Recursion.fast · 001](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/001/)
+[Recursion.fast · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/)
 
 **Fastest accepted prover time.**
 

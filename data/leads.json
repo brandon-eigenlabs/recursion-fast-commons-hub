@@ -2,7 +2,7 @@
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/recursion-fast",
   "licence": "CC0-1.0",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "leads": [
     {
       "id": "budget-gap",

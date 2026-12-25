@@ -11,7 +11,7 @@ relations:
 
 # Look for a faster final result at 50,981 bytes
 
-[Recursion.fast · 001](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/001/)
+[Recursion.fast · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/)
 
 **active-lead** · A native final entry below the 50,982-byte step might reduce the wait imposed by a strict budget.
 

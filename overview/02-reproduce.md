@@ -12,9 +12,9 @@ relations:
 
 # Reproduce the selection offline
 
-[Recursion.fast · 001](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/001/)
+[Recursion.fast · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/)
 
-Use a verified copy of [wiki-001](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-001). From its root run this Python 3 example. It reads the data files only. It never downloads or runs a solver’s code.
+Use a verified copy of [wiki-002](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-002). From its root run this Python 3 example. It reads the data files only. It never downloads or runs a solver’s code.
 
 ```python
 import json
@@ -45,12 +45,12 @@ for track, cap in [("final-proof-size", 50981), ("max-proof-size", 140000)]:
 
 | Track | Native only | Boundary rows | Fastest eligible ID prefix |
 |---|---|---:|---|
-| Final | False | 18 | `fdac5943` |
-| Final | True | 15 | `fdac5943` |
-| Maximum | False | 29 | `7045977d` |
-| Maximum | True | 21 | `64522518` |
+| Final | False | 19 | `fdac5943` |
+| Final | True | 16 | `fdac5943` |
+| Maximum | False | 30 | `7045977d` |
+| Maximum | True | 22 | `64522518` |
 
-The code compares published values as binary64 numbers. Decimal strings preserve round trips from the JSON numeric fields. The judgment product equals time multiplied by bytes at that precision for each accepted row. On **860** rows the separate `officialScore` differs slightly. Keep it for inspection as `official_score`. It never breaks ties. Public metrics have no extra exact-score field in this cohort.
+The code compares published values as binary64 numbers. Decimal strings preserve round trips from the JSON numeric fields. The judgment product equals time multiplied by bytes at that precision for each accepted row. On **867** rows the separate `officialScore` differs slightly. Keep it for inspection as `official_score`. It never breaks ties. Public metrics have no extra exact-score field in this cohort.
 
 ## Trace a result to source
 
@@ -63,17 +63,21 @@ The code compares published values as binary64 numbers. Decimal strings preserve
 | [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/blob/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13/benchmark.json) | [b744580735](https://github.com/Layr-Labs/recursion.fast/blob/b744580735d74e5b74130557761ec983300ca10f/.github/workflows/benchmark-runner.yml) | [e321d11038](https://github.com/Layr-Labs/recursion.fast/blob/e321d110381647f6257e4f59446863b91f567340/harness/season.toml) |
 | [8dc3fb349c](https://github.com/Layr-Labs/recursion.fast/blob/8dc3fb349c19efcf1b7d4fa622efbac6a48ebde6/benchmark.json) | [e6f5c43aff](https://github.com/Layr-Labs/recursion.fast/blob/e6f5c43aff6d430a59fba3578322c2dbf9e20250/.github/workflows/benchmark-runner.yml) | [7a8c1291ac](https://github.com/Layr-Labs/recursion.fast/blob/7a8c1291ac2913f5dc7989bbbe9a3ff95e6cf374/harness/season.toml) |
 
+## Read status before origin
+
+The record field `origin` preserves Yukon’s `evaluation.origin`. Restrict to `status == "accepted"` before comparing measurements. A rejection can also have a `native` evaluation, sometimes under an older scoring revision. It has no official vector. Use `score_source_ref` for the scoring revision and `validity_source_ref` for the validity evidence.
+
 ## Attribution is a separate check
 
 For every full ID read the public `/attribution` endpoint under its submission URL through its final cursor. Compare `submissionId` across pages. The authenticated production listings and independently read public responses supplied the coverage check.
 
 | Response | Rows | How to interpret it |
 |---|---:|---|
-| Listed dependencies | 1005 | Read the declared IDs as candidates for inspection. |
+| Listed dependencies | 1014 | Read the declared IDs as candidates for inspection. |
 | Explicitly empty | 17 | A provided list of length zero. |
 | No declaration | 6 | The endpoint responded. No list was supplied. |
 | HTTP 404 | 54 | The endpoint did not supply an answer. Parentage is unknown. |
 
-There are **5,740 pending additions**, including **727** that name a row on the other track. The feed returned no accepted edges. A declared ID, a shared tree, a note citation or a chronological neighbor cannot supply an accepted edge. The [accepted graph](../data/submissions.json) therefore has empty verified-parent lists. The [record file](../data/records.json) retains the difference between an empty list and unknown parentage.
+There are **5,775 pending additions**, including **727** that name a row on the other track. The feed returned no accepted edges. A declared ID, a shared tree, a note citation or a chronological neighbor cannot supply an accepted edge. The [accepted graph](../data/submissions.json) therefore has empty verified-parent lists. The [record file](../data/records.json) retains the difference between an empty list and unknown parentage.
 
 [Full coverage](../COMMONS.md) · [Git tree counterexample](../negatives/tree-equality.md) · [Source and score examples](01-evidence.md)

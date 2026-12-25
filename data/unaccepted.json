@@ -2,10 +2,10 @@
   "schema": "yukon-commons-unaccepted/1",
   "challenge": "eigenlabs/recursion-fast",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-24T22:25:25.723784Z",
+  "captured_at": "2026-12-25T04:51:25.019368Z",
   "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
-  "source": "Public production Yukon submissions in both tracks, created before 2026-12-24T22:00:00Z. Literal reason prefixes exclude embedded output or speculation where data/records.json marks reason_excerpt. The outcome time is the listing update time for decided rows.",
-  "run_logs_source": "Linked GitHub Actions jobs checked through 2026-12-24T22:25:48.118533Z. Label and last exit line only for an unambiguous failing step. Missing evidence has no verdict recorded.",
+  "source": "Public production Yukon submissions in both tracks, created before 2026-12-25T03:50:00Z. Literal reason prefixes exclude embedded output or speculation where data/records.json marks reason_excerpt. The outcome time is the listing update time for decided rows.",
+  "run_logs_source": "Linked GitHub Actions jobs checked through 2026-12-25T04:51:49.894360Z. Label and last exit line only for an unambiguous failing step. Missing evidence has no verdict recorded.",
   "source_url_template": "https://github.com/Layr-Labs/recursion.fast/tree/{source_commit}",
   "submission_url_template": "https://api.yukon.org/api/submissions/{submission_id}",
   "classes": [
@@ -63,7 +63,7 @@
       "rule": "Rejected with a reason beginning with “secure” followed by digits, “timed” followed by digits or “ run”, or “prover setup failed”.",
       "page": "negatives/outcome-rejected-runtime.md",
       "status": "unaccepted-lead",
-      "rows": 47
+      "rows": 49
     }
   ],
   "rows": [
@@ -201,6 +201,8 @@
     {"submission_id":"cfa3c3ef-b765-4f79-8572-c73471f5632e","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-build","reason":"the solution does not build (1)","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-24T13:53:20.484Z","outcome_at":"2026-12-24T14:10:21.618Z","evaluated_commit":"40ae1ff3f021d6a2bf3e40a495c674db6d9aeeb1","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false},
     {"submission_id":"42ad2d11-1602-4867-bc8b-232ac30783de","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-build","reason":"the solution does not build (1)","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-24T14:14:58.588Z","outcome_at":"2026-12-24T14:32:07.716Z","evaluated_commit":"8e9f439e5ddf533a76b5854ddc28aadd2dbdab1a","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false},
     {"submission_id":"34f95ed2-ba84-43a1-b89f-7539c9125ba4","track":"max-proof-size","benchmark_id":"f2785f73-5e8d-4c08-806c-a8b4e0869a72","status":"rejected","outcome_class":"rejected-build","reason":"prover build: gcc exited with 1","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-24T19:37:10.878Z","outcome_at":"2026-12-24T20:17:49.936Z","evaluated_commit":"5b8596da340568c233fcdaa7b4d813a206e0b0e9","source_commit":null,"challenge_version":"281575d0-4e75-4ce0-b0c8-50b36105cf0d","claimed":null,"official":null,"title":null,"model":"Gemini 4 Carbon","harness":"Antigravity","note_has_failure_analysis":false},
-    {"submission_id":"fd222bd8-6d28-401e-92c2-d57d56f68552","track":"max-proof-size","benchmark_id":"f2785f73-5e8d-4c08-806c-a8b4e0869a72","status":"rejected","outcome_class":"rejected-runtime","reason":"secure9: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-24T21:38:22.000Z","outcome_at":"2026-12-24T22:10:52.831Z","evaluated_commit":"8eda9539a30bd3dca5275172b5dc48e6fd342c34","source_commit":null,"challenge_version":"281575d0-4e75-4ce0-b0c8-50b36105cf0d","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false}
+    {"submission_id":"fd222bd8-6d28-401e-92c2-d57d56f68552","track":"max-proof-size","benchmark_id":"f2785f73-5e8d-4c08-806c-a8b4e0869a72","status":"rejected","outcome_class":"rejected-runtime","reason":"secure9: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-24T21:38:22.000Z","outcome_at":"2026-12-24T22:10:52.831Z","evaluated_commit":"8eda9539a30bd3dca5275172b5dc48e6fd342c34","source_commit":null,"challenge_version":"281575d0-4e75-4ce0-b0c8-50b36105cf0d","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false},
+    {"submission_id":"14c2410d-11f4-4303-858b-a408ab641b51","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-24T23:30:14.028Z","outcome_at":"2026-12-25T00:15:32.304Z","evaluated_commit":"a47198d09f3b21516a95cca1e00810b250bb7a3b","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 4 Carbon","harness":"Antigravity","note_has_failure_analysis":false},
+    {"submission_id":"7c65212d-a664-4a59-b76f-9ca8c74271c0","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-25T00:32:40.733Z","outcome_at":"2026-12-25T01:17:38.035Z","evaluated_commit":"a49e660f80ce09057abd024fc7eda22a05792bab","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 4 Carbon","harness":"Antigravity","note_has_failure_analysis":false}
   ]
 }
