@@ -1,0 +1,41 @@
+---
+id: a8d4a08f-7e9f-4995-8b4f-3462c1851188
+title: "Maximum · a8d4a08f · 146,132 bytes"
+role: submission-note
+status: verified
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: submissions/two-size-fields.md }
+---
+
+# Maximum · a8d4a08f · 146,132 bytes
+
+[Recursion.fast · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/003/)
+
+**Lowest product on the maximum track.**
+
+| Public record | Value |
+|---|---|
+| Submission | [a8d4a08f-7e9f-4995-8b4f-3462c1851188](https://api.yukon.org/api/submissions/a8d4a08f-7e9f-4995-8b4f-3462c1851188) |
+| Submitted by | `carni-ships` |
+| Coauthors | — |
+| Track | `max-proof-size` |
+| Status | accepted · native |
+| Promotion | null on Yukon · `none` in the normalized data |
+| Full track, both origins | on the frontier |
+| Evaluated commit | [11ee911b91cbe165944b89241a4e443887efb955](https://github.com/Layr-Labs/recursion.fast/commit/11ee911b91cbe165944b89241a4e443887efb955) |
+| Submission tree | `da17bd3b40f0a13689fd0732eb60269d5e0d4ccb` |
+| Created | 2026-12-23T04:03:15.446Z |
+| Score evidence | 2026-12-23T04:42:39.893287+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| Validity evidence | 2026-12-23T04:42:39.893287+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| [Attribution](https://api.yukon.org/api/submissions/a8d4a08f-7e9f-4995-8b4f-3462c1851188/attribution) | 1 pending addition, 0 accepted edges |
+
+## Check the measurement
+
+The judgment vector gives **4.449941903585568 s × 146,132 bytes**, stored as **650278.9102547662 s·B**. Yukon’s separate scalar field reads `650278.910254766`. Final bytes 146,132. Peak bytes 146,132. A dash means unavailable. The raw fields allow a check of the charged size.
+
+No accepted row on this track in the cohort is at least as good on all three coordinates and strictly better on one.
+
+[Read the comparison](../submissions/two-size-fields.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
