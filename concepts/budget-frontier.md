@@ -12,7 +12,7 @@ relations:
 
 # Choose a budget before choosing a winner
 
-[Recursion.fast · 006](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/)
+[Recursion.fast · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/007/)
 
 For a hard size limit, filter on the **charged bytes** and take the least prover time. For a transport problem that cares about every intermediate proof, start on the maximum track. A final-track budget says nothing about earlier sizes.
 
@@ -22,7 +22,9 @@ These are illustrative limits in bytes. They have no effect on Yukon’s accepta
 
 | Track | At most, bytes | Fastest in the edition | Fastest native only |
 |---|---:|---|---|
-| Final | 39,296 | No qualifying row | No qualifying row |
+| Final | 39,159 | No qualifying row | No qualifying row |
+| Final | 39,160 | [`fa775574`](https://api.yukon.org/api/submissions/fa775574-c4e9-46cc-a011-4a7c6e20cf0e) · 30.1897 s · 39,160 B | [`fa775574`](https://api.yukon.org/api/submissions/fa775574-c4e9-46cc-a011-4a7c6e20cf0e) · 30.1897 s · 39,160 B |
+| Final | 39,296 | [`fa775574`](https://api.yukon.org/api/submissions/fa775574-c4e9-46cc-a011-4a7c6e20cf0e) · 30.1897 s · 39,160 B | [`fa775574`](https://api.yukon.org/api/submissions/fa775574-c4e9-46cc-a011-4a7c6e20cf0e) · 30.1897 s · 39,160 B |
 | Final | 39,297 | [`e2a865ba`](https://api.yukon.org/api/submissions/e2a865ba-eb8f-4f57-a530-bf8c730b6e78) · 30.0677 s · 39,297 B | [`e2a865ba`](https://api.yukon.org/api/submissions/e2a865ba-eb8f-4f57-a530-bf8c730b6e78) · 30.0677 s · 39,297 B |
 | Final | 39,510 | [`e2a865ba`](https://api.yukon.org/api/submissions/e2a865ba-eb8f-4f57-a530-bf8c730b6e78) · 30.0677 s · 39,297 B | [`e2a865ba`](https://api.yukon.org/api/submissions/e2a865ba-eb8f-4f57-a530-bf8c730b6e78) · 30.0677 s · 39,297 B |
 | Final | 39,557 | [`e2a865ba`](https://api.yukon.org/api/submissions/e2a865ba-eb8f-4f57-a530-bf8c730b6e78) · 30.0677 s · 39,297 B | [`e2a865ba`](https://api.yukon.org/api/submissions/e2a865ba-eb8f-4f57-a530-bf8c730b6e78) · 30.0677 s · 39,297 B |
@@ -35,7 +37,9 @@ These are illustrative limits in bytes. They have no effect on Yukon’s accepta
 | Final | 40,337 | [`a5e528a8`](https://api.yukon.org/api/submissions/a5e528a8-be25-4cc6-bf37-1f792a98e314) · 28.1913 s · 40,028 B | [`a5e528a8`](https://api.yukon.org/api/submissions/a5e528a8-be25-4cc6-bf37-1f792a98e314) · 28.1913 s · 40,028 B |
 | Final | 42,845 | [`a5e528a8`](https://api.yukon.org/api/submissions/a5e528a8-be25-4cc6-bf37-1f792a98e314) · 28.1913 s · 40,028 B | [`a5e528a8`](https://api.yukon.org/api/submissions/a5e528a8-be25-4cc6-bf37-1f792a98e314) · 28.1913 s · 40,028 B |
 | Final | 42,846 | [`587bfa6e`](https://api.yukon.org/api/submissions/587bfa6e-175d-420e-baa3-8ff41fe8f866) · 27.3674 s · 42,846 B | [`587bfa6e`](https://api.yukon.org/api/submissions/587bfa6e-175d-420e-baa3-8ff41fe8f866) · 27.3674 s · 42,846 B |
-| Final | 48,689 | [`fdac5943`](https://api.yukon.org/api/submissions/fdac5943-f88c-4c82-b737-10787c406b12) · 10.1738 s · 48,402 B | [`fdac5943`](https://api.yukon.org/api/submissions/fdac5943-f88c-4c82-b737-10787c406b12) · 10.1738 s · 48,402 B |
+| Final | 48,433 | [`fdac5943`](https://api.yukon.org/api/submissions/fdac5943-f88c-4c82-b737-10787c406b12) · 10.1738 s · 48,402 B | [`fdac5943`](https://api.yukon.org/api/submissions/fdac5943-f88c-4c82-b737-10787c406b12) · 10.1738 s · 48,402 B |
+| Final | 48,434 | [`941f0e95`](https://api.yukon.org/api/submissions/941f0e95-16c5-4203-bc19-72f579f56c88) · 10.1605 s · 48,434 B | [`941f0e95`](https://api.yukon.org/api/submissions/941f0e95-16c5-4203-bc19-72f579f56c88) · 10.1605 s · 48,434 B |
+| Final | 48,689 | [`941f0e95`](https://api.yukon.org/api/submissions/941f0e95-16c5-4203-bc19-72f579f56c88) · 10.1605 s · 48,434 B | [`941f0e95`](https://api.yukon.org/api/submissions/941f0e95-16c5-4203-bc19-72f579f56c88) · 10.1605 s · 48,434 B |
 | Final | 48,690 | [`0c61a0a5`](https://api.yukon.org/api/submissions/0c61a0a5-61d3-4b77-b06e-61def1fa0579) · 10.0936 s · 48,690 B | [`0c61a0a5`](https://api.yukon.org/api/submissions/0c61a0a5-61d3-4b77-b06e-61def1fa0579) · 10.0936 s · 48,690 B |
 | Final | 48,913 | [`0c61a0a5`](https://api.yukon.org/api/submissions/0c61a0a5-61d3-4b77-b06e-61def1fa0579) · 10.0936 s · 48,690 B | [`0c61a0a5`](https://api.yukon.org/api/submissions/0c61a0a5-61d3-4b77-b06e-61def1fa0579) · 10.0936 s · 48,690 B |
 | Final | 48,914 | [`c988bfa4`](https://api.yukon.org/api/submissions/c988bfa4-9ec6-448d-8018-ddfeca20258e) · 10.0866 s · 48,914 B | [`c988bfa4`](https://api.yukon.org/api/submissions/c988bfa4-9ec6-448d-8018-ddfeca20258e) · 10.0866 s · 48,914 B |
@@ -47,6 +51,10 @@ These are illustrative limits in bytes. They have no effect on Yukon’s accepta
 | Final | 60,000 | [`f458c70f`](https://api.yukon.org/api/submissions/f458c70f-f15e-4fef-b158-606b65fc86b0) · 5.1076 s · 57,188 B | [`f458c70f`](https://api.yukon.org/api/submissions/f458c70f-f15e-4fef-b158-606b65fc86b0) · 5.1076 s · 57,188 B |
 | Final | 120,000 | [`4546019b`](https://api.yukon.org/api/submissions/4546019b-814a-4300-8777-a9e095372f6d) · 4.8576 s · 105,696 B | [`f458c70f`](https://api.yukon.org/api/submissions/f458c70f-f15e-4fef-b158-606b65fc86b0) · 5.1076 s · 57,188 B |
 | Final | 324,408 | [`f077c80f`](https://api.yukon.org/api/submissions/f077c80f-013b-4192-9cdd-d5ca0a939932) · 4.3414 s · 324,408 B | [`f077c80f`](https://api.yukon.org/api/submissions/f077c80f-013b-4192-9cdd-d5ca0a939932) · 4.3414 s · 324,408 B |
+| Maximum | 95,983 | No qualifying row | No qualifying row |
+| Maximum | 95,984 | [`aa50fc02`](https://api.yukon.org/api/submissions/aa50fc02-6180-4815-8bc1-d1594c16c5f4) · 38.5927 s · 95,984 B | [`aa50fc02`](https://api.yukon.org/api/submissions/aa50fc02-6180-4815-8bc1-d1594c16c5f4) · 38.5927 s · 95,984 B |
+| Maximum | 96,311 | [`aa50fc02`](https://api.yukon.org/api/submissions/aa50fc02-6180-4815-8bc1-d1594c16c5f4) · 38.5927 s · 95,984 B | [`aa50fc02`](https://api.yukon.org/api/submissions/aa50fc02-6180-4815-8bc1-d1594c16c5f4) · 38.5927 s · 95,984 B |
+| Maximum | 96,312 | [`4a6b5bf6`](https://api.yukon.org/api/submissions/4a6b5bf6-8fa3-4750-b37e-49fbecba0ed5) · 36.2686 s · 96,312 B | [`4a6b5bf6`](https://api.yukon.org/api/submissions/4a6b5bf6-8fa3-4750-b37e-49fbecba0ed5) · 36.2686 s · 96,312 B |
 | Maximum | 119,168 | [`76b340f5`](https://api.yukon.org/api/submissions/76b340f5-3a31-4b1e-a4f5-0c1ad0d4d298) · 15.6531 s · 116,052 B | [`5774cc35`](https://api.yukon.org/api/submissions/5774cc35-8c21-40d5-bfab-dee6a829208c) · 20.2555 s · 119,168 B |
 | Maximum | 119,872 | [`76b340f5`](https://api.yukon.org/api/submissions/76b340f5-3a31-4b1e-a4f5-0c1ad0d4d298) · 15.6531 s · 116,052 B | [`c6dc5879`](https://api.yukon.org/api/submissions/c6dc5879-ad86-4fda-9dde-12826e3f4139) · 16.8168 s · 119,872 B |
 | Maximum | 120,863 | [`76b340f5`](https://api.yukon.org/api/submissions/76b340f5-3a31-4b1e-a4f5-0c1ad0d4d298) · 15.6531 s · 116,052 B | [`c6dc5879`](https://api.yukon.org/api/submissions/c6dc5879-ad86-4fda-9dde-12826e3f4139) · 16.8168 s · 119,872 B |
@@ -58,25 +66,29 @@ These are illustrative limits in bytes. They have no effect on Yukon’s accepta
 | Maximum | 145,310 | [`5beb64e8`](https://api.yukon.org/api/submissions/5beb64e8-617c-465a-a0e4-aaf599695980) · 4.5323 s · 145,310 B | [`5beb64e8`](https://api.yukon.org/api/submissions/5beb64e8-617c-465a-a0e4-aaf599695980) · 4.5323 s · 145,310 B |
 | Maximum | 145,334 | [`5beb64e8`](https://api.yukon.org/api/submissions/5beb64e8-617c-465a-a0e4-aaf599695980) · 4.5323 s · 145,310 B | [`5beb64e8`](https://api.yukon.org/api/submissions/5beb64e8-617c-465a-a0e4-aaf599695980) · 4.5323 s · 145,310 B |
 | Maximum | 145,335 | [`0187e50b`](https://api.yukon.org/api/submissions/0187e50b-85f0-47ff-84d8-65fec1698901) · 4.5276 s · 145,335 B | [`0187e50b`](https://api.yukon.org/api/submissions/0187e50b-85f0-47ff-84d8-65fec1698901) · 4.5276 s · 145,335 B |
-| Maximum | 145,631 | [`0187e50b`](https://api.yukon.org/api/submissions/0187e50b-85f0-47ff-84d8-65fec1698901) · 4.5276 s · 145,335 B | [`0187e50b`](https://api.yukon.org/api/submissions/0187e50b-85f0-47ff-84d8-65fec1698901) · 4.5276 s · 145,335 B |
-| Maximum | 145,632 | [`65bf4793`](https://api.yukon.org/api/submissions/65bf4793-bffe-4943-a147-4fa9bfdfff44) · 4.5124 s · 145,632 B | [`65bf4793`](https://api.yukon.org/api/submissions/65bf4793-bffe-4943-a147-4fa9bfdfff44) · 4.5124 s · 145,632 B |
-| Maximum | 145,691 | [`069d9b23`](https://api.yukon.org/api/submissions/069d9b23-75b8-4ac6-ac20-82d3bac02264) · 4.4797 s · 145,691 B | [`069d9b23`](https://api.yukon.org/api/submissions/069d9b23-75b8-4ac6-ac20-82d3bac02264) · 4.4797 s · 145,691 B |
+| Maximum | 145,557 | [`0187e50b`](https://api.yukon.org/api/submissions/0187e50b-85f0-47ff-84d8-65fec1698901) · 4.5276 s · 145,335 B | [`0187e50b`](https://api.yukon.org/api/submissions/0187e50b-85f0-47ff-84d8-65fec1698901) · 4.5276 s · 145,335 B |
+| Maximum | 145,558 | [`f89ea8bb`](https://api.yukon.org/api/submissions/f89ea8bb-e3ee-48d8-af06-3ee2677d8818) · 4.4724 s · 145,558 B | [`f89ea8bb`](https://api.yukon.org/api/submissions/f89ea8bb-e3ee-48d8-af06-3ee2677d8818) · 4.4724 s · 145,558 B |
+| Maximum | 145,631 | [`f89ea8bb`](https://api.yukon.org/api/submissions/f89ea8bb-e3ee-48d8-af06-3ee2677d8818) · 4.4724 s · 145,558 B | [`f89ea8bb`](https://api.yukon.org/api/submissions/f89ea8bb-e3ee-48d8-af06-3ee2677d8818) · 4.4724 s · 145,558 B |
+| Maximum | 145,632 | [`f89ea8bb`](https://api.yukon.org/api/submissions/f89ea8bb-e3ee-48d8-af06-3ee2677d8818) · 4.4724 s · 145,558 B | [`f89ea8bb`](https://api.yukon.org/api/submissions/f89ea8bb-e3ee-48d8-af06-3ee2677d8818) · 4.4724 s · 145,558 B |
+| Maximum | 145,691 | [`f89ea8bb`](https://api.yukon.org/api/submissions/f89ea8bb-e3ee-48d8-af06-3ee2677d8818) · 4.4724 s · 145,558 B | [`f89ea8bb`](https://api.yukon.org/api/submissions/f89ea8bb-e3ee-48d8-af06-3ee2677d8818) · 4.4724 s · 145,558 B |
 | Maximum | 145,692 | [`c0703a30`](https://api.yukon.org/api/submissions/c0703a30-9b1e-4dca-b27c-f4b1d2287fb1) · 4.4686 s · 145,692 B | [`c0703a30`](https://api.yukon.org/api/submissions/c0703a30-9b1e-4dca-b27c-f4b1d2287fb1) · 4.4686 s · 145,692 B |
 | Maximum | 145,715 | [`c0703a30`](https://api.yukon.org/api/submissions/c0703a30-9b1e-4dca-b27c-f4b1d2287fb1) · 4.4686 s · 145,692 B | [`c0703a30`](https://api.yukon.org/api/submissions/c0703a30-9b1e-4dca-b27c-f4b1d2287fb1) · 4.4686 s · 145,692 B |
 | Maximum | 145,716 | [`6bcae4b0`](https://api.yukon.org/api/submissions/6bcae4b0-217e-47fa-b84d-43cce8473632) · 4.4683 s · 145,716 B | [`6bcae4b0`](https://api.yukon.org/api/submissions/6bcae4b0-217e-47fa-b84d-43cce8473632) · 4.4683 s · 145,716 B |
-| Maximum | 146,131 | [`6bcae4b0`](https://api.yukon.org/api/submissions/6bcae4b0-217e-47fa-b84d-43cce8473632) · 4.4683 s · 145,716 B | [`6bcae4b0`](https://api.yukon.org/api/submissions/6bcae4b0-217e-47fa-b84d-43cce8473632) · 4.4683 s · 145,716 B |
+| Maximum | 145,809 | [`6bcae4b0`](https://api.yukon.org/api/submissions/6bcae4b0-217e-47fa-b84d-43cce8473632) · 4.4683 s · 145,716 B | [`6bcae4b0`](https://api.yukon.org/api/submissions/6bcae4b0-217e-47fa-b84d-43cce8473632) · 4.4683 s · 145,716 B |
+| Maximum | 145,810 | [`57e49550`](https://api.yukon.org/api/submissions/57e49550-0614-4fbb-8989-a9af792bd92f) · 4.4673 s · 145,810 B | [`57e49550`](https://api.yukon.org/api/submissions/57e49550-0614-4fbb-8989-a9af792bd92f) · 4.4673 s · 145,810 B |
+| Maximum | 146,131 | [`57e49550`](https://api.yukon.org/api/submissions/57e49550-0614-4fbb-8989-a9af792bd92f) · 4.4673 s · 145,810 B | [`57e49550`](https://api.yukon.org/api/submissions/57e49550-0614-4fbb-8989-a9af792bd92f) · 4.4673 s · 145,810 B |
 | Maximum | 146,132 | [`a8d4a08f`](https://api.yukon.org/api/submissions/a8d4a08f-7e9f-4995-8b4f-3462c1851188) · 4.4499 s · 146,132 B | [`a8d4a08f`](https://api.yukon.org/api/submissions/a8d4a08f-7e9f-4995-8b4f-3462c1851188) · 4.4499 s · 146,132 B |
 | Maximum | 150,000 | [`a8d4a08f`](https://api.yukon.org/api/submissions/a8d4a08f-7e9f-4995-8b4f-3462c1851188) · 4.4499 s · 146,132 B | [`a8d4a08f`](https://api.yukon.org/api/submissions/a8d4a08f-7e9f-4995-8b4f-3462c1851188) · 4.4499 s · 146,132 B |
 | Maximum | 324,407 | [`a6fd2e0f`](https://api.yukon.org/api/submissions/a6fd2e0f-4de7-469b-b38c-56872a806297) · 4.3531 s · 320,000 B | [`a629c8e3`](https://api.yukon.org/api/submissions/a629c8e3-6e8b-46e1-aacb-a9879b50bb8a) · 4.3817 s · 307,968 B |
 | Maximum | 324,408 | [`dc9cfe5a`](https://api.yukon.org/api/submissions/dc9cfe5a-8b39-4a3a-a550-fd3b229391e2) · 4.3446 s · 324,408 B | [`dc9cfe5a`](https://api.yukon.org/api/submissions/dc9cfe5a-8b39-4a3a-a550-fd3b229391e2) · 4.3446 s · 324,408 B |
 
-[Compare each changed limit with 004](../overview/changes-006.md). The smallest Final row at 39,297 bytes does not report a peak. On Maximum, 6bcae4b0 has a final proof of 145,529 bytes but must be charged 145,716. The unrestricted time winner first fits at 324,408.
+[Compare seven ranges with 006](../overview/changes-007.md). The smallest Final proof at 39,160 bytes has no reported peak. The smallest Maximum row uses 95,984 bytes for both its last proof and its peak. For f89ea8bb, charge 145,558 bytes even though its last proof used only 145,175. At 145,810 bytes the fastest fit changes again. This time the product increases.
 
 Raising a final-track budget from **50,981 to 50,982** admits [`db6fc781`](../submissions/db6fc781.md) at 5.1526 s. Just below that threshold the fastest row is [`c988bfa4`](../submissions/c988bfa4.md) at 10.0866 s. This jump reflects the set of available submissions. It says nothing about the effect of adding a byte to a given implementation.
 
 At 324,408 bytes the fastest accepted time on each track fits. Compare [`f077c80f`](../submissions/f077c80f.md) on Final with [`dc9cfe5a`](../submissions/dc9cfe5a.md) on Maximum. The two tracks charge different quantities even when the byte counts coincide.
 
-[Try the one-byte change](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=final&bytes=50981) · [Compare the two evaluation origins](measurement-history.md)
+[Try the one-byte change](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/007/?track=final&bytes=50981) · [Compare the two evaluation origins](measurement-history.md)
 
 ## Product versus frontier
 

@@ -1,23 +1,25 @@
 ---
 id: changes-006
-title: "Which byte limits changed the fastest fit?"
+title: "Which limits changed from 004 to 006?"
 role: overview
 status: verified
 cites: []
 submissions: [e2a865ba-eb8f-4f57-a530-bf8c730b6e78, 7624574e-550d-46a6-937a-d02ec91a1e36, 0c61a0a5-61d3-4b77-b06e-61def1fa0579, c988bfa4-9ec6-448d-8018-ddfeca20258e, fdac5943-f88c-4c82-b737-10787c406b12, 78046f5b-aacd-4a17-8bf4-918edaf62131, db6fc781-2bf8-471d-9d2e-3e1fb3477af6, 7ac9f1da-46ea-4879-96c5-bb7f0623f1b9, 5beb64e8-617c-465a-a0e4-aaf599695980, 0187e50b-85f0-47ff-84d8-65fec1698901, 65bf4793-bffe-4943-a147-4fa9bfdfff44, 8be9866f-83f6-4930-b587-eef72eca807e, fdec5eea-9ed4-4ccb-a120-6bf85b84caf7, a5e528a8-be25-4cc6-bf37-1f792a98e314, e7be2f02-0edb-40c8-8dd1-b48920232de7, 587bfa6e-175d-420e-baa3-8ff41fe8f866, c0703a30-9b1e-4dca-b27c-f4b1d2287fb1, 6bcae4b0-217e-47fa-b84d-43cce8473632, a8d4a08f-7e9f-4995-8b4f-3462c1851188, 82a2ebad-94e8-47f4-9fe5-073bfab7dfcd, dc9cfe5a-8b39-4a3a-a550-fd3b229391e2, a6fd2e0f-4de7-469b-b38c-56872a806297, a629c8e3-6e8b-46e1-aacb-a9879b50bb8a, 73f06c1d-7fd6-4b1b-adaf-513304a00158, 39e2b517-0b71-45fb-bd45-cf3b7e9b57dc, 2639c02e-abde-4dbf-acc3-8745d3c661d2, 7045977d-7b83-489a-a9e3-3d69990c8de2]
 relations:
-  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-007.md }
 ---
 
-# Which byte limits changed the fastest fit?
+# Which limits changed from 004 to 006?
 
-[Recursion.fast · 006](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/)
+[Recursion.fast · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/007/)
+
+**Historical page as published in [006](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/overview/changes-006.md).** The comparisons and time references below have their original scope. Links to case files open updated accounts. [Check the seven changed ranges in 007](changes-007.md).
 
 Submissions created before **2026-12-26T04:45:00Z**. Statuses read through **2026-12-26T05:58:12Z**. Later submissions belong to a later edition.
 
 **Eight new choices for a fixed byte budget.** Check the [current submissions on both tracks](00-contract-and-thresholds.md) before relying on a cutoff. Both product leaders held. Among accepted measurements that fit, compare the full times on the same track. The ten rows below apply to the combined and native views. Two new results each displace two earlier choices. With attested measurements alone every previous choice holds.
 
-| Track and inclusive byte limit | Fastest fit in [004](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-004/data/records.json) | Fastest fit in [006](../data/records.json) |
+| Track and inclusive byte limit | Fastest fit in [004](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-004/data/records.json) | Fastest fit in [006](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/data/records.json) |
 |---|---|---|
 | Final · [39,297](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=final&bytes=39297&origin=all) to [39,557](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=final&bytes=39557&origin=all) | No fit | carni-ships’ [`e2a865ba`](../submissions/e2a865ba.md) · 30.067712 s |
 | Final · [40,028](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=final&bytes=40028&origin=all) to [40,336](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=final&bytes=40336&origin=all) | carni-ships’ [`fdec5eea`](../submissions/fdec5eea.md) · 28.564449 s | carni-ships’ [`a5e528a8`](../submissions/a5e528a8.md) · 28.191322 s |

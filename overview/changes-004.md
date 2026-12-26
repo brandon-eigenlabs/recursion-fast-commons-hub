@@ -6,12 +6,14 @@ status: verified
 cites: []
 submissions: [64522518-81cf-40b5-8ab5-71eae14fbd12, 3d2d9694-efb8-4e52-bbda-eb188bcee58e, 2639c02e-abde-4dbf-acc3-8745d3c661d2, 8b6433fc-2430-45ed-8fc4-cee7ff49fea3, 76b340f5-3a31-4b1e-a4f5-0c1ad0d4d298, b7ffc3b7-2126-4c38-b6c2-7747f1d75fde, 7045977d-7b83-489a-a9e3-3d69990c8de2, c6dc5879-ad86-4fda-9dde-12826e3f4139, aceb790f-79a7-4f1d-b7ac-5044f6eebc16]
 relations:
-  - { rel: related, target: overview/changes-006.md }
+  - { rel: related, target: overview/changes-007.md }
 ---
 
 # Which result fit 140,000 bytes on Maximum in 004?
 
-[Recursion.fast · 006](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/)
+[Recursion.fast · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/007/)
+
+**Historical page as published in [006](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/overview/changes-004.md).** The comparisons and time references below have their original scope. Links to case files open updated accounts. [Check the seven changed ranges in 007](changes-007.md).
 
 **Historical comparison through [004](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-004/overview/changes-004.md).** At that limit the combined and native answers both hold in 006. A larger budget can now change the answer. [Read the 006 results](changes-006.md). Times and statements below describe the earlier editions. Case links open the updated case files.
 

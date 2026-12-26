@@ -12,7 +12,7 @@ relations:
 
 # A Git tree alone cannot predict an exact result
 
-[Recursion.fast · 006](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/)
+[Recursion.fast · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/007/)
 
 **Claim ruled out.** Two accepted rows with the same evaluated Git tree and track must have identical published vectors.
 
@@ -51,7 +51,7 @@ The [source join](../overview/02-reproduce.md) groups accepted commits by their 
 
 [`78257ca8`](../submissions/78257ca8.md) is 0.312812 s faster than [`1f095844`](../submissions/1f095844.md) in the published vectors but costs 117 more bytes. Neither row dominates the other. Both are dominated elsewhere on the track.
 
-## Final · the smallest proof
+## Final · the smallest proof in 006
 
 `9b93c39c327a3b2b4b0a9d6c10101fd6097f1a06`
 
@@ -60,7 +60,7 @@ The [source join](../overview/02-reproduce.md) groups accepted commits by their 
 | [7624574e](https://api.yukon.org/api/submissions/7624574e-550d-46a6-937a-d02ec91a1e36) | `eylonyogev` | — | native | 30.320446 | 39,510 | 1,197,960.831 | [a43c1c2849](https://github.com/Layr-Labs/recursion.fast/commit/a43c1c2849f2bc282f9c791db663a116b0bc647e) |
 | [e2a865ba](https://api.yukon.org/api/submissions/e2a865ba-eb8f-4f57-a530-bf8c730b6e78) | `carni-ships` | — | native | 30.067712 | 39,297 | 1,181,570.862 | [3e26b93a7f](https://github.com/Layr-Labs/recursion.fast/commit/3e26b93a7fa4318564753361d9c38f54466cc43c) |
 
-carni-ships’ [`e2a865ba`](../submissions/e2a865ba.md) records **213 fewer bytes** and about **252.73 ms less** than eylonyogev’s [`7624574e`](../submissions/7624574e.md). Discarding the later measurement on the basis of its tree would hide the [first feasible Final choice](../overview/changes-006.md). Neither submission reports a peak.
+carni-ships’ [`e2a865ba`](../submissions/e2a865ba.md) records **213 fewer bytes** and about **252.73 ms less** than eylonyogev’s [`7624574e`](../submissions/7624574e.md). Discarding the later measurement on the basis of its tree would hide the [first feasible Final choice in 006](../overview/changes-006.md). Neither submission reports a peak.
 
 ## Maximum · one byte separates two peaks
 
@@ -84,7 +84,7 @@ carni-ships’ [`39e2b517`](../submissions/39e2b517.md) uses one byte less at th
 
 GumbiiDigital’s [`5beb64e8`](../submissions/5beb64e8.md) ends at 145,246 bytes. carni-ships’ [`0187e50b`](../submissions/0187e50b.md) ends at 144,775. Their peak sizes reverse that order. At 145,334 bytes the first one fits and the second misses by one byte. At 145,335 both fit and the second records about **4.73 ms less**. Counting the smaller last proof would lead to the wrong choice. [Check the two limits](../overview/changes-006.md).
 
-In all three new pairs the later entry names the earlier one in a pending declaration. None of these proposals is a confirmed dependency. Distinct commits and a matching tree alone cannot establish independent reproduction.
+In all three pairs added in 006 the later entry names the earlier one in a pending declaration. None of these proposals is a confirmed dependency. Distinct commits and a matching tree alone cannot establish independent reproduction.
 
 ## Boundary of the finding
 

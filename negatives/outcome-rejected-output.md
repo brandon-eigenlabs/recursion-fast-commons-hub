@@ -12,11 +12,11 @@ relations:
 
 # Final output did not pass
 
-[Recursion.fast · 006](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/)
+[Recursion.fast · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/007/)
 
 [All outcomes](README.md) · [Machine-readable rows](../data/unaccepted.json) · [Corrections](../COMMONS.md#contribute-back)
 
-**6 records.** Rejected with a reason beginning with “the final output (step ”. An ellipsis marks a literal reason prefix. See the official record for the complete field.
+**7 records.** Rejected with a reason beginning with “the final output (step ”. An ellipsis marks a literal reason prefix. See the official record for the complete field.
 
 No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method. Recheck the final output against the official verifier and limits at its original revision. A rejected attempt has no ranked time or size. Preserve the official checks.
 
@@ -28,3 +28,4 @@ No accepted vector for these submission IDs in this capture. The verdict cannot 
 | [6814f168-b17f-4731-9d67-0384e96eca71](https://api.yukon.org/api/submissions/6814f168-b17f-4731-9d67-0384e96eca71) | Maximum | carni-ships | — | rejected | the final output (step 16) is rejected by acc against c\_16 |
 | [8d490ce9-7475-4a7a-a9b7-03d58433f0d5](https://api.yukon.org/api/submissions/8d490ce9-7475-4a7a-a9b7-03d58433f0d5) | Maximum | dadon | — | rejected | the final output (step 16) takes V = 77.416 ms (the median of its three judged runs, [76.986, 77.416, 78.111] ms), above v\_cap = 64 ms |
 | [8bd8a392-ef2e-49f9-9e43-98b6eff1490c](https://api.yukon.org/api/submissions/8bd8a392-ef2e-49f9-9e43-98b6eff1490c) | Final | recmo | — | rejected | the final output (step 16) takes V = 86.269 ms (the median of its three judged runs, [86.269, 86.825, 85.788] ms), above v\_cap = 64 ms |
+| [5a72b6e9-352f-4f75-a8dc-440e306905e2](https://api.yukon.org/api/submissions/5a72b6e9-352f-4f75-a8dc-440e306905e2) | Final | GumbiiDigital | — | rejected | the final output (step 16) takes V = 87.680 ms (the median of its three judged runs, [87.68, 86.72, 89.84] ms), above v\_cap = 64 ms |
