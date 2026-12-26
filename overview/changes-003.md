@@ -6,16 +6,14 @@ status: verified
 cites: []
 submissions: [3d2d9694-efb8-4e52-bbda-eb188bcee58e, 64522518-81cf-40b5-8ab5-71eae14fbd12, 2639c02e-abde-4dbf-acc3-8745d3c661d2, 8be9866f-83f6-4930-b587-eef72eca807e, fdec5eea-9ed4-4ccb-a120-6bf85b84caf7, cc9ae0a8-6280-4789-8667-95c122957c75, fdac5943-f88c-4c82-b737-10787c406b12, 78046f5b-aacd-4a17-8bf4-918edaf62131, 069d9b23-75b8-4ac6-ac20-82d3bac02264, c0703a30-9b1e-4dca-b27c-f4b1d2287fb1, 12cfab1b-6a72-4903-a28a-bcc82b7a5c86]
 relations:
-  - { rel: related, target: overview/changes-007.md }
+  - { rel: related, target: overview/changes-008.md }
 ---
 
 # Which choices from 003 held through 004?
 
-[Recursion.fast · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/007/)
+[Recursion.fast · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/008/)
 
-**Historical page as published in [006](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/overview/changes-003.md).** The comparisons and time references below have their original scope. Links to case files open updated accounts. [Check the seven changed ranges in 007](changes-007.md).
-
-**Historical comparison through [004](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-004/overview/changes-003.md).** The smallest Final proof changed again in 006. At 50,000 bytes c988bfa4 replaces 78046f5b. The faster fdec5eea still leads from 39,562 to 40,027 bytes. On Maximum, c0703a30 now leads only from 145,692 through 145,715 bytes. [Read the 006 results](changes-006.md). Times and statements below describe the earlier editions. Case links open the updated case files.
+**Historical comparison for [003](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-003/overview/changes-003.md).** The original results are followed through 004. Read each range with its stated edition. Local case links open updated accounts. [Compare 008 with 007](changes-008.md).
 
 [Original at wiki-003](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-003/overview/changes-003.md) · [Change in 004](changes-004.md) · [Previous comparison](changes-002.md)
 

@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Evidence and coverage](../COMMONS.md) · [Contribute back](../COMMONS.md#contribute-back)
 
-Submissions created before **2026-12-26T08:00:00Z**. Statuses read through **2026-12-26T09:15:45Z**. Later submissions belong to a later edition.
+Submissions created before **2026-12-26T14:00:00Z**. Statuses read through **2026-12-26T14:28:36Z**. Later submissions belong to a later edition.
 
 **153 outside the accepted set.** 97 rejected, 45 failed and 11 cancelled. No row is pending in this cohort. None of these rows has an official score. Start with the verdict. A missing measurement cannot establish that a method is slow.
 

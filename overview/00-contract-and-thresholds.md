@@ -13,7 +13,7 @@ relations:
 
 # Two tracks, one decision about size
 
-[Recursion.fast · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/007/)
+[Recursion.fast · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/008/)
 
 Recursion.fast measures a Lean-certified prover on a stream of 16 steps. Choose the track by what the consumer needs to check. Start with the [official entry instructions](https://github.com/Layr-Labs/recursion.fast/blob/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13/AGENTS.md), [Yukon track definitions](https://github.com/Layr-Labs/recursion.fast/blob/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13/benchmark.json) and [pinned season](https://github.com/Layr-Labs/recursion.fast/blob/e321d110381647f6257e4f59446863b91f567340/harness/season.toml).
 

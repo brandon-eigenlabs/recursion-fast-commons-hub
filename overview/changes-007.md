@@ -6,16 +6,18 @@ status: verified
 cites: []
 submissions: [0187e50b-85f0-47ff-84d8-65fec1698901, 01a36606-eeae-431d-8259-acdd3779eb3d, 069d9b23-75b8-4ac6-ac20-82d3bac02264, 08f36c7d-2c95-4fcf-ad61-bb7563b10ab3, 0c61a0a5-61d3-4b77-b06e-61def1fa0579, 3841ee1b-5a1f-439e-a814-4b8589d5d176, 4a6b5bf6-8fa3-4750-b37e-49fbecba0ed5, 57e49550-0614-4fbb-8989-a9af792bd92f, 5a72b6e9-352f-4f75-a8dc-440e306905e2, 65bf4793-bffe-4943-a147-4fa9bfdfff44, 6bcae4b0-217e-47fa-b84d-43cce8473632, 7ac9f1da-46ea-4879-96c5-bb7f0623f1b9, 941f0e95-16c5-4203-bc19-72f579f56c88, 97bbf442-7770-45a2-8a3e-49a474f8a046, a8d4a08f-7e9f-4995-8b4f-3462c1851188, aa50fc02-6180-4815-8bc1-d1594c16c5f4, c0703a30-9b1e-4dca-b27c-f4b1d2287fb1, e2a865ba-eb8f-4f57-a530-bf8c730b6e78, f89ea8bb-e3ee-48d8-af06-3ee2677d8818, fa775574-c4e9-46cc-a011-4a7c6e20cf0e, fdac5943-f88c-4c82-b737-10787c406b12]
 relations:
-  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-008.md }
 ---
 
 # Where does one more byte change the fastest choice?
 
-[Recursion.fast · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/007/)
+[Recursion.fast · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/008/)
+
+**Historical comparison for [007](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-007/overview/changes-007.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 008 with 007](changes-008.md).
 
 Submissions created before **2026-12-26T08:00:00Z**. Statuses read through **2026-12-26T09:15:45Z**. Later submissions belong to a later edition.
 
-**Five new accepted rows change the fastest fit across seven ranges.** They split into two on Final and three on Maximum. The product winners are unchanged. The comparison uses the accepted [006 rows](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/data/records.json) and [007 rows](../data/records.json). A tie on time would favor the smaller proof. The times here are individual observations, rounded for display.
+**Five new accepted rows change the fastest fit across seven ranges.** They split into two on Final and three on Maximum. The product winners are unchanged. The comparison uses the accepted [006 rows](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/data/records.json) and [007 rows](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-007/data/records.json). A tie on time would favor the smaller proof. The times here are individual observations, rounded for display.
 
 | Track | Limit in bytes, inclusive | 006 | 007 | New time in seconds |
 |---|---:|---|---|---:|
@@ -64,4 +66,4 @@ All nine additions use native evaluations. None has a promotion status. Each new
 
 For each track and origin filter, take the union of the two editions’ accepted byte sizes. At each size, compare the shortest prover time among accepted rows that fit, using the unrounded fields in `vector`. Between adjacent sizes the same entries fit. Include the interval above the largest recorded size. Keep the old ID as well as the new one when grouping adjacent limits. Repeat with Native only and Attested only. [Earlier changes](changes-006.md) · [Check the credit and source fields](../COMMONS.md)
 
-**Signed history.** Edition 006 succeeded public 004. We signed 005 locally and found three nonportable graph identifiers. It failed portability validation and never had a separate public release. Its records remain in signed history. Strict history validation still fails on that graph. Use the selected 007 approval for this edition.
+[Signed history and the 005 limitation](../COMMONS.md).

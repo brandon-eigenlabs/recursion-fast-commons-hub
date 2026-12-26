@@ -1,17 +1,17 @@
-# Evidence for Recursion.fast · 007
+# Evidence for Recursion.fast · 008
 
-[Start here](README.md) · [Contract](overview/00-contract-and-thresholds.md) · [Reproduce the numbers](overview/02-reproduce.md) · [Outcomes](negatives/README.md) · [Research Commons store](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/edition-007)
+[Start here](README.md) · [Contract](overview/00-contract-and-thresholds.md) · [Reproduce the numbers](overview/02-reproduce.md) · [Outcomes](negatives/README.md) · [Research Commons store](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/edition-008)
 
-**eigenlabs/recursion-fast** on Yukon production. Submissions created before **2026-12-26T08:00:00Z**. Statuses read through **2026-12-26T09:15:45Z**. Later submissions belong to a later edition. This historical cohort lets a reader compare the same submissions across analyses. It is not a live leaderboard. Check both tracks again before committing resources.
+**eigenlabs/recursion-fast** on Yukon production. Submissions created before **2026-12-26T14:00:00Z**. Statuses read through **2026-12-26T14:28:36Z**. Later submissions belong to a later edition. This historical cohort lets a reader compare the same submissions across analyses. It is not a live leaderboard. Check both tracks again before committing resources.
 
-**Signed history.** Edition 006 succeeded public 004. We signed 005 locally and found three nonportable graph identifiers. It failed portability validation and never had a separate public release. Its records remain in signed history. Strict history validation still fails on that graph. Use the selected 007 approval for this edition.
+**Signed history.** Edition 006 succeeded public 004. We signed 005 locally and found three nonportable graph identifiers. It failed portability validation and never had a separate public release. Its records remain in signed history. Strict history validation still fails on that graph. Use the selected 008 approval for this edition.
 
 ## Cite this hub
 
 Copy this line into the public note for work that used these results, including a lead or negative result.
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/recursion-fast-commons-hub](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-007) (pinned wiki tag: `wiki-007`, paired store tag: `edition-007`, collection ID: `065976fbfd6db195f43e41d97fd2f79ced471be715a5cc55afd8f879d9f035d7`)
+- **Commons Hub:** [brandon-eigenlabs/recursion-fast-commons-hub](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-008) (pinned wiki tag: `wiki-008`, paired store tag: `edition-008`, collection ID: `065976fbfd6db195f43e41d97fd2f79ced471be715a5cc55afd8f879d9f035d7`)
 ```
 
 Keep the exact tag you used. List materially reused submissions separately through Yukon’s `--dependencies-file`. A citation to the Hub never replaces that declaration.
@@ -26,14 +26,14 @@ For a credit correction or removal, send a README-only pull request to [the stor
 
 ## Capture and freshness
 
-The verified production catalog identified two open Pareto tracks. The maintainer read the full listings with the Yukon CLI from 2026-12-26T09:15:32.473610Z to 2026-12-26T09:15:45.630455Z, selected all public rows before the creation cutoff and compared by full ID, status and fields with independent public reads. A separate attribution pass ran through 2026-12-26T09:30:00.704799Z. These are network observations at different times. Rerunning the protocol later can give different results. Check again on any relevant change and by **2027-01-02T09:15:45.630455Z** at the latest. The capture time is self-reported.
+The verified production catalog identified two open Pareto tracks. The maintainer read the full listings with the Yukon CLI from 2026-12-26T14:28:21.713593Z to 2026-12-26T14:28:36.455396Z, selected all public rows before the creation cutoff and compared by full ID, status and fields with independent public reads. A separate attribution pass ran through 2026-12-26T14:41:54.744908Z. These are network observations at different times. Rerunning the protocol later can give different results. Check again on any relevant change and by **2027-01-02T14:28:36.455396Z** at the latest. The capture time is self-reported.
 
 | Public listing | Track ID | In scope | Accepted |
 |---|---|---:|---:|
-| [final-proof-size](https://api.yukon.org/api/benchmarks/890ac3a9-1aea-4ee5-9320-987aaa7072e3/submissions) | `890ac3a9-1aea-4ee5-9320-987aaa7072e3` | 684 | 570 |
-| [max-proof-size](https://api.yukon.org/api/benchmarks/f2785f73-5e8d-4c08-806c-a8b4e0869a72/submissions) | `f2785f73-5e8d-4c08-806c-a8b4e0869a72` | 463 | 424 |
+| [final-proof-size](https://api.yukon.org/api/benchmarks/890ac3a9-1aea-4ee5-9320-987aaa7072e3/submissions) | `890ac3a9-1aea-4ee5-9320-987aaa7072e3` | 685 | 571 |
+| [max-proof-size](https://api.yukon.org/api/benchmarks/f2785f73-5e8d-4c08-806c-a8b4e0869a72/submissions) | `f2785f73-5e8d-4c08-806c-a8b4e0869a72` | 465 | 426 |
 
-The union contains **1,147 public submissions**. Exactly 153 are outside the accepted set. Yukon discussions were disabled on both tracks. Compare with [the preceding edition](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-006). Earlier negative results remain available at their cited tags. Decisions and negative results from this edition carry forward.
+The union contains **1,150 public submissions**. Exactly 153 are outside the accepted set. Yukon discussions were disabled on both tracks. Compare with [the preceding edition](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-007). Earlier negative results remain available at their cited tags. Decisions and negative results from this edition carry forward.
 
 ## Files and their limits
 
@@ -47,7 +47,7 @@ All published files are authored. Network extracts are normalized datasets, with
 | [Unaccepted](data/unaccepted.json) and [credit](data/submission-credits.json) | One entry per submission outside the accepted set. Claims carry no official weight. Decided rows use the public update time as the observed outcome timestamp. A literal prefix replaces embedded diagnostics or speculation where `reason_excerpt` is true in the records. |
 | [Negative results](data/negatives.json) and [leads](data/leads.json) | Curated limits, test protocols and stopping rules. [Outcome pages](negatives/README.md) group decisions. Pending entries have no outcome page. |
 | [Reading notes](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) | Two methodological primary sources verified against author and DOI records. This is a selective reading list. No article text, third-party code or executable result is bundled. |
-| [Graph](data/semantic-graph.jsonld) and [inventory](inventory.json) | Editorial relations use content-based IDs. The inventory covers the other members. Verify the edition through its approval. The separate [browser view](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/007/) is an unsigned aid. |
+| [Graph](data/semantic-graph.jsonld) and [inventory](inventory.json) | Editorial relations use content-based IDs. The inventory covers the other members. Verify the edition through its approval. The separate [browser view](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/008/) is an unsigned aid. |
 
 The protocol datasets are the frontier, submission graph, records, unaccepted outcomes and outcome credits. Research summaries, test plans, literature, registers and derived manifests carry no repeatable-execution claim. The Hub reads the public verdicts. It does not certify entries or independently rerun the official benchmark.
 
