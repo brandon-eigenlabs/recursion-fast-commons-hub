@@ -12,9 +12,9 @@ relations:
 
 # Final proof size · 26 tradeoffs
 
-[Recursion.fast · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/008/)
+[Recursion.fast · 009](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/009/)
 
-Submissions created before **2026-12-26T14:00:00Z**. Statuses read through **2026-12-26T14:28:36Z**. Later submissions belong to a later edition.
+Submissions created before **2026-12-26T20:00:00Z**. Statuses read through **2026-12-26T20:22:19Z**. Later submissions belong to a later edition.
 
 For `final-proof-size`, use the **final proof**. The product, prover time and size all go down for a strict improvement in all three objectives. A point can improve just one and remain useful.
 
@@ -28,7 +28,7 @@ For a tie on size the summary chooses the faster time. For a tie on time it choo
 
 ## Full boundary
 
-Of 571 accepted rows, **26** are nondominated. 3 of these use attested scores. Read down from the fastest until the size fits your budget. The first match gives a fastest result. The reader can recompute this list using [native results alone](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/008/?track=final&origin=native), which yields 23 boundary rows.
+Of 574 accepted rows, **26** are nondominated. 3 of these use attested scores. Read down from the fastest until the size fits your budget. The first match gives a fastest result. The reader can recompute this list using [native results alone](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/009/?track=final&origin=native), which yields 23 boundary rows.
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---:|---:|---:|---|
@@ -55,7 +55,7 @@ Of 571 accepted rows, **26** are nondominated. 3 of these use attested scores. R
 | [a5e528a8](https://api.yukon.org/api/submissions/a5e528a8-be25-4cc6-bf37-1f792a98e314) | `carni-ships` | — | native | 28.191322 | 40,028 | 1,128,442.221 | [04eff7bd7f](https://github.com/Layr-Labs/recursion.fast/commit/04eff7bd7f86e5405a6206eb9d2e6142d74bf8ce) |
 | [fdec5eea](https://api.yukon.org/api/submissions/fdec5eea-9ed4-4ccb-a120-6bf85b84caf7) | `carni-ships` | — | native | 28.564449 | 39,562 | 1,130,066.722 | [5f83dc4a43](https://github.com/Layr-Labs/recursion.fast/commit/5f83dc4a4376d46d2ae30f3c3fd7d15c9bad3f7a) |
 | [8be9866f](https://api.yukon.org/api/submissions/8be9866f-83f6-4930-b587-eef72eca807e) | `carni-ships` | — | native | 28.841882 | 39,558 | 1,140,927.152 | [f9746cc311](https://github.com/Layr-Labs/recursion.fast/commit/f9746cc311cfba5fa3313381e6e49c005c6c6041) |
-| [e2a865ba](https://api.yukon.org/api/submissions/e2a865ba-eb8f-4f57-a530-bf8c730b6e78) | `carni-ships` | — | native | 30.067712 | 39,297 | 1,181,570.862 | [3e26b93a7f](https://github.com/Layr-Labs/recursion.fast/commit/3e26b93a7fa4318564753361d9c38f54466cc43c) |
+| [af69df02](https://api.yukon.org/api/submissions/af69df02-0807-4d59-80be-cee845e8fb79) | `carni-ships` | — | native | 30.037251 | 39,185 | 1,177,009.700 | [3ef88410f0](https://github.com/Layr-Labs/recursion.fast/commit/3ef88410f072a3a5a5043e2e3e269caeed3f3e02) |
 | [e3d5ddc9](https://api.yukon.org/api/submissions/e3d5ddc9-e751-4961-991e-d64f3d734e39) | `carni-ships` | — | native | 30.085660 | 39,165 | 1,178,304.860 | [356b42fbc9](https://github.com/Layr-Labs/recursion.fast/commit/356b42fbc9fc905d4f490e0d641800ce72a41e3e) |
 | [fa775574](https://api.yukon.org/api/submissions/fa775574-c4e9-46cc-a011-4a7c6e20cf0e) | `GumbiiDigital` | — | native | 30.189673 | 39,160 | 1,182,227.594 | [ac56026f3f](https://github.com/Layr-Labs/recursion.fast/commit/ac56026f3f138f0145d9c23ffe6aa291f2efd0c2) |
 

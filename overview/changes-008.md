@@ -6,16 +6,18 @@ status: verified
 cites: []
 submissions: [2a186eb0-4b19-4b4a-a813-cadb4fd94700, 4a6b5bf6-8fa3-4750-b37e-49fbecba0ed5, a89c17c3-c1d4-44a9-b8f5-07827422819e, aa50fc02-6180-4815-8bc1-d1594c16c5f4, e2a865ba-eb8f-4f57-a530-bf8c730b6e78, e3d5ddc9-e751-4961-991e-d64f3d734e39, fa775574-c4e9-46cc-a011-4a7c6e20cf0e]
 relations:
-  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-009.md }
 ---
 
 # Where does a tighter budget change the choice?
 
-[Recursion.fast · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/008/)
+[Recursion.fast · 009](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/009/)
+
+**Historical comparison for [008](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-008/overview/changes-008.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 009 with 008](changes-009.md).
 
 Submissions created before **2026-12-26T14:00:00Z**. Statuses read through **2026-12-26T14:28:36Z**. Later submissions belong to a later edition.
 
-Two of the three new native acceptances change the shortest recorded time under a byte limit. Both product leaders held. The table compares [007](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-007/data/records.json) and [008](../data/records.json) using each track’s charged size. Times are rounded for display. A difference between individual runs does not establish a repeatable speedup.
+Two of the three new native acceptances change the shortest recorded time under a byte limit. Both product leaders held. The table compares [007](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-007/data/records.json) and [008](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-008/data/records.json) using each track’s charged size. Times are rounded for display. A difference between individual runs does not establish a repeatable speedup.
 
 | Track | Byte limit, inclusive | Fastest in 007 | Fastest in 008 | Seconds in 008 | Time saved in ms |
 |---|---:|---|---|---:|---:|
@@ -50,4 +52,4 @@ For each track, combine the distinct charged sizes from both editions. At each s
 
 For each new entry the submitted and evaluated revisions match, and Yukon shows no promotion status. Both Maximum entries propose aa50fc02 as a dependency. The Final entry proposes fa775574. All three additions are pending. None has a verified parent. [Earlier comparison](changes-007.md) · [Source and attribution checks](../COMMONS.md)
 
-**Signed history.** Edition 006 succeeded public 004. We signed 005 locally and found three nonportable graph identifiers. It failed portability validation and never had a separate public release. Its records remain in signed history. Strict history validation still fails on that graph. Use the selected 008 approval for this edition.
+[Signed history and the 005 limitation](../COMMONS.md).
