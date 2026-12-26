@@ -1,0 +1,198 @@
+{
+  "schema": "yukon-commons-negatives/1",
+  "challenge": "eigenlabs/recursion-fast",
+  "licence": "CC0-1.0",
+  "as_of": "2026-12-26",
+  "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
+  "negatives": [
+    {
+      "id": "outcome-cancelled",
+      "title": "Cancelled runs",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-cancelled.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method.",
+      "revisit_if": "Keep the ID for history. Only a completed evaluation can support a performance comparison.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "cancelled",
+      "rows": 11
+    },
+    {
+      "id": "outcome-failed-run",
+      "title": "The combined workflow step failed",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-failed-run.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method.",
+      "revisit_if": "This step spans several operations. Check the incident against the run before attributing it to any one operation. A failure here has no official vector.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "failed-run",
+      "rows": 30
+    },
+    {
+      "id": "outcome-failed-setup",
+      "title": "Setup stopped before measurement",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-failed-setup.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method.",
+      "revisit_if": "Verify the public run and confirm that setup completed before drawing conclusions from another attempt. The exit code alone does not establish the underlying cause.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "failed-setup",
+      "rows": 13
+    },
+    {
+      "id": "outcome-failed-unknown",
+      "title": "No verified failure step",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-failed-unknown.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method.",
+      "revisit_if": "Seek a matching run and job log if still available. Until then the system records a failure with no verified step. Do not infer a cause.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "failed-unknown",
+      "rows": 2
+    },
+    {
+      "id": "outcome-rejected-build",
+      "title": "Build or source checks",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-rejected-build.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method.",
+      "revisit_if": "Confirm the declared entry directory and run the pinned local build. Save the first failing phase separately. A source or build refusal does not estimate proof size or time.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "rejected-build",
+      "rows": 35
+    },
+    {
+      "id": "outcome-rejected-output",
+      "title": "Final output did not pass",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-rejected-output.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method.",
+      "revisit_if": "Recheck the final output against the official verifier and limits at its original revision. A rejected attempt has no ranked time or size. Preserve the official checks.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "rejected-output",
+      "rows": 6
+    },
+    {
+      "id": "outcome-rejected-runtime",
+      "title": "A run stopped before scoring",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-rejected-runtime.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method.",
+      "revisit_if": "Separate setup, certification and timed execution. Reproduce the named phase on the pinned runner before comparing measurements. Do not put an elapsed timeout in the score column.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "rejected-runtime",
+      "rows": 55
+    },
+    {
+      "id": "tree-equality",
+      "title": "A Git tree alone cannot predict an exact result",
+      "kind": "counterexample",
+      "page": "negatives/tree-equality.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "Two accepted rows with the same evaluated Git tree and track must have identical published vectors.",
+      "revisit_if": "For any stronger repeatability claim, match the input stream, runner, build, evaluation rules and timing protocol as well.",
+      "leads": [
+        "repeatability"
+      ],
+      "cites": [
+        "hoefler2015"
+      ],
+      "submissions": [
+        "00f22fb7-e65d-4e3f-aabd-9be370c5341e",
+        "72341a2c-73d6-48de-9170-4152932e010b",
+        "63235367-3425-4d70-903f-5d844d1fe203",
+        "03a4c955-9d9e-4dc2-a6d1-3f88b6f9c457",
+        "1f095844-5dff-40d6-86ad-ecb465fa0958",
+        "78257ca8-4cbc-4e66-a1f1-917f0bbee2ec",
+        "7624574e-550d-46a6-937a-d02ec91a1e36",
+        "e2a865ba-eb8f-4f57-a530-bf8c730b6e78",
+        "6bcae4b0-217e-47fa-b84d-43cce8473632",
+        "39e2b517-0b71-45fb-bd45-cf3b7e9b57dc",
+        "5beb64e8-617c-465a-a0e4-aaf599695980",
+        "0187e50b-85f0-47ff-84d8-65fec1698901",
+        "c0703a30-9b1e-4dca-b27c-f4b1d2287fb1"
+      ]
+    },
+    {
+      "id": "budget-gap-limit",
+      "title": "Look for a faster final result at 50,981 bytes",
+      "kind": "lead-limit",
+      "page": "leads/budget-gap.md",
+      "status": "active-lead",
+      "claim_ruled_out": "A low product at 50,982 bytes cannot meet this stricter budget. The gap between available submissions supplies no lower bound on the work needed to close it.",
+      "revisit_if": "Revisit when a qualifying measurement or the application budget changes.",
+      "leads": [
+        "budget-gap"
+      ],
+      "cites": [
+        "kung1975"
+      ],
+      "submissions": [
+        "db6fc781-2bf8-471d-9d2e-3e1fb3477af6",
+        "c988bfa4-9ec6-448d-8018-ddfeca20258e",
+        "59637fe0-9e2a-428c-97f7-b75cb9d54291"
+      ]
+    },
+    {
+      "id": "size-accounting-limit",
+      "title": "Check that a results table charges the correct size",
+      "kind": "lead-limit",
+      "page": "leads/size-accounting.md",
+      "status": "benchmark-ready",
+      "claim_ruled_out": "A correct arithmetic conversion cannot transfer eligibility to the other track. A missing maximum cannot be reconstructed from the final bytes.",
+      "revisit_if": "Ask for a separate official evaluation when testing another track.",
+      "leads": [
+        "size-accounting"
+      ],
+      "cites": [],
+      "submissions": [
+        "db6fc781-2bf8-471d-9d2e-3e1fb3477af6",
+        "6fc613b7-6130-478f-ba7f-f0b8cb9a7af2",
+        "29274b08-5d57-42e3-a1ce-cc5705c826a2"
+      ]
+    },
+    {
+      "id": "repeatability-limit",
+      "title": "Separate a timing difference from a reproducible gain",
+      "kind": "lead-limit",
+      "page": "leads/repeatability.md",
+      "status": "proof-obligation",
+      "claim_ruled_out": "A shared Git tree alone cannot control the input stream or measurement environment. A single published time difference does not establish a stable speed advantage.",
+      "revisit_if": "Revisit with matched inputs, all observed runs and the exact build configuration.",
+      "leads": [
+        "repeatability"
+      ],
+      "cites": [
+        "hoefler2015"
+      ],
+      "submissions": [
+        "00f22fb7-e65d-4e3f-aabd-9be370c5341e",
+        "72341a2c-73d6-48de-9170-4152932e010b",
+        "63235367-3425-4d70-903f-5d844d1fe203",
+        "03a4c955-9d9e-4dc2-a6d1-3f88b6f9c457",
+        "1f095844-5dff-40d6-86ad-ecb465fa0958",
+        "78257ca8-4cbc-4e66-a1f1-917f0bbee2ec"
+      ]
+    }
+  ]
+}

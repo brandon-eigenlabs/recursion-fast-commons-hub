@@ -1,0 +1,41 @@
+---
+id: 59637fe0-9e2a-428c-97f7-b75cb9d54291
+title: "Final · 59637fe0 · 51,432 bytes"
+role: submission-note
+status: verified
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: concepts/budget-frontier.md }
+---
+
+# Final · 59637fe0 · 51,432 bytes
+
+[Recursion.fast · 006](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/)
+
+**A nearby result with a smaller product than many frontier entries, yet dominated.**
+
+| Public record | Value |
+|---|---|
+| Submission | [59637fe0-9e2a-428c-97f7-b75cb9d54291](https://api.yukon.org/api/submissions/59637fe0-9e2a-428c-97f7-b75cb9d54291) |
+| Submitted by | `GumbiiDigital` |
+| Coauthors | — |
+| Track | `final-proof-size` |
+| Status | accepted · native |
+| Promotion | null on Yukon · `none` in the normalized data |
+| Full track, both origins | dominated |
+| Evaluated commit | [60f85f2ee59b5caf176c6aaea609bfcb62e19230](https://github.com/Layr-Labs/recursion.fast/commit/60f85f2ee59b5caf176c6aaea609bfcb62e19230) |
+| Submission tree | `858e57b2cb2715fba7b8838ae1fb470b02092d8b` |
+| Created | 2026-12-24T21:17:28.726Z |
+| Score evidence | 2026-12-24T21:59:30.138377+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| Validity evidence | 2026-12-24T21:59:30.138377+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| [Attribution](https://api.yukon.org/api/submissions/59637fe0-9e2a-428c-97f7-b75cb9d54291/attribution) | 7 pending additions, 0 accepted edges |
+
+## Check the measurement
+
+The judgment vector gives **5.294047819450498 s × 51,432 bytes**, stored as **272283.467449978 s·B**. Yukon’s separate scalar field reads `272283.467449978`. Final bytes 51,432. Peak bytes 281,976. A dash means unavailable. The raw fields allow a check of the charged size.
+
+2 rows dominate it on the full track. [db6fc781](https://api.yukon.org/api/submissions/db6fc781-2bf8-471d-9d2e-3e1fb3477af6) records 5.152620923006907 s and 50,982 bytes, for 262690.91989673814 s·B.
+
+[Read the comparison](../concepts/budget-frontier.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).

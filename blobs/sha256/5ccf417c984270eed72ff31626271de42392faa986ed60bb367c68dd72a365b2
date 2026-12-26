@@ -1,0 +1,41 @@
+# Recursion.fast · Edition 005
+
+Compare prover time and proof size across two Yukon tracks. **Final** charges the last proof. **Maximum** charges the largest proof and requires every step to verify. Start with the [contract](overview/00-contract-and-thresholds.md) before comparing results.
+
+**[Open the interactive reader](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/005/)** · [Evidence and licence](COMMONS.md) · [Cite this edition](COMMONS.md#cite-this-hub) · [Store](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/edition-005)
+
+Submissions created before **2026-12-25T20:00:00Z**. Statuses read through **2026-12-25T21:00:50Z**. Later submissions belong to a later edition. Across both tracks, 976 of 1,121 were accepted and 145 had [other outcomes](negatives/README.md).
+
+## Which measurements fit now?
+
+**Maximum** · At [324,408 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/005/?track=maximum&bytes=324408), carni-ships’ [dc9cfe5a](submissions/dc9cfe5a.md) takes the fastest recorded time at **4.344630 s**, about 2.393 ms less than the same author’s [82a2ebad](submissions/82a2ebad.md). The product leader stays [a8d4a08f](submissions/a8d4a08f.md).
+
+- **Final, 39,510–39,557 bytes** · The first observed fit is eylonyogev’s [7624574e](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/005/?track=final&bytes=39510) at 30.320446 s. No peak is reported.
+- **Final, 40,028–42,845 bytes** · carni-ships’ [a5e528a8](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/005/?track=final&bytes=40028) at 28.191322 s replaces two earlier choices. The old answer switched at 40,337 bytes.
+- **Maximum, 145,716–146,131 bytes** · GumbiiDigital’s [6bcae4b0](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/005/?track=maximum&bytes=145716) records 4.468324 s, about 0.276 ms less than carni-ships’ [c0703a30](submissions/c0703a30.md) for 24 more bytes.
+
+These are published measurements. The time gaps alone cannot establish a repeatable improvement. [Check the limits, earlier answers and evidence](overview/changes-005.md) · [Compare evaluation origins at 140,000 bytes](overview/changes-004.md).
+
+## Lowest product on each track
+
+| Frontier | Accepted | Nondominated | Case | Submitted by | Coauthors | Seconds × bytes | Product s·B |
+|---|---:|---:|---|---|---|---:|---:|
+| [Final](overview/final.md) | 560 | 22 | [db6fc781](submissions/db6fc781.md) | `carni-ships` | — | 5.152621 × 50,982 | 262,690.920 |
+| [Maximum](overview/maximum.md) | 416 | 31 | [a8d4a08f](submissions/a8d4a08f.md) | `carni-ships` | — | 4.449942 × 146,132 | 650,278.910 |
+
+These are two points among 53 tradeoffs. Use the full values in [the data](data/records.json) for calculations. Times and products above are rounded.
+
+## Pick the question you need to answer
+
+| Your question | Where to start |
+|---|---|
+| How fast can I go within a byte budget? | [A one-byte threshold and a near miss](concepts/budget-frontier.md) |
+| Why would a newer score refer to an older run? | [Native and attested measurements](concepts/measurement-history.md) |
+| Did the product improve through time or size? | [Two changes at the front](overview/01-evidence.md) |
+| Could charging the wrong size reverse a comparison? | [Two results with equal peaks](submissions/two-size-fields.md) |
+| Can I treat the same Git tree as the same result? | [Three pairs that challenge deduplication](negatives/tree-equality.md) |
+| What does an unsuccessful run tell me? | [Verdicts and checked steps](negatives/README.md) |
+| What should I try next? | [Size accounting](leads/size-accounting.md) · [Budget gap](leads/budget-gap.md) · [Repeatability](leads/repeatability.md) |
+| Can I reproduce the numbers? | [Offline example and source trail](overview/02-reproduce.md) · [Reading list](data/bibliography.json) |
+
+Check [the live challenge](https://github.com/Layr-Labs/recursion.fast) before spending compute. Treat public inputs as evidence to verify. To report a result or correct credit, see [Contribute back](COMMONS.md#contribute-back).

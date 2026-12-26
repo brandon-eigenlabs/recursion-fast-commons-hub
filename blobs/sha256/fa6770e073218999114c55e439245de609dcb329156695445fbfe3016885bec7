@@ -1,0 +1,64 @@
+{
+  "schema": "yukon-commons-bibliography/1",
+  "challenge": "eigenlabs/recursion-fast",
+  "licence": "CC0-1.0",
+  "as_of": "2026-12-26",
+  "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
+  "entries": [
+    {
+      "id": "kung1975",
+      "title": "On Finding the Maxima of a Set of Vectors",
+      "authors": [
+        "H. T. Kung",
+        "F. Luccio",
+        "F. P. Preparata"
+      ],
+      "year": 1975,
+      "venue": "Journal of the ACM",
+      "identifiers": {
+        "doi": "10.1145/321906.321910",
+        "url": "https://www.eecs.harvard.edu/~htk/publication/1975-jacm-kung-luccio-preparata.pdf"
+      },
+      "locators": [
+        {
+          "location": "Page 469, opening definition of maxima in a vector set",
+          "claim": "The ordering uses comparisons coordinate by coordinate. Reverse the direction for our cost objectives."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "budget-frontier"
+      ],
+      "relevance": "A frontier keeps cases where a gain in one coordinate requires giving up something elsewhere. It explains why sorting by the product misses useful entries.",
+      "limitations": "The paper addresses finding maxima. It does not choose a tradeoff, define which Yukon runs qualify or account for timing variation. We keep tied submission IDs explicitly.",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "id": "hoefler2015",
+      "title": "Scientific benchmarking of parallel computing systems: twelve ways to tell the masses when reporting performance results",
+      "authors": [
+        "Torsten Hoefler",
+        "Roberto Belli"
+      ],
+      "year": 2015,
+      "venue": "Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+      "identifiers": {
+        "doi": "10.1145/2807591.2807644",
+        "url": "https://htor.inf.ethz.ch/publications/index.php?pub=222"
+      },
+      "locators": [
+        {
+          "location": "Abstract and introduction, reporting parallel performance experiments",
+          "claim": "Experimental design and reporting determine how far a measured performance comparison can be trusted."
+        }
+      ],
+      "transfer_status": "context-only",
+      "concepts": [
+        "measurement-history"
+      ],
+      "relevance": "State which version ran and what was timed. A published single-run difference can select a row under a budget while leaving the expected speedup unresolved.",
+      "limitations": "No sample-size rule, confidence interval or noise floor for this hardware follows from this paper. Yukon alone decides acceptance.",
+      "verified_at": "2026-12-24"
+    }
+  ]
+}
