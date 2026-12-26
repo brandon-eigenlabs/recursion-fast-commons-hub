@@ -1,0 +1,41 @@
+---
+id: 3841ee1b-5a1f-439e-a814-4b8589d5d176
+title: "Final · 3841ee1b · 49,202 bytes"
+role: submission-note
+status: verified
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-007.md }
+---
+
+# Final · 3841ee1b · 49,202 bytes
+
+[Recursion.fast · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/008/)
+
+**An acceptance can miss the boundary. Compare 0c61a0a5. It fits in fewer bytes and has a shorter recorded time and lower product.**
+
+| Public record | Value |
+|---|---|
+| Submission | [3841ee1b-5a1f-439e-a814-4b8589d5d176](https://api.yukon.org/api/submissions/3841ee1b-5a1f-439e-a814-4b8589d5d176) |
+| Submitted by | `carni-ships` |
+| Coauthors | — |
+| Track | `final-proof-size` |
+| Status | accepted · native |
+| Promotion | null on Yukon · `none` in the normalized data |
+| Full track, both origins | dominated |
+| Evaluated commit | [ceee8479c811a39f4f37247a25814bc7ee9524aa](https://github.com/Layr-Labs/recursion.fast/commit/ceee8479c811a39f4f37247a25814bc7ee9524aa) |
+| Submission tree | `63e818bdacd58c472bb6d670faa2bc30240ee33a` |
+| Created | 2026-12-26T05:54:25.087Z |
+| Score evidence | 2026-12-26T06:38:45.439383+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| Validity evidence | 2026-12-26T06:38:45.439383+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| [Attribution](https://api.yukon.org/api/submissions/3841ee1b-5a1f-439e-a814-4b8589d5d176/attribution) | 1 pending addition, 0 accepted edges |
+
+## Check the measurement
+
+The judgment vector gives **10.14110552961938 s × 49,202 bytes**, stored as **498962.6742683328 s·B**. Yukon’s separate scalar field reads `498962.674268333`. Final bytes 49,202. Peak bytes 281,976. A dash means unavailable. The raw fields allow a check of the charged size.
+
+2 rows dominate it on the full track. [0c61a0a5](https://api.yukon.org/api/submissions/0c61a0a5-61d3-4b77-b06e-61def1fa0579) records 10.093551968224347 s and 48,690 bytes, for 491455.04533284344 s·B.
+
+[Read the comparison](../overview/changes-007.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
