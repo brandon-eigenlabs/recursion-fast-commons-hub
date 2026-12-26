@@ -2,7 +2,7 @@
   "schema": "yukon-commons-negatives/1",
   "challenge": "eigenlabs/recursion-fast",
   "licence": "CC0-1.0",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
   "negatives": [
     {
@@ -31,7 +31,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "failed-run",
-      "rows": 29
+      "rows": 30
     },
     {
       "id": "outcome-failed-setup",
@@ -73,7 +73,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "rejected-build",
-      "rows": 28
+      "rows": 35
     },
     {
       "id": "outcome-rejected-output",
@@ -101,7 +101,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "rejected-runtime",
-      "rows": 50
+      "rows": 55
     },
     {
       "id": "tree-equality",
@@ -123,7 +123,14 @@
         "63235367-3425-4d70-903f-5d844d1fe203",
         "03a4c955-9d9e-4dc2-a6d1-3f88b6f9c457",
         "1f095844-5dff-40d6-86ad-ecb465fa0958",
-        "78257ca8-4cbc-4e66-a1f1-917f0bbee2ec"
+        "78257ca8-4cbc-4e66-a1f1-917f0bbee2ec",
+        "7624574e-550d-46a6-937a-d02ec91a1e36",
+        "e2a865ba-eb8f-4f57-a530-bf8c730b6e78",
+        "6bcae4b0-217e-47fa-b84d-43cce8473632",
+        "39e2b517-0b71-45fb-bd45-cf3b7e9b57dc",
+        "5beb64e8-617c-465a-a0e4-aaf599695980",
+        "0187e50b-85f0-47ff-84d8-65fec1698901",
+        "c0703a30-9b1e-4dca-b27c-f4b1d2287fb1"
       ]
     },
     {
@@ -142,7 +149,7 @@
       ],
       "submissions": [
         "db6fc781-2bf8-471d-9d2e-3e1fb3477af6",
-        "78046f5b-aacd-4a17-8bf4-918edaf62131",
+        "c988bfa4-9ec6-448d-8018-ddfeca20258e",
         "59637fe0-9e2a-428c-97f7-b75cb9d54291"
       ]
     },

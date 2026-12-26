@@ -6,14 +6,16 @@ status: verified
 cites: []
 submissions: [01a36606-eeae-431d-8259-acdd3779eb3d, 4a6b5bf6-8fa3-4750-b37e-49fbecba0ed5, c7f4725b-56c0-4ecb-8038-bd8361b75222, 4b8a70c9-b2ab-4aa9-97c4-bebb432ec278, cc9ae0a8-6280-4789-8667-95c122957c75, e7be2f02-0edb-40c8-8dd1-b48920232de7, 069d9b23-75b8-4ac6-ac20-82d3bac02264, 519232ae-7046-4240-bc1e-44d59372011a, 5774cc35-8c21-40d5-bfab-dee6a829208c, 9bad731d-ea00-461e-8c08-ef19e0a86ea6, c6dc5879-ad86-4fda-9dde-12826e3f4139, fca0be94-b98c-4ef7-bdd3-e57a3370afde, 65bf4793-bffe-4943-a147-4fa9bfdfff44, 878ccf50-ea08-4369-a275-4eac90274a54]
 relations:
-  - { rel: related, target: overview/changes-003.md }
+  - { rel: related, target: overview/changes-006.md }
 ---
 
 # Which byte limits changed in 002?
 
-[Recursion.fast · 004](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/004/)
+[Recursion.fast · 006](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/)
 
-**Historical comparison.** [001 records](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-001/data/records.json) · [002 records](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-002/data/records.json) · [Original at wiki-002](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-002/overview/changes-002.md) · [Native supplement at wiki-003](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-003/overview/changes-002.md) · [Current change](changes-004.md)
+**Historical comparison through [004](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-004/overview/changes-002.md).** The two additional native comparisons now show the authors alongside the links. The earlier data and outcomes have not changed. [Read the 006 results](changes-006.md). Times and statements below describe the earlier editions. Case links open the updated case files.
+
+**Historical comparison.** [001 records](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-001/data/records.json) · [002 records](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-002/data/records.json) · [Original at wiki-002](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-002/overview/changes-002.md) · [Native supplement at wiki-003](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-003/overview/changes-002.md) · [Change in 004](changes-004.md)
 
 All ranges include both endpoints. No choice changed with only attested entries.
 
@@ -35,7 +37,7 @@ Two further changes appear on **Maximum** with **Native only**. At either end of
 
 | Inclusive range | Native in 001 | Native in 002 |
 |---|---|---|
-| 119,168–119,551 | [519232ae](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/001/?track=maximum&bytes=119168&origin=native) | [5774cc35](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/?track=maximum&bytes=119168&origin=native) |
-| 119,872–120,863 | [9bad731d](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/001/?track=maximum&bytes=119872&origin=native) | [c6dc5879](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/?track=maximum&bytes=119872&origin=native) |
+| 119,168–119,551 | `yudduy` [519232ae](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/001/?track=maximum&bytes=119168&origin=native) | `carni-ships` [5774cc35](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/?track=maximum&bytes=119168&origin=native) |
+| 119,872–120,863 | `yudduy` [9bad731d](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/001/?track=maximum&bytes=119872&origin=native) | `carni-ships` [c6dc5879](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/?track=maximum&bytes=119872&origin=native) |
 
 Try [119,551](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/?track=maximum&bytes=119551&origin=native) and [119,552](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/002/?track=maximum&bytes=119552&origin=native) for the upper edge of the first interval. At the latter limit both earlier editions select [878ccf50](https://api.yukon.org/api/submissions/878ccf50-ea08-4369-a275-4eac90274a54).

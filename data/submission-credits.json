@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "eigenlabs/recursion-fast",
-  "captured_at": "2026-12-25T14:25:03.332923Z",
+  "captured_at": "2026-12-26T05:58:12.159035Z",
   "licence": "CC0-1.0",
   "rights_notice": "CC0 1.0 covers the Hub\u2019s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors\u2019 terms.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
@@ -144,6 +144,19 @@
     {"submission_id": "14c2410d-11f4-4303-858b-a408ab641b51", "status": "rejected", "submitted_by": "GumbiiDigital", "coauthors": []},
     {"submission_id": "7c65212d-a664-4a59-b76f-9ca8c74271c0", "status": "rejected", "submitted_by": "GumbiiDigital", "coauthors": []},
     {"submission_id": "de8ea92d-b195-4c19-aac2-fd16e66228c0", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
-    {"submission_id": "8b6433fc-2430-45ed-8fc4-cee7ff49fea3", "status": "failed", "submitted_by": "carni-ships", "coauthors": []}
+    {"submission_id": "8b6433fc-2430-45ed-8fc4-cee7ff49fea3", "status": "failed", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "f66d25cc-b4c5-494d-ab98-2b6c2ad87c6b", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "a630c507-68b6-45bb-bd8f-04bcd6cd4a12", "status": "rejected", "submitted_by": "eylonyogev", "coauthors": []},
+    {"submission_id": "cf21ba87-3860-40fd-a70c-d6c119cf4dc2", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "2844ae31-fc43-44ef-92a8-9df33278fec3", "status": "rejected", "submitted_by": "eylonyogev", "coauthors": []},
+    {"submission_id": "73f06c1d-7fd6-4b1b-adaf-513304a00158", "status": "failed", "submitted_by": "eylonyogev", "coauthors": []},
+    {"submission_id": "854f663c-ac3a-4c99-abf9-cbf73bb0d92d", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "5cf0e34a-ef24-4904-be5d-a1f24b035d95", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "a0c4dd1e-592a-4657-9cae-d15e335986b9", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "21dbdd79-7152-471b-a4bc-707a58106047", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "604663df-68a7-4205-ac81-14a1a8f44a6e", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "73079c93-f66e-46cc-91da-a6fe511b7ded", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "d056d53e-5cfb-4bc9-b99d-f418900518b4", "status": "rejected", "submitted_by": "GumbiiDigital", "coauthors": []},
+    {"submission_id": "5bc5ab61-b1c7-46ae-9199-1347f1b6fb8d", "status": "rejected", "submitted_by": "GumbiiDigital", "coauthors": []}
   ]
 }

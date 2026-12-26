@@ -12,11 +12,11 @@ relations:
 
 # Build or source checks
 
-[Recursion.fast · 004](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/004/)
+[Recursion.fast · 006](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/)
 
 [All outcomes](README.md) · [Machine-readable rows](../data/unaccepted.json) · [Corrections](../COMMONS.md#contribute-back)
 
-**28 records.** Rejected with a reason beginning with “the solution does not build”, “prover build”, “gate”, “source rule” or “lean/Solution.lean is missing”. An ellipsis marks a literal reason prefix. See the official record for the complete field.
+**35 records.** Rejected with a reason beginning with “the solution does not build”, “prover build”, “gate”, “source rule” or “lean/Solution.lean is missing”. An ellipsis marks a literal reason prefix. See the official record for the complete field.
 
 No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method. Confirm the declared entry directory and run the pinned local build. Save the first failing phase separately. A source or build refusal does not estimate proof size or time.
 
@@ -50,3 +50,10 @@ No accepted vector for these submission IDs in this capture. The verdict cannot 
 | [cfa3c3ef-b765-4f79-8572-c73471f5632e](https://api.yukon.org/api/submissions/cfa3c3ef-b765-4f79-8572-c73471f5632e) | Final | carni-ships | — | rejected | the solution does not build (1) … |
 | [42ad2d11-1602-4867-bc8b-232ac30783de](https://api.yukon.org/api/submissions/42ad2d11-1602-4867-bc8b-232ac30783de) | Final | carni-ships | — | rejected | the solution does not build (1) … |
 | [34f95ed2-ba84-43a1-b89f-7539c9125ba4](https://api.yukon.org/api/submissions/34f95ed2-ba84-43a1-b89f-7539c9125ba4) | Maximum | GumbiiDigital | — | rejected | prover build: gcc exited with 1 |
+| [f66d25cc-b4c5-494d-ab98-2b6c2ad87c6b](https://api.yukon.org/api/submissions/f66d25cc-b4c5-494d-ab98-2b6c2ad87c6b) | Final | carni-ships | — | rejected | prover build: gcc exited with 1 |
+| [cf21ba87-3860-40fd-a70c-d6c119cf4dc2](https://api.yukon.org/api/submissions/cf21ba87-3860-40fd-a70c-d6c119cf4dc2) | Final | carni-ships | — | rejected | prover build: gcc exited with 1 |
+| [5cf0e34a-ef24-4904-be5d-a1f24b035d95](https://api.yukon.org/api/submissions/5cf0e34a-ef24-4904-be5d-a1f24b035d95) | Maximum | carni-ships | — | rejected | the solution does not build (1) … |
+| [a0c4dd1e-592a-4657-9cae-d15e335986b9](https://api.yukon.org/api/submissions/a0c4dd1e-592a-4657-9cae-d15e335986b9) | Maximum | carni-ships | — | rejected | the solution does not build (1) … |
+| [21dbdd79-7152-471b-a4bc-707a58106047](https://api.yukon.org/api/submissions/21dbdd79-7152-471b-a4bc-707a58106047) | Maximum | carni-ships | — | rejected | the solution does not build (1) … |
+| [604663df-68a7-4205-ac81-14a1a8f44a6e](https://api.yukon.org/api/submissions/604663df-68a7-4205-ac81-14a1a8f44a6e) | Maximum | carni-ships | — | rejected | the solution does not build (1) … |
+| [73079c93-f66e-46cc-91da-a6fe511b7ded](https://api.yukon.org/api/submissions/73079c93-f66e-46cc-91da-a6fe511b7ded) | Maximum | carni-ships | — | rejected | the solution does not build (1) … |

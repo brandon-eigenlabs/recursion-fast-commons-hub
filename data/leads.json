@@ -2,14 +2,14 @@
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/recursion-fast",
   "licence": "CC0-1.0",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "leads": [
     {
       "id": "budget-gap",
       "title": "Look for a faster final result at 50,981 bytes",
       "state": "active-lead",
       "hypothesis": "A native final entry below the 50,982-byte step might reduce the wait imposed by a strict budget.",
-      "test_protocol": "Freeze a final-track budget of 50,981 bytes. Start with 78046f5b at 10.125650 s. Check any proposed replacement against the unrounded incumbent and all native accepted entries. Record exact input, runner, commit, proof bytes and all timings. Compare matched repeats before claiming an expected improvement.",
+      "test_protocol": "Freeze a final-track budget of 50,981 bytes. Start with c988bfa4 at 10.086641 s. Check any proposed replacement against the unrounded incumbent and all native accepted entries. Record exact input, runner, commit, proof bytes and all timings. Compare matched repeats before claiming an expected improvement.",
       "proof_or_resource_obligation": "Use the season’s full stream and official checks. Distinguish a local measurement from an accepted native vector. Verify the final size and every per-output cap.",
       "stop_criteria": "The candidate exceeds the budget, fails a required check or fails to improve on the comparison time. Record a tie separately. If a new incumbent arrives, refresh the comparison before continuing.",
       "cites": [
@@ -17,7 +17,7 @@
       ],
       "submissions": [
         "db6fc781-2bf8-471d-9d2e-3e1fb3477af6",
-        "78046f5b-aacd-4a17-8bf4-918edaf62131",
+        "c988bfa4-9ec6-448d-8018-ddfeca20258e",
         "59637fe0-9e2a-428c-97f7-b75cb9d54291"
       ],
       "concepts": [
