@@ -1,0 +1,31 @@
+---
+id: kung1975
+title: "On Finding the Maxima of a Set of Vectors"
+role: paper-note
+status: verified
+cites: []
+submissions: []
+relations:
+  - { rel: related, target: concepts/budget-frontier.md }
+  - { rel: cites, target: https://doi.org/10.1145/321906.321910 }
+---
+
+# On Finding the Maxima of a Set of Vectors
+
+[Recursion.fast · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/007/)
+
+**H. T. Kung, F. Luccio, F. P. Preparata** · 1975 · Journal of the ACM · pp. 469-476
+
+[Publisher](https://doi.org/10.1145/321906.321910) · [Authors’ publication page or copy](https://www.eecs.harvard.edu/~htk/publication/1975-jacm-kung-luccio-preparata.pdf) · [Citation data](../data/bibliography.json)
+
+## Where to read
+
+Page 469, opening definition of maxima in a vector set. The ordering uses comparisons coordinate by coordinate. Reverse the direction for our cost objectives.
+
+## How to use it here
+
+A frontier keeps cases where a gain in one coordinate requires giving up something elsewhere. It explains why sorting by the product misses useful entries. Start with two rows from the same track. Discard a row only if the other is at least as good in each coordinate and strictly better in one. A result that saves a byte but adds a second survives this comparison. Another row could still dominate it. Check all rows.
+
+The paper addresses finding maxima. It does not choose a tradeoff, define which Yukon runs qualify or account for timing variation. We keep tied submission IDs explicitly.
+
+[See the application](../concepts/budget-frontier.md).

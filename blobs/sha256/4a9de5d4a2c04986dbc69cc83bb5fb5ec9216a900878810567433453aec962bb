@@ -1,0 +1,41 @@
+---
+id: 941f0e95-16c5-4203-bc19-72f579f56c88
+title: "Final · 941f0e95 · 48,434 bytes"
+role: submission-note
+status: verified
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-007.md }
+---
+
+# Final · 941f0e95 · 48,434 bytes
+
+[Recursion.fast · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/007/)
+
+**Fastest on Final for limits from 48,434 through 48,689 bytes. The peak was 281,976 bytes. This is a last-proof comparison only.**
+
+| Public record | Value |
+|---|---|
+| Submission | [941f0e95-16c5-4203-bc19-72f579f56c88](https://api.yukon.org/api/submissions/941f0e95-16c5-4203-bc19-72f579f56c88) |
+| Submitted by | `carni-ships` |
+| Coauthors | — |
+| Track | `final-proof-size` |
+| Status | accepted · native |
+| Promotion | null on Yukon · `none` in the normalized data |
+| Full track, both origins | on the frontier |
+| Evaluated commit | [def40a98401c776f4d1fd64f46f9bd0721a6565c](https://github.com/Layr-Labs/recursion.fast/commit/def40a98401c776f4d1fd64f46f9bd0721a6565c) |
+| Submission tree | `d7bd54c246cce22f24dd7f102407ef03a49564cd` |
+| Created | 2026-12-26T06:50:05.313Z |
+| Score evidence | 2026-12-26T07:34:18.039964+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| Validity evidence | 2026-12-26T07:34:18.039964+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| [Attribution](https://api.yukon.org/api/submissions/941f0e95-16c5-4203-bc19-72f579f56c88/attribution) | 1 pending addition, 0 accepted edges |
+
+## Check the measurement
+
+The judgment vector gives **10.160487736808136 s × 48,434 bytes**, stored as **492113.06304456526 s·B**. Yukon’s separate scalar field reads `492113.063044565`. Final bytes 48,434. Peak bytes 281,976. A dash means unavailable. The raw fields allow a check of the charged size.
+
+No accepted row on this track in the cohort is at least as good on all three coordinates and strictly better on one.
+
+[Read the comparison](../overview/changes-007.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
