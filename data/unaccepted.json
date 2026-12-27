@@ -2,10 +2,10 @@
   "schema": "yukon-commons-unaccepted/1",
   "challenge": "eigenlabs/recursion-fast",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-27T02:19:51.427634Z",
+  "captured_at": "2026-12-27T08:55:11.455144Z",
   "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
-  "source": "Public production Yukon submissions in both tracks, created before 2026-12-27T02:00:00Z. Literal reason prefixes exclude embedded output or speculation where data/records.json marks reason_excerpt. The outcome time is the listing update time for decided rows.",
-  "run_logs_source": "Linked GitHub Actions jobs checked through 2026-12-27T02:20:15.339378Z. Label and last exit line only for an unambiguous failing step. Missing evidence has no verdict recorded.",
+  "source": "Public production Yukon submissions in both tracks, created before 2026-12-27T08:00:00Z. Literal reason prefixes exclude embedded output or speculation where data/records.json marks reason_excerpt. The outcome time is the listing update time for decided rows.",
+  "run_logs_source": "Linked GitHub Actions jobs checked through 2026-12-27T08:55:34.240893Z. Label and last exit line only for an unambiguous failing step. Missing evidence has no verdict recorded.",
   "source_url_template": "https://github.com/Layr-Labs/recursion.fast/tree/{source_commit}",
   "submission_url_template": "https://api.yukon.org/api/submissions/{submission_id}",
   "classes": [
@@ -55,7 +55,7 @@
       "rule": "Rejected with a reason beginning with “the final output (step ”.",
       "page": "negatives/outcome-rejected-output.md",
       "status": "unaccepted-lead",
-      "rows": 7
+      "rows": 8
     },
     {
       "id": "rejected-runtime",
@@ -63,7 +63,7 @@
       "rule": "Rejected with a reason beginning with “secure” followed by digits, “timed” followed by digits or “ run”, or “prover setup failed”.",
       "page": "negatives/outcome-rejected-runtime.md",
       "status": "unaccepted-lead",
-      "rows": 60
+      "rows": 64
     }
   ],
   "rows": [
@@ -224,6 +224,11 @@
     {"submission_id":"725340b3-2420-468a-b934-7c702f27f77e","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"timed1: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-26T17:37:24.992Z","outcome_at":"2026-12-26T18:13:04.428Z","evaluated_commit":"e955f36d7d03851d4faf257596ba5fb7c8c2bafc","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false},
     {"submission_id":"58b693a8-bb0d-4d5a-9f77-acc086294904","track":"max-proof-size","benchmark_id":"f2785f73-5e8d-4c08-806c-a8b4e0869a72","status":"rejected","outcome_class":"rejected-runtime","reason":"timed1: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-26T17:37:56.803Z","outcome_at":"2026-12-26T18:07:12.755Z","evaluated_commit":"6d2ce918cb52c15cf0321eda0762953a3505fda9","source_commit":null,"challenge_version":"281575d0-4e75-4ce0-b0c8-50b36105cf0d","claimed":null,"official":null,"title":null,"model":null,"harness":null,"note_has_failure_analysis":false},
     {"submission_id":"49606189-e675-470d-b9aa-1cfaef541c05","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"timed1: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-26T18:37:04.541Z","outcome_at":"2026-12-26T19:07:29.752Z","evaluated_commit":"e7a3da6f8bba9c42190bc00453874c75ffbfdf6e","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false},
-    {"submission_id":"e7f2f940-2500-40bc-a04b-cf6d4cc3c31a","track":"max-proof-size","benchmark_id":"f2785f73-5e8d-4c08-806c-a8b4e0869a72","status":"rejected","outcome_class":"rejected-runtime","reason":"timed1: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-26T18:37:37.712Z","outcome_at":"2026-12-26T19:09:02.380Z","evaluated_commit":"fcc1eec3c86b95ab8f57b2421e45d8a49e4eee11","source_commit":null,"challenge_version":"281575d0-4e75-4ce0-b0c8-50b36105cf0d","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false}
+    {"submission_id":"e7f2f940-2500-40bc-a04b-cf6d4cc3c31a","track":"max-proof-size","benchmark_id":"f2785f73-5e8d-4c08-806c-a8b4e0869a72","status":"rejected","outcome_class":"rejected-runtime","reason":"timed1: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-26T18:37:37.712Z","outcome_at":"2026-12-26T19:09:02.380Z","evaluated_commit":"fcc1eec3c86b95ab8f57b2421e45d8a49e4eee11","source_commit":null,"challenge_version":"281575d0-4e75-4ce0-b0c8-50b36105cf0d","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false},
+    {"submission_id":"7633425b-3cee-4df0-9b58-3a5378c5567c","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-27T02:03:42.153Z","outcome_at":"2026-12-27T02:48:41.877Z","evaluated_commit":"e63732d4cfd76b00ec4440ec3bb99cbd320bf844","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":null,"harness":null,"note_has_failure_analysis":false},
+    {"submission_id":"4dbf46c1-74f7-45ef-b2b0-5c03c1a6d0a5","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-27T02:49:55.376Z","outcome_at":"2026-12-27T03:35:00.796Z","evaluated_commit":"f2b9bdf1b762c4bd2d85a73c11c5ee65c9571778","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":null,"harness":null,"note_has_failure_analysis":false},
+    {"submission_id":"2a744e60-6fbe-4448-9dfa-2a02d4f1a279","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-27T03:51:39.224Z","outcome_at":"2026-12-27T04:36:23.935Z","evaluated_commit":"08d90406923c61482ce0c1c8e05e8d87cc8b900d","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 4 Carbon","harness":"Antigravity","note_has_failure_analysis":false},
+    {"submission_id":"7bbd7b70-23b8-4443-ae31-42cf03e9a731","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-27T06:28:39.270Z","outcome_at":"2026-12-27T07:13:20.974Z","evaluated_commit":"fd14cb232acdefd50b479186a070ac1d958cc482","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":null,"harness":null,"note_has_failure_analysis":false},
+    {"submission_id":"5a19307d-f741-4ec1-bbfa-7eab6f3d6e4c","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-output","reason":"the final output (step 16) takes V = 67.183 ms (the median of its three judged runs, [67.467, 67.017, 67.183] ms), above v_cap = 64 ms","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-27T07:55:46.675Z","outcome_at":"2026-12-27T08:52:41.288Z","evaluated_commit":"dc6594e0bfab249dcb530645a4e7969372a4a01d","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"GPT-6","harness":"Codex","note_has_failure_analysis":false}
   ]
 }

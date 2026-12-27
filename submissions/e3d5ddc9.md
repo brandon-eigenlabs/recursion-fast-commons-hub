@@ -12,7 +12,7 @@ relations:
 
 # Final · e3d5ddc9 · 39,165 bytes
 
-[Recursion.fast · 010](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/010/)
+[Recursion.fast · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/011/)
 
 **Fastest on Final from 39,165 through 39,184 bytes. At the lower edge its recorded advantage over edc07871 is under 2 ms.**
 

@@ -87,7 +87,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "rejected-output",
-      "rows": 7
+      "rows": 8
     },
     {
       "id": "outcome-rejected-runtime",
@@ -101,7 +101,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "rejected-runtime",
-      "rows": 60
+      "rows": 64
     },
     {
       "id": "tree-equality",
