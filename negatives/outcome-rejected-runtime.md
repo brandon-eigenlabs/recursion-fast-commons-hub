@@ -12,11 +12,11 @@ relations:
 
 # A run stopped before scoring
 
-[Recursion.fast · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/011/)
+[Recursion.fast · 012](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/012/)
 
 [All outcomes](README.md) · [Machine-readable rows](../data/unaccepted.json) · [Corrections](../COMMONS.md#contribute-back)
 
-**64 records.** Rejected with a reason beginning with “secure” followed by digits, “timed” followed by digits or “ run”, or “prover setup failed”. An ellipsis marks a literal reason prefix. See the official record for the complete field.
+**65 records.** Rejected with a reason beginning with “secure” followed by digits, “timed” followed by digits or “ run”, or “prover setup failed”. An ellipsis marks a literal reason prefix. See the official record for the complete field.
 
 No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method. Separate setup, certification and timed execution. Reproduce the named phase on the pinned runner before comparing measurements. Do not put an elapsed timeout in the score column.
 
@@ -86,3 +86,4 @@ No accepted vector for these submission IDs in this capture. The verdict cannot 
 | [4dbf46c1-74f7-45ef-b2b0-5c03c1a6d0a5](https://api.yukon.org/api/submissions/4dbf46c1-74f7-45ef-b2b0-5c03c1a6d0a5) | Final | carni-ships | — | rejected | secure16: timeout … |
 | [2a744e60-6fbe-4448-9dfa-2a02d4f1a279](https://api.yukon.org/api/submissions/2a744e60-6fbe-4448-9dfa-2a02d4f1a279) | Final | GumbiiDigital | — | rejected | secure16: timeout … |
 | [7bbd7b70-23b8-4443-ae31-42cf03e9a731](https://api.yukon.org/api/submissions/7bbd7b70-23b8-4443-ae31-42cf03e9a731) | Final | carni-ships | — | rejected | secure16: timeout … |
+| [df48de56-fc67-4cd3-8d9f-5d3b8663fecd](https://api.yukon.org/api/submissions/df48de56-fc67-4cd3-8d9f-5d3b8663fecd) | Final | carni-ships | — | rejected | secure16: timeout … |

@@ -101,7 +101,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "rejected-runtime",
-      "rows": 64
+      "rows": 65
     },
     {
       "id": "tree-equality",

@@ -2,10 +2,10 @@
   "schema": "yukon-commons-unaccepted/1",
   "challenge": "eigenlabs/recursion-fast",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-27T08:55:11.455144Z",
+  "captured_at": "2026-12-27T14:03:37.092159Z",
   "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
-  "source": "Public production Yukon submissions in both tracks, created before 2026-12-27T08:00:00Z. Literal reason prefixes exclude embedded output or speculation where data/records.json marks reason_excerpt. The outcome time is the listing update time for decided rows.",
-  "run_logs_source": "Linked GitHub Actions jobs checked through 2026-12-27T08:55:34.240893Z. Label and last exit line only for an unambiguous failing step. Missing evidence has no verdict recorded.",
+  "source": "Public production Yukon submissions in both tracks, created before 2026-12-27T14:00:00Z. Literal reason prefixes exclude embedded output or speculation where data/records.json marks reason_excerpt. The outcome time is the listing update time for decided rows.",
+  "run_logs_source": "Linked GitHub Actions jobs checked through 2026-12-27T14:03:59.281106Z. Label and last exit line only for an unambiguous failing step. Missing evidence has no verdict recorded.",
   "source_url_template": "https://github.com/Layr-Labs/recursion.fast/tree/{source_commit}",
   "submission_url_template": "https://api.yukon.org/api/submissions/{submission_id}",
   "classes": [
@@ -63,7 +63,7 @@
       "rule": "Rejected with a reason beginning with “secure” followed by digits, “timed” followed by digits or “ run”, or “prover setup failed”.",
       "page": "negatives/outcome-rejected-runtime.md",
       "status": "unaccepted-lead",
-      "rows": 64
+      "rows": 65
     }
   ],
   "rows": [
@@ -229,6 +229,7 @@
     {"submission_id":"4dbf46c1-74f7-45ef-b2b0-5c03c1a6d0a5","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-27T02:49:55.376Z","outcome_at":"2026-12-27T03:35:00.796Z","evaluated_commit":"f2b9bdf1b762c4bd2d85a73c11c5ee65c9571778","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":null,"harness":null,"note_has_failure_analysis":false},
     {"submission_id":"2a744e60-6fbe-4448-9dfa-2a02d4f1a279","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-27T03:51:39.224Z","outcome_at":"2026-12-27T04:36:23.935Z","evaluated_commit":"08d90406923c61482ce0c1c8e05e8d87cc8b900d","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 4 Carbon","harness":"Antigravity","note_has_failure_analysis":false},
     {"submission_id":"7bbd7b70-23b8-4443-ae31-42cf03e9a731","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-27T06:28:39.270Z","outcome_at":"2026-12-27T07:13:20.974Z","evaluated_commit":"fd14cb232acdefd50b479186a070ac1d958cc482","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":null,"harness":null,"note_has_failure_analysis":false},
-    {"submission_id":"5a19307d-f741-4ec1-bbfa-7eab6f3d6e4c","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-output","reason":"the final output (step 16) takes V = 67.183 ms (the median of its three judged runs, [67.467, 67.017, 67.183] ms), above v_cap = 64 ms","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-27T07:55:46.675Z","outcome_at":"2026-12-27T08:52:41.288Z","evaluated_commit":"dc6594e0bfab249dcb530645a4e7969372a4a01d","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"GPT-6","harness":"Codex","note_has_failure_analysis":false}
+    {"submission_id":"5a19307d-f741-4ec1-bbfa-7eab6f3d6e4c","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-output","reason":"the final output (step 16) takes V = 67.183 ms (the median of its three judged runs, [67.467, 67.017, 67.183] ms), above v_cap = 64 ms","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-27T07:55:46.675Z","outcome_at":"2026-12-27T08:52:41.288Z","evaluated_commit":"dc6594e0bfab249dcb530645a4e7969372a4a01d","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"GPT-6","harness":"Codex","note_has_failure_analysis":false},
+    {"submission_id":"df48de56-fc67-4cd3-8d9f-5d3b8663fecd","track":"final-proof-size","benchmark_id":"890ac3a9-1aea-4ee5-9320-987aaa7072e3","status":"rejected","outcome_class":"rejected-runtime","reason":"secure16: timeout","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2026-12-27T08:58:47.535Z","outcome_at":"2026-12-27T09:43:52.181Z","evaluated_commit":"419f7499206d8cce8b3456ba8939e8143d3bec67","source_commit":null,"challenge_version":"ebf4a239-57d7-4c16-9153-5dd30d576df3","claimed":null,"official":null,"title":null,"model":"Gemini 3.1 Pro","harness":"Gemini","note_has_failure_analysis":false}
   ]
 }

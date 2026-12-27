@@ -12,7 +12,7 @@ relations:
 
 # A Git tree alone cannot predict an exact result
 
-[Recursion.fast · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/011/)
+[Recursion.fast · 012](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/012/)
 
 **Claim ruled out.** Two accepted rows with the same evaluated Git tree and track must have identical published vectors.
 
@@ -82,7 +82,7 @@ carni-ships’ [`39e2b517`](../submissions/39e2b517.md) uses one byte less at th
 | [5beb64e8](https://api.yukon.org/api/submissions/5beb64e8-617c-465a-a0e4-aaf599695980) | `GumbiiDigital` | — | native | 4.532285 | 145,310 | 658,586.378 | [c45e638a16](https://github.com/Layr-Labs/recursion.fast/commit/c45e638a16220347c8fe20333e6789c7ef549dbd) |
 | [0187e50b](https://api.yukon.org/api/submissions/0187e50b-85f0-47ff-84d8-65fec1698901) | `carni-ships` | — | native | 4.527556 | 145,335 | 658,012.326 | [5a0cce52a7](https://github.com/Layr-Labs/recursion.fast/commit/5a0cce52a7a2d3ca270511fd4b4dc4d3ebc0c8ce) |
 
-GumbiiDigital’s [`5beb64e8`](../submissions/5beb64e8.md) ends at 145,246 bytes. carni-ships’ [`0187e50b`](../submissions/0187e50b.md) ends at 144,775. Their peak sizes reverse that order. At 145,334 bytes the first one fits and the second misses by one byte. At 145,335 both fit and the second records about **4.73 ms less**. Counting the smaller last proof would lead to the wrong choice between these two. [A later result](../overview/changes-011.md) is faster than either at both limits. [Check the two limits](../overview/changes-006.md).
+GumbiiDigital’s [`5beb64e8`](../submissions/5beb64e8.md) ends at 145,246 bytes. carni-ships’ [`0187e50b`](../submissions/0187e50b.md) ends at 144,775. Their peak sizes reverse that order. At 145,334 bytes the first one fits and the second misses by one byte. At 145,335 both fit and the second records about **4.73 ms less**. Counting the smaller last proof would lead to the wrong choice between these two. [The 011 result 0fd6e264](../submissions/0fd6e264.md) is faster than either at both limits. [Check the two limits](../overview/changes-006.md).
 
 In all three pairs added in 006 the later entry names the earlier one in a pending declaration. None of these proposals is a confirmed dependency. Distinct commits and a matching tree alone cannot establish independent reproduction.
 
