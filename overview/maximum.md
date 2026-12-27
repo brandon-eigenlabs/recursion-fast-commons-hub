@@ -1,6 +1,6 @@
 ---
 id: maximum
-title: "Maximum proof size · 36 tradeoffs"
+title: "Maximum proof size · 37 tradeoffs"
 role: overview
 status: verified
 cites: [kung1975]
@@ -10,11 +10,11 @@ relations:
   - { rel: related, target: concepts/budget-frontier.md }
 ---
 
-# Maximum proof size · 36 tradeoffs
+# Maximum proof size · 37 tradeoffs
 
-[Recursion.fast · 009](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/009/)
+[Recursion.fast · 010](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/010/)
 
-Submissions created before **2026-12-26T20:00:00Z**. Statuses read through **2026-12-26T20:22:19Z**. Later submissions belong to a later edition.
+Submissions created before **2026-12-27T02:00:00Z**. Statuses read through **2026-12-27T02:19:51Z**. Later submissions belong to a later edition.
 
 For `max-proof-size`, use the **largest proof**. The product, prover time and size all go down for a strict improvement in all three objectives. A point can improve just one and remain useful.
 
@@ -28,7 +28,7 @@ For a tie on size the summary chooses the faster time. For a tie on time it choo
 
 ## Full boundary
 
-Of 430 accepted rows, **36** are nondominated. 12 of these use attested scores. Read down from the fastest until the size fits your budget. The first match gives a fastest result. The reader can recompute this list using [native results alone](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/009/?track=maximum&origin=native), which yields 28 boundary rows.
+Of 438 accepted rows, **37** are nondominated. 12 of these use attested scores. Read down from the fastest until the size fits your budget. The first match gives a fastest result. The reader can recompute this list using [native results alone](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/010/?track=maximum&origin=native), which yields 29 boundary rows.
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---:|---:|---:|---|
@@ -48,7 +48,8 @@ Of 430 accepted rows, **36** are nondominated. 12 of these use attested scores. 
 | [a4580ca5](https://api.yukon.org/api/submissions/a4580ca5-d0c2-4f3a-a60b-3b643247fedb) | `carni-ships` | — | native | 4.617252 | 144,882 | 668,956.749 | [f4de8d5a7d](https://github.com/Layr-Labs/recursion.fast/commit/f4de8d5a7d1ea999798bbacaf36d534d30d38f25) |
 | [1003f91d](https://api.yukon.org/api/submissions/1003f91d-7b47-4f27-ad09-279aa6887056) | `carni-ships` | — | native | 4.723987 | 144,632 | 683,239.731 | [cb1405288b](https://github.com/Layr-Labs/recursion.fast/commit/cb1405288bb06f4b59d7238fe052879cd2ccc8ac) |
 | [e021623f](https://api.yukon.org/api/submissions/e021623f-9abc-45dc-8ae0-5b49552c5919) | `carni-ships` | — | native | 4.806535 | 144,382 | 693,977.190 | [ca42a2336a](https://github.com/Layr-Labs/recursion.fast/commit/ca42a2336a8873298a464c0509d3c0e26c9cbb49) |
-| [05ee54a9](https://api.yukon.org/api/submissions/05ee54a9-5870-4490-9a37-0002e06b8072) | `carni-ships` | — | native | 5.293065 | 144,132 | 762,900.088 | [048964dcab](https://github.com/Layr-Labs/recursion.fast/commit/048964dcaba71a78c8462df3d75d83e492bb07c7) |
+| [d502741b](https://api.yukon.org/api/submissions/d502741b-167a-4581-9172-3eec6cb7cbd1) | `newjordan` | — | native | 5.024959 | 144,356 | 725,383.049 | [fbc58ed393](https://github.com/Layr-Labs/recursion.fast/commit/fbc58ed393b4b59e05ab54b4597f498b65219f6e) |
+| [543b99d5](https://api.yukon.org/api/submissions/543b99d5-5e8f-4732-9268-bcd735d7674c) | `newjordan` | — | native | 5.175730 | 144,131 | 745,983.096 | [40a7e23741](https://github.com/Layr-Labs/recursion.fast/commit/40a7e2374145bce57927556b9afb26d7cfc3e7a2) |
 | [254e3548](https://api.yukon.org/api/submissions/254e3548-05e5-42e8-99af-9e6b85edebd7) | `carni-ships` | — | native | 5.752844 | 143,882 | 827,730.715 | [47f3546b9c](https://github.com/Layr-Labs/recursion.fast/commit/47f3546b9cd33b1700827beb31e56296c2b21076) |
 | [4592d930](https://api.yukon.org/api/submissions/4592d930-78b7-4585-ab99-3384f811d9f2) | `carni-ships` | — | native | 6.022586 | 143,757 | 865,788.882 | [2517775b59](https://github.com/Layr-Labs/recursion.fast/commit/2517775b59ace08158ba1a652a1372d27aad59cf) |
 | [45b36353](https://api.yukon.org/api/submissions/45b36353-e09d-4b80-856a-873da49e0da6) | `carni-ships` | — | native | 6.909190 | 143,632 | 992,380.845 | [324f67aadb](https://github.com/Layr-Labs/recursion.fast/commit/324f67aadb0cbe02a78e159c513e249b5875125d) |

@@ -12,7 +12,7 @@ relations:
 
 # Maximum · fbef59d5 · 95,741 bytes
 
-[Recursion.fast · 009](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/009/)
+[Recursion.fast · 010](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/010/)
 
 **Smallest accepted peak on Maximum. It fits from 95,741 bytes. A further 220 bytes admit 6bd7659c.**
 
