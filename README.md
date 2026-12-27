@@ -2,23 +2,23 @@
 
 This community Hub follows [`eigenlabs/recursion-fast`](https://github.com/Layr-Labs/recursion.fast) on Yukon. It helps readers choose a track, compare measured results, reproduce a claim and share what they learned from unsuccessful runs.
 
-**[Explore Edition 009](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/009/)** · [Read the numbered wiki](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-009) · [Verify the store](#offline-verification) · [Contribute back](#contribute-back)
+**[Explore Edition 010](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/010/)** · [Read the numbered wiki](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-010) · [Verify the store](#offline-verification) · [Contribute back](#contribute-back)
 
 ## Current snapshot
 
-Submissions created before **2026-12-26T20:00:00Z**. Statuses captured through **2026-12-26T20:22:19.078445Z**. This edition covers **1,162 submissions**, including 1,004 accepted and 158 [other outcomes](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-009/negatives/README.md). Across the two separate frontiers there are 62 nondominated results.
+Submissions created before **2026-12-27T02:00:00Z**. Statuses captured through **2026-12-27T02:19:51.427634Z**. This edition covers **1,176 submissions**, including 1,018 accepted and 158 [other outcomes](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-010/negatives/README.md). Across the two separate frontiers there are 64 nondominated results.
 
-**Maximum** · carni-ships’ [95,741-byte peak](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/009/?track=maximum&bytes=95741) lowers the minimum by 243 bytes. At [95,961 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/009/?track=maximum&bytes=95961), GumbiiDigital’s faster result fits too. Its last proof is 64 bytes smaller, yet its peak is 220 bytes larger. **Final** · From [39,185 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/009/?track=final&bytes=39185) through 39,557, carni-ships’ af69df02 is the fastest fit. Both product leaders held. [Compare all four changes](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-009/overview/changes-009.md). Check the [live listings](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-009/overview/00-contract-and-thresholds.md) before acting.
+**Final** · A [37,811-byte proof](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/010/?track=final&bytes=37811) lowers the minimum by 1,349 bytes. At [51,351](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/010/?track=final&bytes=51351), a faster result has a higher product. **Maximum** · At [144,131 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/010/?track=maximum&bytes=144131) the recorded difference from 009 is 577.114 ms. One byte higher the reference changes. Neither product leader changed. [Compare the six ranges](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-010/overview/changes-010.md) and check the [live listings](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-010/overview/00-contract-and-thresholds.md) before acting.
 
-**Signed history.** Edition 006 succeeded public 004. We signed 005 locally and found three nonportable graph identifiers. It failed portability validation and never had a separate public release. Its records remain in signed history. Strict history validation still fails on that graph. Use the selected 009 approval for this edition.Start with [the scoring contract](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-009/overview/00-contract-and-thresholds.md). Then [test a byte budget](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-009/concepts/budget-frontier.md), [compare native and attested scores](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-009/concepts/measurement-history.md) or [reproduce the calculations](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-009/overview/02-reproduce.md).
+**Signed history.** Edition 006 succeeded public 004. We signed 005 locally and found three nonportable graph identifiers. It failed portability validation and never had a separate public release. Its records remain in signed history. Strict history validation still fails on that graph. Use the selected 010 approval for this edition.Start with [the scoring contract](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-010/overview/00-contract-and-thresholds.md). Then [test a byte budget](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-010/concepts/budget-frontier.md), [compare native and attested scores](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-010/concepts/measurement-history.md) or [reproduce the calculations](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-010/overview/02-reproduce.md).
 
 | Signed selection | Identifier |
 |---|---|
 | Collection | `065976fbfd6db195f43e41d97fd2f79ced471be715a5cc55afd8f879d9f035d7` |
-| Edition | `9debf507142400960b7fe9d0dc0f0ec179024b5b86ca1e64a3d3457d9380161e` |
-| Approval | `9dbaf93fa88ff5a53449abd81481c4ee5ffc555b1a6788bafc6fdb4ed5854edf` |
-| Inventory | `sha256:5c83bd956424fe1d1913b2281455589972dca15dc369c46fdd5751f3c5578969` |
-| Members | 108 including the inventory |
+| Edition | `95bd622ab1837578d7163388fcaf139927f1a5c23977ddf591fda5ab7d9075d0` |
+| Approval | `2fd81485c1c6253c192f586499a63bb5987f46a36e7ef7b0ed2b537e659ed2ab` |
+| Inventory | `sha256:c842e65a8e6d273a30effd1533dc2754e680b9d1ce46d151abff4eec73acde1c` |
+| Members | 121 including the inventory |
 
 ## Choose the right measurement
 
@@ -38,10 +38,10 @@ The Hub's own prose is offered under [CC BY 4.0](https://creativecommons.org/lic
 ## Cite this hub
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/recursion-fast-commons-hub](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-009) (pinned wiki tag: `wiki-009`, paired store tag: `edition-009`, collection ID: `065976fbfd6db195f43e41d97fd2f79ced471be715a5cc55afd8f879d9f035d7`)
+- **Commons Hub:** [brandon-eigenlabs/recursion-fast-commons-hub](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-010) (pinned wiki tag: `wiki-010`, paired store tag: `edition-010`, collection ID: `065976fbfd6db195f43e41d97fd2f79ced471be715a5cc55afd8f879d9f035d7`)
 ```
 
-Use [the citation at the tag you read](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-009/COMMONS.md#cite-this-hub). Declare material reuse of previous submissions separately through Yukon.
+Use [the citation at the tag you read](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-010/COMMONS.md#cite-this-hub). Declare material reuse of previous submissions separately through Yukon.
 
 ## Contribute back
 
@@ -61,6 +61,7 @@ The form suggests CC BY 4.0 for prose and CC0 1.0 for data. You can specify othe
 
 | Store | Wiki | Reader | Captured | Members | Approval |
 |---|---|---|---|---:|---|
+| [`edition-010`](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/edition-010) | [`wiki-010`](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-010) | [`reader-010`](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/reader-010) | 2026-12-27T02:19:51.427634Z | 121 | `2fd81485c1c6253c192f586499a63bb5987f46a36e7ef7b0ed2b537e659ed2ab` |
 | [`edition-009`](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/edition-009) | [`wiki-009`](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-009) | [`reader-009`](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/reader-009) | 2026-12-26T20:22:19.078445Z | 108 | `9dbaf93fa88ff5a53449abd81481c4ee5ffc555b1a6788bafc6fdb4ed5854edf` |
 | [`edition-008`](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/edition-008) | [`wiki-008`](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-008) | [`reader-008`](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/reader-008) | 2026-12-26T14:28:36.455396Z | 100 | `81d890db3b6078ff62914e067d2db21ebe44fbcf9f033e803ba594eecd0067b0` |
 | [`edition-007`](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/edition-007) | [`wiki-007`](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-007) | [`reader-007`](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/reader-007) | 2026-12-26T09:15:45.630455Z | 96 | `15965a60ebd9f7d391756e5c5c8a896f6cada5c9c7d0570baf85652d0d6d248d` |
@@ -75,8 +76,8 @@ The form suggests CC BY 4.0 for prose and CC0 1.0 for data. You can specify othe
 Use the [pinned Commons build](https://github.com/research-common/research-commons/tree/9acf9885ec22147fa160745b83bc6400daf23ac4). Download the tagged store and the [auditor](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/553831b35ee23d38884f5c1d41547df4bdd35cd5) while connected. Use fresh folders.
 
 ```sh
-git clone --branch edition-009 https://github.com/brandon-eigenlabs/recursion-fast-commons-hub.git
-git -C recursion-fast-commons-hub fetch origin refs/tags/wiki-009:refs/tags/wiki-009
+git clone --branch edition-010 https://github.com/brandon-eigenlabs/recursion-fast-commons-hub.git
+git -C recursion-fast-commons-hub fetch origin refs/tags/wiki-010:refs/tags/wiki-010
 git clone https://github.com/brandon-eigenlabs/yukon-hub-guide.git
 git -C yukon-hub-guide switch --detach 553831b35ee23d38884f5c1d41547df4bdd35cd5
 cd recursion-fast-commons-hub
@@ -86,6 +87,6 @@ Run these checks in that store. The second one checks the approval against the s
 
 ```sh
 commons fsck
-commons verify 9dbaf93fa88ff5a53449abd81481c4ee5ffc555b1a6788bafc6fdb4ed5854edf
-python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py --store . --pin 9dbaf93fa88ff5a53449abd81481c4ee5ffc555b1a6788bafc6fdb4ed5854edf --wiki-git-ref wiki-009
+commons verify 2fd81485c1c6253c192f586499a63bb5987f46a36e7ef7b0ed2b537e659ed2ab
+python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py --store . --pin 2fd81485c1c6253c192f586499a63bb5987f46a36e7ef7b0ed2b537e659ed2ab --wiki-git-ref wiki-010
 ```
