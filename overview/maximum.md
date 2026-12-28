@@ -1,43 +1,44 @@
 ---
 id: maximum
-title: "Maximum proof size · 41 tradeoffs"
+title: "Maximum proof size · 43 tradeoffs"
 role: overview
 status: verified
 cites: [kung1975]
-submissions: [a8d4a08f-7e9f-4995-8b4f-3462c1851188, dc9cfe5a-8b39-4a3a-a550-fd3b229391e2, 805893be-be5f-48bc-9593-34c7de610394]
+submissions: [7650a7c8-0ec8-422d-93a7-57ba63f6ef96, 308b5d4c-d964-4d67-bb79-2500384dc1a4, db151e79-6479-4f37-ab54-3c32b78353f8]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/budget-frontier.md }
 ---
 
-# Maximum proof size · 41 tradeoffs
+# Maximum proof size · 43 tradeoffs
 
-[Recursion.fast · 013](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/013/)
+[Recursion.fast · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/)
 
-Submissions created before **2026-12-27T20:00:00Z**. Statuses read through **2026-12-27T21:01:38Z**. Later submissions belong to a later edition.
+Submissions created before **2026-12-28T20:30:00Z**. Statuses read through **2026-12-28T21:10:31Z**. Later submissions belong to a later edition.
 
 For `max-proof-size`, use the **largest proof**. The product, prover time and size all go down for a strict improvement in all three objectives. A point can improve just one and remain useful.
 
 | Question | Case | Seconds | Bytes | Product s·B |
 |---|---|---:|---:|---:|
-| Lowest product | [`a8d4a08f`](../submissions/a8d4a08f.md) | 4.449942 | 146,132 | 650,278.910 |
-| Fastest | [`dc9cfe5a`](../submissions/dc9cfe5a.md) | 4.344630 | 324,408 | 1,409,432.780 |
-| Smallest | [`805893be`](../submissions/805893be.md) | 42.956576 | 95,673 | 4,109,784.531 |
+| Lowest product | [`7650a7c8`](../submissions/7650a7c8.md) | 4.439680 | 146,132 | 648,779.366 |
+| Fastest | [`308b5d4c`](../submissions/308b5d4c.md) | 4.335935 | 324,408 | 1,406,611.953 |
+| Smallest | [`db151e79`](../submissions/db151e79.md) | 48.518567 | 95,619 | 4,639,296.893 |
 
 For a tie on size the summary chooses the faster time. For a tie on time it chooses the smaller size. Equal products favor faster time and then smaller size. The full boundary retains all exact ties.
 
 ## Full boundary
 
-Of 463 accepted rows, **41** are nondominated. 12 of these use attested scores. Read down from the fastest until the size fits your budget. The first match gives a fastest result. The reader can recompute this list using [native results alone](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/013/?track=maximum&origin=native), which yields 33 boundary rows.
+Of 498 accepted rows, **43** are nondominated. 12 of these use attested scores. Read down from the fastest until the size fits your budget. The first match gives a fastest result. The reader can recompute this list using [native results alone](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=maximum&origin=native), which yields 35 boundary rows.
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---:|---:|---:|---|
-| [dc9cfe5a](https://api.yukon.org/api/submissions/dc9cfe5a-8b39-4a3a-a550-fd3b229391e2) | `carni-ships` | — | native | 4.344630 | 324,408 | 1,409,432.780 | [f95d3abc88](https://github.com/Layr-Labs/recursion.fast/commit/f95d3abc88c4fcc4289cd59e491d7e842dc7877d) |
+| [308b5d4c](https://api.yukon.org/api/submissions/308b5d4c-d964-4d67-bb79-2500384dc1a4) | `carni-ships` | — | native | 4.335935 | 324,408 | 1,406,611.953 | [047ecad724](https://github.com/Layr-Labs/recursion.fast/commit/047ecad724ef703fa0fe6ab07642d1307fb10ee0) |
 | [a6fd2e0f](https://api.yukon.org/api/submissions/a6fd2e0f-4de7-469b-b38c-56872a806297) | `carni-ships` | — | attested | 4.353051 | 320,000 | 1,392,976.384 | [a0f8163023](https://github.com/Layr-Labs/recursion.fast/commit/a0f8163023c41a8040731192eda12045bdb2d823) |
 | [7776f1d1](https://api.yukon.org/api/submissions/7776f1d1-5c13-4df1-b610-e304f88c8895) | `carni-ships` | — | attested | 4.376224 | 308,968 | 1,352,113.174 | [6e1d513149](https://github.com/Layr-Labs/recursion.fast/commit/6e1d51314995dc46d3658564d047e18f583cae02) |
 | [a629c8e3](https://api.yukon.org/api/submissions/a629c8e3-6e8b-46e1-aacb-a9879b50bb8a) | `carni-ships` | — | native | 4.381668 | 307,968 | 1,349,413.562 | [5fc2583f83](https://github.com/Layr-Labs/recursion.fast/commit/5fc2583f83648c33d6c9691e862ca8eb85c48404) |
 | [78be2d00](https://api.yukon.org/api/submissions/78be2d00-a323-417f-89bb-a526d4b5b50e) | `carni-ships` | — | native | 4.416312 | 306,968 | 1,355,666.440 | [0191e52a00](https://github.com/Layr-Labs/recursion.fast/commit/0191e52a008376b7a94224fae3e0d473e0300692) |
-| [a8d4a08f](https://api.yukon.org/api/submissions/a8d4a08f-7e9f-4995-8b4f-3462c1851188) | `carni-ships` | — | native | 4.449942 | 146,132 | 650,278.910 | [11ee911b91](https://github.com/Layr-Labs/recursion.fast/commit/11ee911b91cbe165944b89241a4e443887efb955) |
+| [7650a7c8](https://api.yukon.org/api/submissions/7650a7c8-0ec8-422d-93a7-57ba63f6ef96) | `carni-ships` | — | native | 4.439680 | 146,132 | 648,779.366 | [b7c5b1a862](https://github.com/Layr-Labs/recursion.fast/commit/b7c5b1a86221ab4b0ba1037b89b8ebedb498686d) |
+| [49dece27](https://api.yukon.org/api/submissions/49dece27-f40a-4156-9ba3-991723fe361e) | `odinfree` | — | native | 4.460392 | 146,068 | 651,520.584 | [62cfd59588](https://github.com/Layr-Labs/recursion.fast/commit/62cfd59588c71288e11eb8e865784020eddd8972) |
 | [57e49550](https://api.yukon.org/api/submissions/57e49550-0614-4fbb-8989-a9af792bd92f) | `carni-ships` | — | native | 4.467307 | 145,810 | 651,378.093 | [d1f96128f3](https://github.com/Layr-Labs/recursion.fast/commit/d1f96128f3b5d781e72bfcec080ada7902af4e7f) |
 | [6bcae4b0](https://api.yukon.org/api/submissions/6bcae4b0-217e-47fa-b84d-43cce8473632) | `GumbiiDigital` | — | native | 4.468324 | 145,716 | 651,106.331 | [0460d969d5](https://github.com/Layr-Labs/recursion.fast/commit/0460d969d54ef7e4e1566b03c2bbece1864dc757) |
 | [c0703a30](https://api.yukon.org/api/submissions/c0703a30-9b1e-4dca-b27c-f4b1d2287fb1) | `carni-ships` | — | native | 4.468600 | 145,692 | 651,039.302 | [6b00e97e25](https://github.com/Layr-Labs/recursion.fast/commit/6b00e97e25641218e00092948bfd7dd186d13f89) |
@@ -73,5 +74,6 @@ Of 463 accepted rows, **41** are nondominated. 12 of these use attested scores. 
 | [fbef59d5](https://api.yukon.org/api/submissions/fbef59d5-2147-4d88-ae48-b55a2c26977b) | `carni-ships` | — | native | 40.567051 | 95,741 | 3,883,930.006 | [8e51205060](https://github.com/Layr-Labs/recursion.fast/commit/8e512050605c6174292dc005d6d86d583b2fdce2) |
 | [9998d58f](https://api.yukon.org/api/submissions/9998d58f-406b-4f12-8d5f-ee59f6ecec77) | `GumbiiDigital` | — | native | 41.993925 | 95,739 | 4,020,456.420 | [134723f375](https://github.com/Layr-Labs/recursion.fast/commit/134723f375349011883564a480a79307463e0efa) |
 | [805893be](https://api.yukon.org/api/submissions/805893be-be5f-48bc-9593-34c7de610394) | `carni-ships` | — | native | 42.956576 | 95,673 | 4,109,784.531 | [c6ccd43b7c](https://github.com/Layr-Labs/recursion.fast/commit/c6ccd43b7c7a603bf273171c03110f1bfbc26ec9) |
+| [db151e79](https://api.yukon.org/api/submissions/db151e79-6479-4f37-ab54-3c32b78353f8) | `GumbiiDigital` | — | native | 48.518567 | 95,619 | 4,639,296.893 | [2a198054db](https://github.com/Layr-Labs/recursion.fast/commit/2a198054db2e3786aa024b1728d29ec05159b143) |
 
 Displayed times and products here are rounded. Use the [full values](../data/records.json) to compare close rows. [How the calculation works](../concepts/budget-frontier.md) · [Which measurements to use](../concepts/measurement-history.md) · [Live results in JSON](https://api.yukon.org/api/benchmarks/f2785f73-5e8d-4c08-806c-a8b4e0869a72/submissions).

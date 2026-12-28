@@ -12,9 +12,9 @@ relations:
 
 # Maximum · f89ea8bb · 145,558 bytes
 
-[Recursion.fast · 013](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/013/)
+[Recursion.fast · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/)
 
-**At 145,558 bytes on Maximum this result still takes over on time. The new c7ca55bd is slower by about 2.46 ms and uses 211 fewer bytes.**
+**Fastest recorded Maximum result from 145,558 bytes through 145,691 bytes. Charging only the last proof would undercount by 383 bytes.**
 
 | Public record | Value |
 |---|---|

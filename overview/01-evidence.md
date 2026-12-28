@@ -4,14 +4,14 @@ title: "Two ways the minimum product changed"
 role: overview
 status: verified
 cites: [hoefler2015]
-submissions: [c2d00cb6-5a3e-41be-a595-6c8c0830cb00, db6fc781-2bf8-471d-9d2e-3e1fb3477af6, 481bc116-a07f-4c80-9363-95f560d68fa5, a8d4a08f-7e9f-4995-8b4f-3462c1851188]
+submissions: [c2d00cb6-5a3e-41be-a595-6c8c0830cb00, db6fc781-2bf8-471d-9d2e-3e1fb3477af6, a8d4a08f-7e9f-4995-8b4f-3462c1851188, 7650a7c8-0ec8-422d-93a7-57ba63f6ef96]
 relations:
   - { rel: derives-from, target: data/records.json }
 ---
 
 # Two ways the minimum product changed
 
-[Recursion.fast · 013](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/013/)
+[Recursion.fast · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/)
 
 A smaller product can come from fewer bytes even if time rises. A different record may move on time alone. These examples use the lowest product on each track within this edition.
 
@@ -29,12 +29,12 @@ The newer point pays for fewer bytes with more prover time. Both are on the capt
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---:|---:|---:|---|
-| [481bc116](https://api.yukon.org/api/submissions/481bc116-a07f-4c80-9363-95f560d68fa5) | `kaiwei-0` | — | native | 4.451831 | 146,132 | 650,555.025 | [0d8b1bf654](https://github.com/Layr-Labs/recursion.fast/commit/0d8b1bf654ad362d2497f5e03bc5d69cca996af1) |
 | [a8d4a08f](https://api.yukon.org/api/submissions/a8d4a08f-7e9f-4995-8b4f-3462c1851188) | `carni-ships` | — | native | 4.449942 | 146,132 | 650,278.910 | [11ee911b91](https://github.com/Layr-Labs/recursion.fast/commit/11ee911b91cbe165944b89241a4e443887efb955) |
+| [7650a7c8](https://api.yukon.org/api/submissions/7650a7c8-0ec8-422d-93a7-57ba63f6ef96) | `carni-ships` | — | native | 4.439680 | 146,132 | 648,779.366 | [b7c5b1a862](https://github.com/Layr-Labs/recursion.fast/commit/b7c5b1a86221ab4b0ba1037b89b8ebedb498686d) |
 
-[`481bc116`](../submissions/481bc116.md) was published at **2026-12-20T06:27:46.651+00:00**. [`a8d4a08f`](../submissions/a8d4a08f.md) followed at **2026-12-23T04:42:45.977+00:00**. The product changed by **-0.0424%**, time by **-0.0424%** and priced size by **+0 bytes**.
+[`a8d4a08f`](../submissions/a8d4a08f.md) was published at **2026-12-23T04:42:45.977+00:00**. [`7650a7c8`](../submissions/7650a7c8.md) followed at **2026-12-27T21:25:42.242+00:00**. The product changed by **-0.2306%**, time by **-0.2306%** and priced size by **+0 bytes**.
 
-The byte counts agree. The second time is lower by less than two milliseconds. The second vector dominates the first, but their gap alone cannot establish repeatability. [See the boundary](maximum.md).
+The charged sizes agree. The recorded time fell by about 10.262 ms. Both came from carni-ships, with distinct source trees. The second result declares the first. That proposed link was pending. This pair alone cannot establish repeatability. [See the boundary](maximum.md).
 
 ## How to read the dates
 

@@ -7,14 +7,14 @@ cites: []
 submissions: []
 relations:
   - { rel: derives-from, target: data/records.json }
-  - { rel: related, target: overview/changes-006.md }
+  - { rel: related, target: overview/changes-014.md }
 ---
 
 # Maximum · dc9cfe5a · 324,408 bytes
 
-[Recursion.fast · 013](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/013/)
+[Recursion.fast · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/)
 
-**Fastest on Maximum at 324,408 bytes and above.**
+**At a 324,408-byte limit on the largest proof, 308b5d4c was faster by 8.695 ms on Maximum.**
 
 | Public record | Value |
 |---|---|
@@ -24,7 +24,7 @@ relations:
 | Track | `max-proof-size` |
 | Status | accepted · native |
 | Promotion | null on Yukon · `none` in the normalized data |
-| Full track, both origins | on the frontier |
+| Full track, both origins | dominated |
 | Evaluated commit | [f95d3abc88c4fcc4289cd59e491d7e842dc7877d](https://github.com/Layr-Labs/recursion.fast/commit/f95d3abc88c4fcc4289cd59e491d7e842dc7877d) |
 | Submission tree | `753dc9cce7629cc21880ca36053d10b6add84815` |
 | Created | 2026-12-25T19:35:29.175Z |
@@ -36,6 +36,6 @@ relations:
 
 The judgment vector gives **4.344630156178027 s × 324,408 bytes**, stored as **1409432.7797054015 s·B**. Yukon’s separate scalar field reads `1409432.7797054`. Final bytes 324,408. Peak bytes 324,408. A dash means unavailable. The raw fields allow a check of the charged size.
 
-No accepted row on this track in the cohort is at least as good on all three coordinates and strictly better on one.
+2 rows dominate it on the full track. [308b5d4c](https://api.yukon.org/api/submissions/308b5d4c-d964-4d67-bb79-2500384dc1a4) records 4.335934850620106 s and 324,408 bytes, for 1406611.9530199673 s·B.
 
-[Read the comparison](../overview/changes-006.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
+[Read the comparison](../overview/changes-014.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).

@@ -12,9 +12,9 @@ relations:
 
 # Final · cc9ae0a8 · 39,655 bytes
 
-[Recursion.fast · 013](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/013/)
+[Recursion.fast · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/)
 
-**The Final minimum in 002. The smaller fdec5eea first beat it on all three coordinates in 003.**
+**At a 39,655-byte limit on the last proof, 356e2782 was faster by 371.013 ms on Final.**
 
 | Public record | Value |
 |---|---|
@@ -36,6 +36,6 @@ relations:
 
 The judgment vector gives **28.610966951353475 s × 39,655 bytes**, stored as **1134567.894455922 s·B**. Yukon’s separate scalar field reads `1134567.89445592`. Final bytes 39,655. Peak bytes —. A dash means unavailable. The raw fields allow a check of the charged size.
 
-One row dominates it on the full track. [fdec5eea](https://api.yukon.org/api/submissions/fdec5eea-9ed4-4ccb-a120-6bf85b84caf7) records 28.564448757329956 s and 39,562 bytes, for 1130066.7217374877 s·B.
+2 rows dominate it on the full track. [356e2782](https://api.yukon.org/api/submissions/356e2782-d2b9-490f-93d5-baaddcb74888) records 28.23995431372896 s and 36,028 bytes, for 1017429.0740150269 s·B.
 
 [Read the comparison](../overview/changes-003.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).

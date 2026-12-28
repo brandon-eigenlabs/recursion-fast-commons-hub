@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "eigenlabs/recursion-fast",
-  "captured_at": "2026-12-27T21:01:38.286464Z",
+  "captured_at": "2026-12-28T21:10:31.172792Z",
   "licence": "CC0-1.0",
   "rights_notice": "CC0 1.0 covers the Hub\u2019s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors\u2019 terms.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
@@ -171,6 +171,14 @@
     {"submission_id": "5a19307d-f741-4ec1-bbfa-7eab6f3d6e4c", "status": "rejected", "submitted_by": "zkfriendly", "coauthors": []},
     {"submission_id": "df48de56-fc67-4cd3-8d9f-5d3b8663fecd", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
     {"submission_id": "ef7b1c60-0b2f-49ca-b553-48cf74f473c7", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
-    {"submission_id": "1c853c01-2a06-4301-a043-7097b6afd3e4", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []}
+    {"submission_id": "1c853c01-2a06-4301-a043-7097b6afd3e4", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "09b49fd5-0754-463e-a632-d8a84bc97143", "status": "failed", "submitted_by": "recmo", "coauthors": []},
+    {"submission_id": "4b630e2a-4d44-42ce-9f99-bd8a9aa5f10b", "status": "rejected", "submitted_by": "recmo", "coauthors": []},
+    {"submission_id": "b34c72da-8275-46b8-8a6a-0466bfdea9c8", "status": "rejected", "submitted_by": "GumbiiDigital", "coauthors": []},
+    {"submission_id": "e75537aa-40c1-487e-9d5a-fd5baf6797de", "status": "failed", "submitted_by": "Phoenix0075", "coauthors": []},
+    {"submission_id": "d9d4493f-eda5-4fcd-8513-f7fd4feb3f60", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "25cad815-9cf4-4b6d-a900-af64317d83eb", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "d408e43e-4ef6-4773-a513-9506a0a74c66", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []},
+    {"submission_id": "e6740002-aff9-4576-9311-5e108887fd7e", "status": "rejected", "submitted_by": "carni-ships", "coauthors": []}
   ]
 }

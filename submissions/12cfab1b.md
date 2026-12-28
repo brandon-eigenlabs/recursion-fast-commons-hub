@@ -12,9 +12,9 @@ relations:
 
 # Maximum · 12cfab1b · 145,786 bytes
 
-[Recursion.fast · 013](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/013/)
+[Recursion.fast · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/)
 
-**The Maximum choice at 145,786 bytes in 002. It gave way to c0703a30 in 003 and 6bcae4b0 in 006.**
+**At a 145,786-byte limit on the largest proof, 6bcae4b0 was faster by 3.073 ms on Maximum.**
 
 | Public record | Value |
 |---|---|

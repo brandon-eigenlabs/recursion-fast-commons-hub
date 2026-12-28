@@ -12,9 +12,9 @@ relations:
 
 # Maximum · 6bcae4b0 · 145,716 bytes
 
-[Recursion.fast · 013](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/013/)
+[Recursion.fast · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/)
 
-**Fastest on Maximum from 145,716 through 145,809 bytes. One more byte admits a faster result with a larger product.**
+**Fastest recorded Maximum result from 145,716 bytes through 145,809 bytes. Charging only the last proof would undercount by 187 bytes.**
 
 | Public record | Value |
 |---|---|

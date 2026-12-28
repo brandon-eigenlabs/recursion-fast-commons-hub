@@ -12,9 +12,9 @@ relations:
 
 # Final · 5bbcc5f5 · 51,938 bytes
 
-[Recursion.fast · 013](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/013/)
+[Recursion.fast · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/)
 
-**Faster on Final than the product leader db6fc781. The smaller ffa91be3 still beats this result on time, size and product.**
+**At a 51,938-byte limit on the last proof, c2d00cb6 was faster by 13.071 ms on Final.**
 
 | Public record | Value |
 |---|---|
