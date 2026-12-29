@@ -2,20 +2,20 @@
 
 [Home](../README.md) · [Evidence and coverage](../COMMONS.md) · [Contribute back](../COMMONS.md#contribute-back)
 
-Submissions created before **2026-12-29T01:30:00Z**. Statuses read through **2026-12-29T02:08:52Z**. Later submissions belong to a later edition.
+Submissions created before **2026-12-29T07:59:57Z**. Statuses read through **2026-12-29T08:07:27Z**. Later submissions belong to a later edition.
 
-**174 outside the accepted set.** 116 rejected, 47 failed and 11 cancelled. No row is pending in this cohort. None of these rows has an official score. Start with the verdict. A missing measurement cannot establish that a method is slow.
+**178 outside the accepted set.** 116 rejected, 50 failed and 12 cancelled. No row is pending in this cohort. None of these rows has an official score. Start with the verdict. A missing measurement cannot establish that a method is slow.
 
 **A recurring stop.** 44 of 116 rejections start with `secure16: timeout`. This counts run IDs, including repeated attempts. It gives no probability of failure or diagnosis. Look first for completion of the named phase on a matched run before interpreting a timed result.
 
-**A different kind of evidence.** Of 47 failed runs, 44 yielded one named step and a checked exit line. For the remainder the correct reading is “no verdict recorded” for the step. The platform status remains `failed`.
+**A different kind of evidence.** Of 50 failed runs, 46 yielded one named step and a checked exit line. For the remainder the correct reading is “no verdict recorded” for the step. The platform status remains `failed`.
 
 | Evidence | Status | Scope |
 |---|---|---|
-| [Cancelled runs](../negatives/outcome-cancelled.md) | `unaccepted-lead` | 11 rows |
-| [The combined workflow step failed](../negatives/outcome-failed-run.md) | `unaccepted-lead` | 31 rows |
+| [Cancelled runs](../negatives/outcome-cancelled.md) | `unaccepted-lead` | 12 rows |
+| [The combined workflow step failed](../negatives/outcome-failed-run.md) | `unaccepted-lead` | 33 rows |
 | [Setup stopped before measurement](../negatives/outcome-failed-setup.md) | `unaccepted-lead` | 13 rows |
-| [No verified failure step](../negatives/outcome-failed-unknown.md) | `unaccepted-lead` | 3 rows |
+| [No verified failure step](../negatives/outcome-failed-unknown.md) | `unaccepted-lead` | 4 rows |
 | [Build or source checks](../negatives/outcome-rejected-build.md) | `unaccepted-lead` | 38 rows |
 | [Final output did not pass](../negatives/outcome-rejected-output.md) | `unaccepted-lead` | 8 rows |
 | [A run stopped before scoring](../negatives/outcome-rejected-runtime.md) | `unaccepted-lead` | 70 rows |

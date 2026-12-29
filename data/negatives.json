@@ -17,7 +17,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "cancelled",
-      "rows": 11
+      "rows": 12
     },
     {
       "id": "outcome-failed-run",
@@ -31,7 +31,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "failed-run",
-      "rows": 31
+      "rows": 33
     },
     {
       "id": "outcome-failed-setup",
@@ -59,7 +59,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "failed-unknown",
-      "rows": 3
+      "rows": 4
     },
     {
       "id": "outcome-rejected-build",
@@ -149,7 +149,7 @@
       ],
       "submissions": [
         "db6fc781-2bf8-471d-9d2e-3e1fb3477af6",
-        "bde4ad4f-9a08-46b8-bcb9-ac47f21800e2",
+        "e48521f5-cb5b-4f49-b023-0cc6b6822364",
         "59637fe0-9e2a-428c-97f7-b75cb9d54291"
       ]
     },

@@ -4,37 +4,37 @@ title: "Two ways the minimum product changed"
 role: overview
 status: verified
 cites: [hoefler2015]
-submissions: [c2d00cb6-5a3e-41be-a595-6c8c0830cb00, db6fc781-2bf8-471d-9d2e-3e1fb3477af6, a8d4a08f-7e9f-4995-8b4f-3462c1851188, 7650a7c8-0ec8-422d-93a7-57ba63f6ef96]
+submissions: [50f13ef4-4d8a-4834-b981-7be2d0532228, 867d7a44-e0a2-44da-92c8-58b16c1b4fe5, d2f037d0-54dd-4183-b63f-42f07550562c, 1f4dad60-33eb-4cc4-93f5-44398c8d23ea]
 relations:
   - { rel: derives-from, target: data/records.json }
 ---
 
 # Two ways the minimum product changed
 
-[Recursion.fast · 015](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/)
+[Recursion.fast · 016](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/016/)
 
-A smaller product can come from fewer bytes even if time rises. A different record may move on time alone. These examples use the lowest product on each track within this edition.
+Both new minima exchanged a few more bytes for less measured time. Compare the latest product leader on each track with the lowest product published before it. A single timing gap cannot establish repeatability.
 
 ## Final proof size
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---:|---:|---:|---|
-| [c2d00cb6](https://api.yukon.org/api/submissions/c2d00cb6-5a3e-41be-a595-6c8c0830cb00) | `carni-ships` | — | native | 5.133469 | 51,848 | 266,160.123 | [b2a1754ad3](https://github.com/Layr-Labs/recursion.fast/commit/b2a1754ad39ccd186548809ed34569dbb0a8a598) |
-| [db6fc781](https://api.yukon.org/api/submissions/db6fc781-2bf8-471d-9d2e-3e1fb3477af6) | `carni-ships` | — | native | 5.152621 | 50,982 | 262,690.920 | [69dc231dfc](https://github.com/Layr-Labs/recursion.fast/commit/69dc231dfc96823155a8e151cbea6e83747f5e33) |
+| [50f13ef4](https://api.yukon.org/api/submissions/50f13ef4-4d8a-4834-b981-7be2d0532228) | `kz99` | — | native | 5.324117 | 43,049 | 229,197.908 | [94d61f1780](https://github.com/Layr-Labs/recursion.fast/commit/94d61f1780af8830074481f4bcbaa13e3ef3ef7a) |
+| [867d7a44](https://api.yukon.org/api/submissions/867d7a44-e0a2-44da-92c8-58b16c1b4fe5) | `Phoenix0075` | — | native | 5.297516 | 43,200 | 228,852.692 | [0d913ad8e4](https://github.com/Layr-Labs/recursion.fast/commit/0d913ad8e493101a53ca0b6d176ee32a2e3f21d2) |
 
-[`c2d00cb6`](../submissions/c2d00cb6.md) was published at **2026-12-24T20:47:06.021+00:00**. [`db6fc781`](../submissions/db6fc781.md) followed at **2026-12-24T21:39:51.233+00:00**. The product changed by **-1.3034%**, time by **+0.3731%** and priced size by **-866 bytes**.
+[`50f13ef4`](../submissions/50f13ef4.md) was published at **2026-12-29T03:59:26.156+00:00**. [`867d7a44`](../submissions/867d7a44.md) followed at **2026-12-29T07:52:34.984+00:00**. The product changed by **-0.1506%**, time by **-0.4996%** and priced size by **+151 bytes**.
 
-The newer point pays for fewer bytes with more prover time. Both are on the captured boundary. A reader with a tight time limit might still choose the earlier one. [See the boundary](final.md).
+Both points remain on the boundary. The newer result saved about 26.601 ms but needed another 151 bytes. Use the earlier one at 43,199 bytes. [See the boundary](final.md).
 ## Maximum proof size
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---:|---:|---:|---|
-| [a8d4a08f](https://api.yukon.org/api/submissions/a8d4a08f-7e9f-4995-8b4f-3462c1851188) | `carni-ships` | — | native | 4.449942 | 146,132 | 650,278.910 | [11ee911b91](https://github.com/Layr-Labs/recursion.fast/commit/11ee911b91cbe165944b89241a4e443887efb955) |
-| [7650a7c8](https://api.yukon.org/api/submissions/7650a7c8-0ec8-422d-93a7-57ba63f6ef96) | `carni-ships` | — | native | 4.439680 | 146,132 | 648,779.366 | [b7c5b1a862](https://github.com/Layr-Labs/recursion.fast/commit/b7c5b1a86221ab4b0ba1037b89b8ebedb498686d) |
+| [d2f037d0](https://api.yukon.org/api/submissions/d2f037d0-54dd-4183-b63f-42f07550562c) | `odinfree` | — | native | 4.406626 | 145,896 | 642,909.128 | [8e1456dcb3](https://github.com/Layr-Labs/recursion.fast/commit/8e1456dcb35debb07aa9040ce2d466d0c7a1e7d9) |
+| [1f4dad60](https://api.yukon.org/api/submissions/1f4dad60-33eb-4cc4-93f5-44398c8d23ea) | `carni-ships` | — | native | 4.389208 | 145,940 | 640,561.035 | [7b83c1e32a](https://github.com/Layr-Labs/recursion.fast/commit/7b83c1e32ae1e49e36a4ebf7d1bd1b5f00b7701b) |
 
-[`a8d4a08f`](../submissions/a8d4a08f.md) was published at **2026-12-23T04:42:45.977+00:00**. [`7650a7c8`](../submissions/7650a7c8.md) followed at **2026-12-27T21:25:42.242+00:00**. The product changed by **-0.2306%**, time by **-0.2306%** and priced size by **+0 bytes**.
+[`d2f037d0`](../submissions/d2f037d0.md) was published at **2026-12-29T05:45:52.82+00:00**. [`1f4dad60`](../submissions/1f4dad60.md) followed at **2026-12-29T07:21:59.205+00:00**. The product changed by **-0.3652%**, time by **-0.3953%** and priced size by **+44 bytes**.
 
-The charged sizes agree. The recorded time fell by about 10.262 ms. Both came from carni-ships, with distinct source trees. The second result declares the first. That proposed link was pending. This pair alone cannot establish repeatability. [See the boundary](maximum.md).
+Both points remain on the boundary. The newer result saved about 17.418 ms for 44 more bytes. Its declaration names the earlier result. The proposed link was pending. [See the boundary](maximum.md).
 
 ## How to read the dates
 

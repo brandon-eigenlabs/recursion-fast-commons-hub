@@ -7,14 +7,14 @@ cites: []
 submissions: []
 relations:
   - { rel: derives-from, target: data/records.json }
-  - { rel: related, target: overview/changes-015.md }
+  - { rel: related, target: overview/changes-016.md }
 ---
 
 # Final · bde4ad4f · 47,365 bytes
 
-[Recursion.fast · 015](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/)
+[Recursion.fast · 016](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/016/)
 
-**Fastest recorded Final result from 47,365 bytes through 50,981 bytes. This displaced six different time choices from 014. Its recorded peak was 281,976 bytes.**
+**At a 47,365-byte limit on the last proof, e48521f5 was faster by 4,540.573 ms on Final.**
 
 | Public record | Value |
 |---|---|
@@ -24,7 +24,7 @@ relations:
 | Track | `final-proof-size` |
 | Status | accepted · native |
 | Promotion | null on Yukon · `none` in the normalized data |
-| Full track, both origins | on the frontier |
+| Full track, both origins | dominated |
 | Evaluated commit | [3c7334e63ce73fde0e3fee898ca493721baca7aa](https://github.com/Layr-Labs/recursion.fast/commit/3c7334e63ce73fde0e3fee898ca493721baca7aa) |
 | Submission tree | `f435d00b7a231639d4e20e126459e146a0cf4586` |
 | Created | 2026-12-28T20:54:12.734Z |
@@ -36,6 +36,6 @@ relations:
 
 The judgment vector gives **9.828219865215942 s × 47,365 bytes**, stored as **465513.6339159531 s·B**. Yukon’s separate scalar field reads `465513.633915953`. Final bytes 47,365. Peak bytes 281,976. A dash means unavailable. The raw fields allow a check of the charged size.
 
-No accepted row on this track in the cohort is at least as good on all three coordinates and strictly better on one.
+5 rows dominate it on the full track. [867d7a44](https://api.yukon.org/api/submissions/867d7a44-e0a2-44da-92c8-58b16c1b4fe5) records 5.297516017686576 s and 43,200 bytes, for 228852.69196406007 s·B.
 
-[Read the comparison](../overview/changes-015.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
+[Read the comparison](../overview/changes-016.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
