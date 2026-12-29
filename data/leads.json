@@ -6,20 +6,19 @@
   "leads": [
     {
       "id": "budget-gap",
-      "title": "Look for a faster final result at 43,533 bytes",
+      "title": "Look for a faster final result at 43,249 bytes",
       "state": "active-lead",
-      "hypothesis": "A native final entry below the 43,534-byte step might reduce the wait imposed by a strict budget.",
-      "test_protocol": "Freeze a final-track budget of 43,533 bytes. Start with 867d7a44 at 5.297516 s. Check any proposed replacement against the unrounded incumbent and all native accepted entries. Record exact input, runner, commit, proof bytes and all timings. Compare matched repeats before claiming an expected improvement.",
+      "hypothesis": "A native final entry below the 43,250-byte step might reduce the wait imposed by a strict budget.",
+      "test_protocol": "Freeze a final-track budget of 43,249 bytes. Start with d4e6b8d5 at 5.162975 s. Check any proposed replacement against the unrounded incumbent and all native accepted entries. Record exact input, runner, commit, proof bytes and all timings. Compare matched repeats before claiming an expected improvement.",
       "proof_or_resource_obligation": "Use the season’s full stream and official checks. Distinguish a local measurement from an accepted native vector. Verify the final size and every per-output cap.",
       "stop_criteria": "The candidate exceeds the budget, fails a required check or fails to improve on the comparison time. Record a tie separately. If a new incumbent arrives, refresh the comparison before continuing.",
       "cites": [
         "kung1975"
       ],
       "submissions": [
-        "db6fc781-2bf8-471d-9d2e-3e1fb3477af6",
-        "0640bca2-fabc-4d0d-97ee-b967ee55e746",
-        "59637fe0-9e2a-428c-97f7-b75cb9d54291",
-        "867d7a44-e0a2-44da-92c8-58b16c1b4fe5"
+        "a3a7cd62-0012-4eb6-bbc4-c734fa316d56",
+        "d4e6b8d5-4bd9-472f-a4d6-61471b99ebb1",
+        "0640bca2-fabc-4d0d-97ee-b967ee55e746"
       ],
       "concepts": [
         "budget-frontier"

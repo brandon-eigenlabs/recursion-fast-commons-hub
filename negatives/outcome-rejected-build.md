@@ -12,11 +12,11 @@ relations:
 
 # Build or source checks
 
-[Recursion.fast · 017](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/017/)
+[Recursion.fast · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/018/)
 
 [All outcomes](README.md) · [Machine-readable rows](../data/unaccepted.json) · [Corrections](../COMMONS.md#contribute-back)
 
-**41 records.** Rejected with a reason beginning with “the solution does not build”, “prover build”, “gate”, “source rule” or “lean/Solution.lean is missing”. An ellipsis marks a literal reason prefix. See the official record for the complete field.
+**43 records.** Rejected with a reason beginning with “the solution does not build”, “prover build”, “gate”, “source rule” or “lean/Solution.lean is missing”. An ellipsis marks a literal reason prefix. See the official record for the complete field.
 
 No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method. Confirm the declared entry directory and run the pinned local build. Save the first failing phase separately. A source or build refusal does not estimate proof size or time.
 
@@ -63,3 +63,5 @@ No accepted vector for these submission IDs in this capture. The verdict cannot 
 | [667abf52-66e7-4a2e-a1af-d88c85f3755d](https://api.yukon.org/api/submissions/667abf52-66e7-4a2e-a1af-d88c85f3755d) | Final | carni-ships | — | rejected | the solution does not build (1) … |
 | [76b33046-7fe6-4f12-af52-6c1fb78f70c4](https://api.yukon.org/api/submissions/76b33046-7fe6-4f12-af52-6c1fb78f70c4) | Final | carni-ships | — | rejected | the solution does not build (1) … |
 | [29dc5c2e-d02a-4000-b63c-147a2b12ccc3](https://api.yukon.org/api/submissions/29dc5c2e-d02a-4000-b63c-147a2b12ccc3) | Final | carni-ships | — | rejected | the solution does not build (1) … |
+| [5e60a3b9-e587-4531-b637-c6841df65db5](https://api.yukon.org/api/submissions/5e60a3b9-e587-4531-b637-c6841df65db5) | Final | carni-ships | — | rejected | the solution does not build (1) … |
+| [00b251be-a23c-487d-95a7-e5b87ec8e3b2](https://api.yukon.org/api/submissions/00b251be-a23c-487d-95a7-e5b87ec8e3b2) | Final | carni-ships | — | rejected | the solution does not build (1) … |

@@ -73,7 +73,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "rejected-build",
-      "rows": 41
+      "rows": 43
     },
     {
       "id": "outcome-rejected-output",
@@ -101,7 +101,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "rejected-runtime",
-      "rows": 70
+      "rows": 71
     },
     {
       "id": "tree-equality",
@@ -135,11 +135,11 @@
     },
     {
       "id": "budget-gap-limit",
-      "title": "Look for a faster final result at 43,533 bytes",
+      "title": "Look for a faster final result at 43,249 bytes",
       "kind": "lead-limit",
       "page": "leads/budget-gap.md",
       "status": "active-lead",
-      "claim_ruled_out": "In 016, 50,981 bytes excluded the 50,982-byte example. The new 43,534-byte result now leads at both of those limits. It still exceeds this tighter 43,533-byte budget. A gap between recorded results gives no lower bound on the work needed to close it.",
+      "claim_ruled_out": "In 017, the comparison used 43,533 bytes. The new 43,250-byte result now qualifies at that old limit but misses this one by a byte. The observed gap does not establish the time cost of reducing a proof by one byte.",
       "revisit_if": "Revisit when a qualifying measurement or the application budget changes.",
       "leads": [
         "budget-gap"
@@ -148,10 +148,9 @@
         "kung1975"
       ],
       "submissions": [
-        "db6fc781-2bf8-471d-9d2e-3e1fb3477af6",
-        "0640bca2-fabc-4d0d-97ee-b967ee55e746",
-        "59637fe0-9e2a-428c-97f7-b75cb9d54291",
-        "867d7a44-e0a2-44da-92c8-58b16c1b4fe5"
+        "a3a7cd62-0012-4eb6-bbc4-c734fa316d56",
+        "d4e6b8d5-4bd9-472f-a4d6-61471b99ebb1",
+        "0640bca2-fabc-4d0d-97ee-b967ee55e746"
       ]
     },
     {

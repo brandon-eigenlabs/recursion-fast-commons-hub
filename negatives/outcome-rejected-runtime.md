@@ -12,11 +12,11 @@ relations:
 
 # A run stopped before scoring
 
-[Recursion.fast · 017](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/017/)
+[Recursion.fast · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/018/)
 
 [All outcomes](README.md) · [Machine-readable rows](../data/unaccepted.json) · [Corrections](../COMMONS.md#contribute-back)
 
-**70 records.** Rejected with a reason beginning with “secure” followed by digits, “timed” followed by digits or “ run”, or “prover setup failed”. An ellipsis marks a literal reason prefix. See the official record for the complete field.
+**71 records.** Rejected with a reason beginning with “secure” followed by digits, “timed” followed by digits or “ run”, or “prover setup failed”. An ellipsis marks a literal reason prefix. See the official record for the complete field.
 
 No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method. Separate setup, certification and timed execution. Reproduce the named phase on the pinned runner before comparing measurements. Do not put an elapsed timeout in the score column.
 
@@ -92,3 +92,4 @@ No accepted vector for these submission IDs in this capture. The verdict cannot 
 | [4b630e2a-4d44-42ce-9f99-bd8a9aa5f10b](https://api.yukon.org/api/submissions/4b630e2a-4d44-42ce-9f99-bd8a9aa5f10b) | Final | recmo | — | rejected | secure16: timeout … |
 | [b34c72da-8275-46b8-8a6a-0466bfdea9c8](https://api.yukon.org/api/submissions/b34c72da-8275-46b8-8a6a-0466bfdea9c8) | Maximum | GumbiiDigital | — | rejected | secure1: timeout … |
 | [d9d4493f-eda5-4fcd-8513-f7fd4feb3f60](https://api.yukon.org/api/submissions/d9d4493f-eda5-4fcd-8513-f7fd4feb3f60) | Maximum | carni-ships | — | rejected | secure9: timeout … |
+| [eb603820-5b59-49a7-807f-ef5b7f6b2391](https://api.yukon.org/api/submissions/eb603820-5b59-49a7-807f-ef5b7f6b2391) | Maximum | carni-ships | — | rejected | timed2: exit 3 … |
