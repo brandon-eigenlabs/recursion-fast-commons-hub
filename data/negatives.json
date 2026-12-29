@@ -54,7 +54,7 @@
       "page": "negatives/outcome-failed-unknown.md",
       "status": "unaccepted-lead",
       "claim_ruled_out": "No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method.",
-      "revisit_if": "Seek a matching run and job log if still available. Until then the system records a failure with no verified step. Do not infer a cause.",
+      "revisit_if": "For an intake message, check the editable directory and the packaged changes first. For a linked job, look for a matching step and log. A missing step cannot establish a performance result.",
       "leads": [],
       "cites": [],
       "submissions": [],
@@ -73,7 +73,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "rejected-build",
-      "rows": 38
+      "rows": 41
     },
     {
       "id": "outcome-rejected-output",
@@ -135,11 +135,11 @@
     },
     {
       "id": "budget-gap-limit",
-      "title": "Look for a faster final result at 50,981 bytes",
+      "title": "Look for a faster final result at 43,533 bytes",
       "kind": "lead-limit",
       "page": "leads/budget-gap.md",
       "status": "active-lead",
-      "claim_ruled_out": "A low product at 50,982 bytes cannot meet this stricter budget. The gap between available submissions supplies no lower bound on the work needed to close it.",
+      "claim_ruled_out": "In 016, 50,981 bytes excluded the 50,982-byte example. The new 43,534-byte result now leads at both of those limits. It still exceeds this tighter 43,533-byte budget. A gap between recorded results gives no lower bound on the work needed to close it.",
       "revisit_if": "Revisit when a qualifying measurement or the application budget changes.",
       "leads": [
         "budget-gap"
@@ -149,8 +149,9 @@
       ],
       "submissions": [
         "db6fc781-2bf8-471d-9d2e-3e1fb3477af6",
-        "e48521f5-cb5b-4f49-b023-0cc6b6822364",
-        "59637fe0-9e2a-428c-97f7-b75cb9d54291"
+        "0640bca2-fabc-4d0d-97ee-b967ee55e746",
+        "59637fe0-9e2a-428c-97f7-b75cb9d54291",
+        "867d7a44-e0a2-44da-92c8-58b16c1b4fe5"
       ]
     },
     {

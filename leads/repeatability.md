@@ -11,7 +11,7 @@ relations:
 
 # Separate a timing difference from a reproducible gain
 
-[Recursion.fast · 016](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/016/)
+[Recursion.fast · 017](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/017/)
 
 **proof-obligation** · An apparent advantage between submissions might disappear under matched inputs and repeated runs.
 

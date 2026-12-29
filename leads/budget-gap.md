@@ -1,23 +1,23 @@
 ---
 id: budget-gap
-title: "Look for a faster final result at 50,981 bytes"
+title: "Look for a faster final result at 43,533 bytes"
 role: lead
 status: active-lead
 cites: [kung1975]
-submissions: [db6fc781-2bf8-471d-9d2e-3e1fb3477af6, e48521f5-cb5b-4f49-b023-0cc6b6822364, 59637fe0-9e2a-428c-97f7-b75cb9d54291]
+submissions: [db6fc781-2bf8-471d-9d2e-3e1fb3477af6, 0640bca2-fabc-4d0d-97ee-b967ee55e746, 59637fe0-9e2a-428c-97f7-b75cb9d54291, 867d7a44-e0a2-44da-92c8-58b16c1b4fe5]
 relations:
   - { rel: derives-from, target: concepts/budget-frontier.md }
 ---
 
-# Look for a faster final result at 50,981 bytes
+# Look for a faster final result at 43,533 bytes
 
-[Recursion.fast · 016](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/016/)
+[Recursion.fast · 017](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/017/)
 
-**active-lead** · A native final entry below the 50,982-byte step might reduce the wait imposed by a strict budget.
+**active-lead** · A native final entry below the 43,534-byte step might reduce the wait imposed by a strict budget.
 
 ## Run the comparison
 
-Freeze a final-track budget of 50,981 bytes. Start with e48521f5 at 5.287646 s. Check any proposed replacement against the unrounded incumbent and all native accepted entries. Record exact input, runner, commit, proof bytes and all timings. Compare matched repeats before claiming an expected improvement.
+Freeze a final-track budget of 43,533 bytes. Start with 867d7a44 at 5.297516 s. Check any proposed replacement against the unrounded incumbent and all native accepted entries. Record exact input, runner, commit, proof bytes and all timings. Compare matched repeats before claiming an expected improvement.
 
 **Required evidence.** Use the season’s full stream and official checks. Distinguish a local measurement from an accepted native vector. Verify the final size and every per-output cap.
 
@@ -25,6 +25,6 @@ Freeze a final-track budget of 50,981 bytes. Start with e48521f5 at 5.287646 s. 
 
 ## Limit of this test
 
-A low product at 50,982 bytes cannot meet this stricter budget. The gap between available submissions supplies no lower bound on the work needed to close it. Revisit when a qualifying measurement or the application budget changes.
+In 016, 50,981 bytes excluded the 50,982-byte example. The new 43,534-byte result now leads at both of those limits. It still exceeds this tighter 43,533-byte budget. A gap between recorded results gives no lower bound on the work needed to close it. Revisit when a qualifying measurement or the application budget changes.
 
-[Why this test](../concepts/budget-frontier.md) · [`db6fc781`](../submissions/db6fc781.md) · [`e48521f5`](../submissions/e48521f5.md) · [`59637fe0`](../submissions/59637fe0.md) · [Report the result](../COMMONS.md#contribute-back)
+[Why this test](../concepts/budget-frontier.md) · [`db6fc781`](../submissions/db6fc781.md) · [`0640bca2`](../submissions/0640bca2.md) · [`59637fe0`](../submissions/59637fe0.md) · [`867d7a44`](../submissions/867d7a44.md) · [Report the result](../COMMONS.md#contribute-back)

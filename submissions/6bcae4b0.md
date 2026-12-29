@@ -7,14 +7,14 @@ cites: []
 submissions: []
 relations:
   - { rel: derives-from, target: data/records.json }
-  - { rel: related, target: overview/changes-007.md }
+  - { rel: related, target: overview/changes-017.md }
 ---
 
 # Maximum · 6bcae4b0 · 145,716 bytes
 
-[Recursion.fast · 016](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/016/)
+[Recursion.fast · 017](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/017/)
 
-**Fastest recorded Maximum result from 145,716 bytes through 145,809 bytes. Charging only the last proof would undercount by 187 bytes.**
+**At a 145,716-byte limit on the largest proof, 4972ed57 was faster by 61.845 ms on Maximum. Charging only the last proof would undercount by 187 bytes.**
 
 | Public record | Value |
 |---|---|
@@ -24,7 +24,7 @@ relations:
 | Track | `max-proof-size` |
 | Status | accepted · native |
 | Promotion | null on Yukon · `none` in the normalized data |
-| Full track, both origins | on the frontier |
+| Full track, both origins | dominated |
 | Evaluated commit | [0460d969d54ef7e4e1566b03c2bbece1864dc757](https://github.com/Layr-Labs/recursion.fast/commit/0460d969d54ef7e4e1566b03c2bbece1864dc757) |
 | Submission tree | `8e2113a5f83dadcb3f0a8622ad3a551ef7bef0ba` |
 | Created | 2026-12-25T18:33:08.337Z |
@@ -36,6 +36,6 @@ relations:
 
 The judgment vector gives **4.468324210261926 s × 145,716 bytes**, stored as **651106.3306225268 s·B**. Yukon’s separate scalar field reads `651106.330622527`. Final bytes 145,529. Peak bytes 145,716. A dash means unavailable. The raw fields allow a check of the charged size.
 
-No accepted row on this track in the cohort is at least as good on all three coordinates and strictly better on one.
+One row dominates it on the full track. [4972ed57](https://api.yukon.org/api/submissions/4972ed57-a60f-4514-b186-6f0b0e7d7448) records 4.406479452736676 s and 145,691 bytes, for 641984.397948659 s·B.
 
-[Read the comparison](../overview/changes-007.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
+[Read the comparison](../overview/changes-017.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
