@@ -1,0 +1,41 @@
+---
+id: 84e44895-ff13-4af1-ab0b-2a3ae0a468b5
+title: "Final · 84e44895 · 42,651 bytes"
+role: submission-note
+status: verified
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-016.md }
+---
+
+# Final · 84e44895 · 42,651 bytes
+
+[Recursion.fast · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/018/)
+
+**Fastest recorded Final result from 42,651 bytes through 43,048 bytes.**
+
+| Public record | Value |
+|---|---|
+| Submission | [84e44895-ff13-4af1-ab0b-2a3ae0a468b5](https://api.yukon.org/api/submissions/84e44895-ff13-4af1-ab0b-2a3ae0a468b5) |
+| Submitted by | `odinfree` |
+| Coauthors | — |
+| Track | `final-proof-size` |
+| Status | accepted · native |
+| Promotion | null on Yukon · `none` in the normalized data |
+| Full track, both origins | on the frontier |
+| Evaluated commit | [a2033414c3e8750730bf5c23b96473c1570589a0](https://github.com/Layr-Labs/recursion.fast/commit/a2033414c3e8750730bf5c23b96473c1570589a0) |
+| Submission tree | `ce3b69ad38376ae7835955dc06f431db7e85f0fa` |
+| Created | 2026-12-29T04:48:34.327Z |
+| Score evidence | 2026-12-29T05:30:39.709967+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| Validity evidence | 2026-12-29T05:30:39.709967+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| [Attribution](https://api.yukon.org/api/submissions/84e44895-ff13-4af1-ab0b-2a3ae0a468b5/attribution) | 20 pending additions, 0 accepted edges |
+
+## Check the measurement
+
+The judgment vector gives **5.463574966881424 s × 42,651 bytes**, stored as **233026.93591245962 s·B**. Yukon’s separate scalar field reads `233026.93591246`. Final bytes 42,651. Peak bytes 281,976. A dash means unavailable. The raw fields allow a check of the charged size.
+
+No accepted row on this track in the cohort is at least as good on all three coordinates and strictly better on one.
+
+[Read the comparison](../overview/changes-016.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
