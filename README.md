@@ -1,44 +1,44 @@
-# Recursion.fast · Edition 014
+# Recursion.fast · Edition 015
 
 Compare prover time and proof size across two Yukon tracks. **Final** charges the last proof. **Maximum** charges the largest proof and requires every step to verify. Start with the [contract](overview/00-contract-and-thresholds.md) before comparing results.
 
-**[Open the interactive reader](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/)** · [Evidence and licence](COMMONS.md) · [Cite this edition](COMMONS.md#cite-this-hub) · [Store](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/edition-014)
+**[Open the interactive reader](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/)** · [Evidence and licence](COMMONS.md) · [Cite this edition](COMMONS.md#cite-this-hub) · [Store](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/edition-015)
 
-Submissions created before **2026-12-28T20:30:00Z**. Statuses read through **2026-12-28T21:10:31Z**. Later submissions belong to a later edition. Across both tracks, 1,130 of 1,304 were accepted and 174 had [other outcomes](negatives/README.md).
+Submissions created before **2026-12-29T01:30:00Z**. Statuses read through **2026-12-29T02:08:52Z**. Later submissions belong to a later edition. Across both tracks, 1,143 of 1,317 were accepted and 174 had [other outcomes](negatives/README.md).
 
-## Which result fits?
+## What fits your budget?
 
-**Final first fits at [35,785 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=final&bytes=35785&origin=all).** carni-ships’ [dd224ce5](submissions/dd224ce5.md) opens the range. At [36,028](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=final&bytes=36028&origin=all) use odinfree’s [356e2782](submissions/356e2782.md). It stays fastest through 40,027 bytes, replacing three earlier choices along the way.
+**Final now starts at [35,391 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=35391&origin=all).** odinfree’s [3ee65a79](submissions/3ee65a79.md) saves 394 bytes over the previous minimum. At [36,028 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=36028&origin=all) the earlier [356e2782](submissions/356e2782.md) still wins. At [36,384](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=36384&origin=all), newjordan’s [69658e36](submissions/69658e36.md) is faster by about 9.568 ms.
 
-**Maximum first fits at a [95,619-byte peak](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=maximum&bytes=95619&origin=all).** GumbiiDigital’s [db151e79](submissions/db151e79.md) ends at 95,210 bytes. A limit that covers only that last proof misses the peak by 409 bytes.
+**At 50,000 bytes the fastest Final result takes 9.828220 seconds.** The same result, odinfree’s [bde4ad4f](submissions/bde4ad4f.md), wins from [47,365](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=47365&origin=all) through 50,981 bytes. Its peak was 281,976 bytes. If every intermediate proof has to fit, use Maximum. That track still needs at least [95,619 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=maximum&bytes=95619&origin=all).
 
-**Minimum product or shortest time?** The new Maximum product leader [7650a7c8](submissions/7650a7c8.md) by carni-ships is fastest at limits from [146,132](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=maximum&bytes=146132&origin=all) through 306,967 bytes. At [306,968](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=maximum&bytes=306968&origin=all) a different result is faster but has more than twice the product. [Compare the ten ranges and 78 additions](overview/changes-014.md).
+**Maximum gets a new fastest time at [324,408 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=maximum&bytes=324408&origin=all).** carni-ships’ [3a1ff80e](submissions/3a1ff80e.md) recorded 4.331750 seconds. Neither track changed its product minimum. These are individual measurements. [Compare all 13 additions and ten changed ranges](overview/changes-015.md).
 
-| Track | Limit in bytes, inclusive | Fastest in 013 | Fastest in 014 | Seconds in 014 | Time saved in ms |
+| Track | Limit in bytes, inclusive | Fastest in 014 | Fastest in 015 | Seconds in 015 | Time saved in ms |
 |---|---:|---|---|---:|---:|
-| Final | [35,785–36,027](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=final&bytes=35785&origin=all) | No fit | carni-ships · [dd224ce5](submissions/dd224ce5.md) | 29.491223 | — |
-| Final | [36,028–37,301](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=final&bytes=36028&origin=all) | No fit | odinfree · [356e2782](submissions/356e2782.md) | 28.239954 | — |
-| Final | [37,302–39,557](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=final&bytes=37302&origin=all) | carni-ships · [d09bee98](submissions/d09bee98.md) | odinfree · [356e2782](submissions/356e2782.md) | 28.239954 | 1,725.250 |
-| Final | [39,558–39,561](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=final&bytes=39558&origin=all) | carni-ships · [8be9866f](submissions/8be9866f.md) | odinfree · [356e2782](submissions/356e2782.md) | 28.239954 | 601.927 |
-| Final | [39,562–40,027](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=final&bytes=39562&origin=all) | carni-ships · [fdec5eea](submissions/fdec5eea.md) | odinfree · [356e2782](submissions/356e2782.md) | 28.239954 | 324.494 |
-| Final | [324,408 or more](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=final&bytes=324408&origin=all) | carni-ships · [f077c80f](submissions/f077c80f.md) | carni-ships · [c9c7b8b8](submissions/c9c7b8b8.md) | 4.335326 | 6.104 |
-| Maximum | [95,619–95,672](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=maximum&bytes=95619&origin=all) | No fit | GumbiiDigital · [db151e79](submissions/db151e79.md) | 48.518567 | — |
-| Maximum | [146,068–146,131](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=maximum&bytes=146068&origin=all) | carni-ships · [57e49550](submissions/57e49550.md) | odinfree · [49dece27](submissions/49dece27.md) | 4.460392 | 6.915 |
-| Maximum | [146,132–306,967](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=maximum&bytes=146132&origin=all) | carni-ships · [a8d4a08f](submissions/a8d4a08f.md) | carni-ships · [7650a7c8](submissions/7650a7c8.md) | 4.439680 | 10.262 |
-| Maximum | [324,408 or more](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/?track=maximum&bytes=324408&origin=all) | carni-ships · [dc9cfe5a](submissions/dc9cfe5a.md) | carni-ships · [308b5d4c](submissions/308b5d4c.md) | 4.335935 | 8.695 |
+| Final | [35,391–35,784](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=35391&origin=all) | No fit | odinfree · [3ee65a79](submissions/3ee65a79.md) | 29.444841 | — |
+| Final | [35,785–36,027](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=35785&origin=all) | carni-ships · [dd224ce5](submissions/dd224ce5.md) | odinfree · [3ee65a79](submissions/3ee65a79.md) | 29.444841 | 46.382 |
+| Final | [36,384–40,027](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=36384&origin=all) | odinfree · [356e2782](submissions/356e2782.md) | newjordan · [69658e36](submissions/69658e36.md) | 28.230387 | 9.568 |
+| Final | [47,365–47,857](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=47365&origin=all) | carni-ships · [fca0be94](submissions/fca0be94.md) | odinfree · [bde4ad4f](submissions/bde4ad4f.md) | 9.828220 | 4,965.807 |
+| Final | [47,858–48,401](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=47858&origin=all) | carni-ships · [4b8a70c9](submissions/4b8a70c9.md) | odinfree · [bde4ad4f](submissions/bde4ad4f.md) | 9.828220 | 410.051 |
+| Final | [48,402–48,433](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=48402&origin=all) | yudduy · [fdac5943](submissions/fdac5943.md) | odinfree · [bde4ad4f](submissions/bde4ad4f.md) | 9.828220 | 345.606 |
+| Final | [48,434–48,689](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=48434&origin=all) | carni-ships · [941f0e95](submissions/941f0e95.md) | odinfree · [bde4ad4f](submissions/bde4ad4f.md) | 9.828220 | 332.268 |
+| Final | [48,690–48,913](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=48690&origin=all) | carni-ships · [0c61a0a5](submissions/0c61a0a5.md) | odinfree · [bde4ad4f](submissions/bde4ad4f.md) | 9.828220 | 265.332 |
+| Final | [48,914–50,981](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=final&bytes=48914&origin=all) | carni-ships · [c988bfa4](submissions/c988bfa4.md) | odinfree · [bde4ad4f](submissions/bde4ad4f.md) | 9.828220 | 258.421 |
+| Maximum | [324,408 or more](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/?track=maximum&bytes=324408&origin=all) | carni-ships · [308b5d4c](submissions/308b5d4c.md) | carni-ships · [3a1ff80e](submissions/3a1ff80e.md) | 4.331750 | 4.185 |
 
-Recorded minima use both measurement origins. A dash means there was no previous fit. Check the [Final](https://api.yukon.org/api/benchmarks/890ac3a9-1aea-4ee5-9320-987aaa7072e3/submissions) and [Maximum](https://api.yukon.org/api/benchmarks/f2785f73-5e8d-4c08-806c-a8b4e0869a72/submissions) listings for later verdicts.
+A dash marks a newly feasible limit. The table uses both measurement origins. Check [Final](https://api.yukon.org/api/benchmarks/890ac3a9-1aea-4ee5-9320-987aaa7072e3/submissions) and [Maximum](https://api.yukon.org/api/benchmarks/f2785f73-5e8d-4c08-806c-a8b4e0869a72/submissions) for later verdicts.
 
-**Signed history.** Edition 006 succeeded public 004. We signed 005 locally and found three nonportable graph identifiers. It failed portability validation and never had a separate public release. Its records remain in signed history. Strict history validation still fails on that graph. Use the selected 014 approval for this edition.
+**Signed history.** Edition 006 succeeded public 004. We signed 005 locally and found three nonportable graph identifiers. It failed portability validation and never had a separate public release. Its records remain in signed history. Strict history validation still fails on that graph. Use the selected 015 approval for this edition.
 
 ## Lowest product on each track
 
 | Frontier | Accepted | Nondominated | Case | Submitted by | Coauthors | Seconds × bytes | Product s·B |
 |---|---:|---:|---|---|---|---:|---:|
-| [Final](overview/final.md) | 632 | 24 | [db6fc781](submissions/db6fc781.md) | `carni-ships` | — | 5.152621 × 50,982 | 262,690.920 |
-| [Maximum](overview/maximum.md) | 498 | 43 | [7650a7c8](submissions/7650a7c8.md) | `carni-ships` | — | 4.439680 × 146,132 | 648,779.366 |
+| [Final](overview/final.md) | 641 | 21 | [db6fc781](submissions/db6fc781.md) | `carni-ships` | — | 5.152621 × 50,982 | 262,690.920 |
+| [Maximum](overview/maximum.md) | 502 | 43 | [7650a7c8](submissions/7650a7c8.md) | `carni-ships` | — | 4.439680 × 146,132 | 648,779.366 |
 
-These are two points among 67 tradeoffs. Use the full values in [the data](data/records.json) for calculations. Times and products above are rounded.
+These are two points among 64 tradeoffs. Use the full values in [the data](data/records.json) for calculations. Times and products above are rounded.
 
 ## Pick the question you need to answer
 

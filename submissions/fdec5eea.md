@@ -7,14 +7,14 @@ cites: []
 submissions: []
 relations:
   - { rel: derives-from, target: data/records.json }
-  - { rel: related, target: overview/changes-014.md }
+  - { rel: related, target: overview/changes-006.md }
 ---
 
 # Final · fdec5eea · 39,562 bytes
 
-[Recursion.fast · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/)
+[Recursion.fast · 015](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/)
 
-**At a 39,562-byte limit on the last proof, 356e2782 was faster by 324.494 ms on Final.**
+**At a 39,562-byte limit on the last proof, 69658e36 was faster by 334.062 ms on Final.**
 
 | Public record | Value |
 |---|---|
@@ -36,6 +36,6 @@ relations:
 
 The judgment vector gives **28.564448757329956 s × 39,562 bytes**, stored as **1130066.7217374877 s·B**. Yukon’s separate scalar field reads `1130066.72173749`. Final bytes 39,562. Peak bytes —. A dash means unavailable. The raw fields allow a check of the charged size.
 
-One row dominates it on the full track. [356e2782](https://api.yukon.org/api/submissions/356e2782-d2b9-490f-93d5-baaddcb74888) records 28.23995431372896 s and 36,028 bytes, for 1017429.0740150269 s·B.
+3 rows dominate it on the full track. [356e2782](https://api.yukon.org/api/submissions/356e2782-d2b9-490f-93d5-baaddcb74888) records 28.23995431372896 s and 36,028 bytes, for 1017429.0740150269 s·B.
 
-[Read the comparison](../overview/changes-014.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
+[Read the comparison](../overview/changes-006.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).

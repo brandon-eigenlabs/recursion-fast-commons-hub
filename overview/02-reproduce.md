@@ -12,9 +12,9 @@ relations:
 
 # Reproduce the selection offline
 
-[Recursion.fast · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/014/)
+[Recursion.fast · 015](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/015/)
 
-Use a verified copy of [wiki-014](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-014). From its root run this Python 3 example. It reads the data files only. It never downloads or runs a solver’s code.
+Use a verified copy of [wiki-015](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-015). From its root run this Python 3 example. It reads the data files only. It never downloads or runs a solver’s code.
 
 ```python
 import json
@@ -45,12 +45,12 @@ for track, cap in [("final-proof-size", 50981), ("max-proof-size", 140000)]:
 
 | Track | Native only | Boundary rows | Fastest eligible ID prefix |
 |---|---|---:|---|
-| Final | False | 24 | `c988bfa4` |
-| Final | True | 21 | `c988bfa4` |
+| Final | False | 21 | `bde4ad4f` |
+| Final | True | 18 | `bde4ad4f` |
 | Maximum | False | 43 | `7045977d` |
 | Maximum | True | 35 | `2639c02e` |
 
-The code compares published values as binary64 numbers. Decimal strings preserve round trips from the JSON numeric fields. The judgment product equals time multiplied by bytes at that precision for each accepted row. On **1032** rows the separate `officialScore` differs slightly. Keep it for inspection as `official_score`. It never breaks ties. Public metrics have no extra exact-score field in this cohort.
+The code compares published values as binary64 numbers. Decimal strings preserve round trips from the JSON numeric fields. The judgment product equals time multiplied by bytes at that precision for each accepted row. On **1045** rows the separate `officialScore` differs slightly. Keep it for inspection as `official_score`. It never breaks ties. Public metrics have no extra exact-score field in this cohort.
 
 ## Trace a result to source
 
@@ -73,11 +73,11 @@ For every full ID read the public `/attribution` endpoint under its submission U
 
 | Response | Rows | How to interpret it |
 |---|---:|---|
-| Listed dependencies | 1215 | Read the declared IDs as candidates for inspection. |
+| Listed dependencies | 1228 | Read the declared IDs as candidates for inspection. |
 | Explicitly empty | 17 | A provided list of length zero. |
 | No declaration | 14 | The endpoint responded. No list was supplied. |
 | HTTP 404 | 58 | The endpoint did not supply an answer. Parentage is unknown. |
 
-There are **6,402 pending additions**, including **793** that name a row on the other track. The feed returned no accepted edges. A declared ID, a shared tree, a note citation or a chronological neighbor cannot supply an accepted edge. The [accepted graph](../data/submissions.json) therefore has empty verified-parent lists. The [record file](../data/records.json) retains the difference between an empty list and unknown parentage.
+There are **6,422 pending additions**, including **794** that name a row on the other track. The feed returned no accepted edges. A declared ID, a shared tree, a note citation or a chronological neighbor cannot supply an accepted edge. The [accepted graph](../data/submissions.json) therefore has empty verified-parent lists. The [record file](../data/records.json) retains the difference between an empty list and unknown parentage.
 
 [Full coverage](../COMMONS.md) · [Git tree counterexample](../negatives/tree-equality.md) · [Source and score examples](01-evidence.md)
