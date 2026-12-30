@@ -101,7 +101,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "rejected-runtime",
-      "rows": 71
+      "rows": 72
     },
     {
       "id": "tree-equality",
@@ -135,12 +135,12 @@
     },
     {
       "id": "budget-gap-limit",
-      "title": "Check the fastest fit just below the Maximum step",
+      "title": "Check the fastest result below 43,273 Final bytes",
       "kind": "lead-limit",
       "page": "leads/budget-gap.md",
       "status": "active-lead",
-      "claim_ruled_out": "The last proof of 7446310c was 145,042 bytes. Charging that value would wrongly admit it to this comparison.",
-      "revisit_if": "Reopen the comparison after a new qualifying result, corrected measurement or different application limit.",
+      "claim_ruled_out": "A single measured difference does not establish repeatability. A Final run cannot supply a Maximum verdict.",
+      "revisit_if": "Check again after a new qualifying measurement or a change to the requested limit.",
       "leads": [
         "budget-gap"
       ],
@@ -148,8 +148,8 @@
         "kung1975"
       ],
       "submissions": [
-        "d6b6a3e7-f66a-45d4-a2be-290e4ca663ce",
-        "7446310c-c6fc-4669-ae09-56dd8a07a993"
+        "a3a7cd62-0012-4eb6-bbc4-c734fa316d56",
+        "5b23cf65-da71-49e6-8628-d0c25afba9a2"
       ]
     },
     {
