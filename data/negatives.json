@@ -17,7 +17,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "cancelled",
-      "rows": 12
+      "rows": 13
     },
     {
       "id": "outcome-failed-run",
@@ -101,7 +101,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "rejected-runtime",
-      "rows": 72
+      "rows": 73
     },
     {
       "id": "tree-equality",
@@ -135,11 +135,11 @@
     },
     {
       "id": "budget-gap-limit",
-      "title": "Check the fastest result below 43,273 Final bytes",
+      "title": "Compare the fastest measurement below 43,000 Final bytes",
       "kind": "lead-limit",
       "page": "leads/budget-gap.md",
       "status": "active-lead",
-      "claim_ruled_out": "A single measured difference does not establish repeatability. A Final run cannot supply a Maximum verdict.",
+      "claim_ruled_out": "A single measured difference cannot establish repeatability. A Final run cannot supply a Maximum verdict.",
       "revisit_if": "Check again after a new qualifying measurement or a change to the requested limit.",
       "leads": [
         "budget-gap"
@@ -148,8 +148,8 @@
         "kung1975"
       ],
       "submissions": [
-        "a3a7cd62-0012-4eb6-bbc4-c734fa316d56",
-        "5b23cf65-da71-49e6-8628-d0c25afba9a2"
+        "92dc8f3d-b4c3-49b8-921f-fbf18be6de2e",
+        "47ef3996-ec60-4744-b47e-42f01e93b278"
       ]
     },
     {
