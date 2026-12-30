@@ -12,7 +12,7 @@ relations:
 
 # Setup stopped before measurement
 
-[Recursion.fast · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/018/)
+[Recursion.fast · 019](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/019/)
 
 [All outcomes](README.md) · [Machine-readable rows](../data/unaccepted.json) · [Corrections](../COMMONS.md#contribute-back)
 

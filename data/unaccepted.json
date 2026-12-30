@@ -2,10 +2,10 @@
   "schema": "yukon-commons-unaccepted/1",
   "challenge": "eigenlabs/recursion-fast",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-29T20:38:53.224866Z",
+  "captured_at": "2026-12-30T02:16:25.223141Z",
   "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
-  "source": "Public production Yukon submissions in both tracks, created before 2026-12-29T19:59:04Z. Literal reason prefixes exclude embedded output or speculation where data/records.json marks reason_excerpt. The outcome time is the listing update time for decided rows.",
-  "run_logs_source": "Linked GitHub Actions jobs checked through 2026-12-29T20:39:35.432295Z. Label and last exit line only for an unambiguous failing step. Missing evidence has no verdict recorded.",
+  "source": "Public production Yukon submissions in both tracks, created before 2026-12-30T01:15:00Z. Literal reason prefixes exclude embedded output or speculation where data/records.json marks reason_excerpt. The outcome time is the listing update time for decided rows.",
+  "run_logs_source": "Linked GitHub Actions jobs checked through 2026-12-30T02:16:55.614371Z. Label and last exit line only for an unambiguous failing step. Missing evidence has no verdict recorded.",
   "source_url_template": "https://github.com/Layr-Labs/recursion.fast/tree/{source_commit}",
   "submission_url_template": "https://api.yukon.org/api/submissions/{submission_id}",
   "classes": [

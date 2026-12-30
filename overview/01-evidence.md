@@ -4,16 +4,16 @@ title: "Two ways the minimum product changed"
 role: overview
 status: verified
 cites: [hoefler2015]
-submissions: [03ec6070-17f6-4347-bba3-3c7ab7247dc4, a3a7cd62-0012-4eb6-bbc4-c734fa316d56, d2f037d0-54dd-4183-b63f-42f07550562c, 1f4dad60-33eb-4cc4-93f5-44398c8d23ea, 4972ed57-a60f-4514-b186-6f0b0e7d7448, d4e6b8d5-4bd9-472f-a4d6-61471b99ebb1]
+submissions: [03ec6070-17f6-4347-bba3-3c7ab7247dc4, a3a7cd62-0012-4eb6-bbc4-c734fa316d56, 1f4dad60-33eb-4cc4-93f5-44398c8d23ea, 7446310c-c6fc-4669-ae09-56dd8a07a993]
 relations:
   - { rel: derives-from, target: data/records.json }
 ---
 
 # Two ways the minimum product changed
 
-[Recursion.fast · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/018/)
+[Recursion.fast · 019](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/019/)
 
-On Final the latest product leader saved time and bytes. On Maximum the leader needed slightly more space. Only Final changed its product minimum since 017. Compare the latest product leader on each track with the lowest product published before it. A single timing gap cannot establish repeatability.
+Both transitions saved time and bytes. Only Maximum changed its minimum since 018. Compare the latest product leader on each track with the lowest product published before it. A single timing gap cannot establish repeatability.
 
 ## Final proof size
 
@@ -24,17 +24,17 @@ On Final the latest product leader saved time and bytes. On Maximum the leader n
 
 [`03ec6070`](../submissions/03ec6070.md) was published at **2026-12-29T18:08:41.208+00:00**. [`a3a7cd62`](../submissions/a3a7cd62.md) followed at **2026-12-29T19:28:21.58+00:00**. The product changed by **-2.3256%**, time by **-1.4245%** and priced size by **-399 bytes**.
 
-The last change saved both 399 bytes and about 72.530 ms. The intermediate leader had already displaced d4e6b8d5. [Compare all three steps with 017](changes-018.md). [See the boundary](final.md).
+The Final leader is unchanged since 018. Its last step saved 399 bytes and 72.530 ms. [See the earlier sequence](changes-018.md). [See the boundary](final.md).
 ## Maximum proof size
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---:|---:|---:|---|
-| [d2f037d0](https://api.yukon.org/api/submissions/d2f037d0-54dd-4183-b63f-42f07550562c) | `odinfree` | — | native | 4.406626 | 145,896 | 642,909.128 | [8e1456dcb3](https://github.com/Layr-Labs/recursion.fast/commit/8e1456dcb35debb07aa9040ce2d466d0c7a1e7d9) |
 | [1f4dad60](https://api.yukon.org/api/submissions/1f4dad60-33eb-4cc4-93f5-44398c8d23ea) | `carni-ships` | — | native | 4.389208 | 145,940 | 640,561.035 | [7b83c1e32a](https://github.com/Layr-Labs/recursion.fast/commit/7b83c1e32ae1e49e36a4ebf7d1bd1b5f00b7701b) |
+| [7446310c](https://api.yukon.org/api/submissions/7446310c-c6fc-4669-ae09-56dd8a07a993) | `odinfree` | — | native | 4.375268 | 145,283 | 635,651.995 | [6eb11cccc1](https://github.com/Layr-Labs/recursion.fast/commit/6eb11cccc1cacd958237e98d6d37ea3efaa9d57e) |
 
-[`d2f037d0`](../submissions/d2f037d0.md) was published at **2026-12-29T05:45:52.82+00:00**. [`1f4dad60`](../submissions/1f4dad60.md) followed at **2026-12-29T07:21:59.205+00:00**. The product changed by **-0.3652%**, time by **-0.3953%** and priced size by **+44 bytes**.
+[`1f4dad60`](../submissions/1f4dad60.md) was published at **2026-12-29T07:21:59.205+00:00**. [`7446310c`](../submissions/7446310c.md) followed at **2026-12-29T22:51:18.861+00:00**. The product changed by **-0.7664%**, time by **-0.3176%** and priced size by **-657 bytes**.
 
-This transition first appeared in 016. The leader still holds. The earlier point traded 44 fewer bytes for 17.418 ms more. At the same peak limit as that earlier point [4972ed57](../submissions/4972ed57.md) is now faster. [See the boundary](maximum.md).
+The latest Maximum change saved 657 peak bytes and 13.941 ms. At a limit of 145,282 bytes neither result fits. [Check the step at 145,283](changes-019.md). [See the boundary](maximum.md).
 
 ## How to read the dates
 

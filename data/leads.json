@@ -2,23 +2,22 @@
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/recursion-fast",
   "licence": "CC0-1.0",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "leads": [
     {
       "id": "budget-gap",
-      "title": "Look for a faster final result at 43,249 bytes",
+      "title": "Check the fastest fit just below the Maximum step",
       "state": "active-lead",
-      "hypothesis": "A native final entry below the 43,250-byte step might reduce the wait imposed by a strict budget.",
-      "test_protocol": "Freeze a final-track budget of 43,249 bytes. Start with d4e6b8d5 at 5.162975 s. Check any proposed replacement against the unrounded incumbent and all native accepted entries. Record exact input, runner, commit, proof bytes and all timings. Compare matched repeats before claiming an expected improvement.",
-      "proof_or_resource_obligation": "Use the season’s full stream and official checks. Distinguish a local measurement from an accepted native vector. Verify the final size and every per-output cap.",
-      "stop_criteria": "The candidate exceeds the budget, fails a required check or fails to improve on the comparison time. Record a tie separately. If a new incumbent arrives, refresh the comparison before continuing.",
+      "hypothesis": "At 145,282 bytes the minimum product does not fit. A future native result could still lower the fastest qualifying time.",
+      "test_protocol": "Use 145,282 peak bytes as a hard limit and compare with d6b6a3e7 at 4.407800 s. Recompute the unrounded minimum from every native acceptance on Maximum. Compare with and without the next byte. Use matched repeat measurements before interpreting a timing difference.",
+      "proof_or_resource_obligation": "Use the full official evaluation and preserve every verification and byte limit. Check the maximum over all steps, including intermediate proofs.",
+      "stop_criteria": "Rule out results with missing checks, higher peaks or slower times. Preserve tied observations.",
       "cites": [
         "kung1975"
       ],
       "submissions": [
-        "a3a7cd62-0012-4eb6-bbc4-c734fa316d56",
-        "d4e6b8d5-4bd9-472f-a4d6-61471b99ebb1",
-        "0640bca2-fabc-4d0d-97ee-b967ee55e746"
+        "d6b6a3e7-f66a-45d4-a2be-290e4ca663ce",
+        "7446310c-c6fc-4669-ae09-56dd8a07a993"
       ],
       "concepts": [
         "budget-frontier"

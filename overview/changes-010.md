@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [05ee54a9-5870-4490-9a37-0002e06b8072, 254e3548-05e5-42e8-99af-9e6b85edebd7, 29201d33-843d-4157-bcc9-b6e45d0f55dc, 4c3388c0-02f3-4c52-aa2a-944e2b6b83c1, 543b99d5-5e8f-4732-9268-bcd735d7674c, 59050f30-1517-429f-8f3e-50b8303e4ec6, 6850ede6-566d-4b9e-96e4-fb899539b681, 9a11b28e-501e-4e11-9559-17229e754deb, 9da70bf0-0c65-43cc-b282-7e3bd1eaca31, a023c1e4-af3d-4c92-b8dd-9d23461653ab, a8d4a08f-7e9f-4995-8b4f-3462c1851188, c2d00cb6-5a3e-41be-a595-6c8c0830cb00, cccb9d2a-59f7-4d1b-8e7b-451edca69ee0, d502741b-167a-4581-9172-3eec6cb7cbd1, db6fc781-2bf8-471d-9d2e-3e1fb3477af6, e021623f-9abc-45dc-8ae0-5b49552c5919, e3d5ddc9-e751-4961-991e-d64f3d734e39, e6b1fa67-341f-4965-9ce5-675edbe002ce, edc07871-5133-4494-a365-496e9ba547b8, f89ea8bb-e3ee-48d8-af06-3ee2677d8818, fa775574-c4e9-46cc-a011-4a7c6e20cf0e, fba71761-6d79-4c02-970f-073aabc52ad2, ffa91be3-6d4c-4f3a-9129-a46669d3dd01]
 relations:
-  - { rel: related, target: overview/changes-018.md }
+  - { rel: related, target: overview/changes-019.md }
 ---
 
 # A 37,811-byte Final proof and a one-byte switch on Maximum
 
-[Recursion.fast · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/018/)
+[Recursion.fast · 019](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/019/)
 
-**Historical comparison for [010](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-010/overview/changes-010.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 018 with 017](changes-018.md).
+**Historical comparison for [010](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-010/overview/changes-010.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 019 with 018](changes-019.md).
 
 Submissions created before **2026-12-27T02:00:00Z**. Statuses read through **2026-12-27T02:19:51Z**. Later submissions belong to a later edition.
 

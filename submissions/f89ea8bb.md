@@ -7,14 +7,14 @@ cites: []
 submissions: []
 relations:
   - { rel: derives-from, target: data/records.json }
-  - { rel: related, target: overview/changes-017.md }
+  - { rel: related, target: overview/changes-019.md }
 ---
 
 # Maximum · f89ea8bb · 145,558 bytes
 
-[Recursion.fast · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/018/)
+[Recursion.fast · 019](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/019/)
 
-**Fastest recorded Maximum result from 145,558 bytes through 145,690 bytes. Charging only the last proof would undercount by 383 bytes.**
+**At a 145,558-byte limit on the largest proof, 7446310c was faster by 97.163 ms on Maximum. Charging only the last proof would undercount by 383 bytes.**
 
 | Public record | Value |
 |---|---|
@@ -24,7 +24,7 @@ relations:
 | Track | `max-proof-size` |
 | Status | accepted · native |
 | Promotion | null on Yukon · `none` in the normalized data |
-| Full track, both origins | on the frontier |
+| Full track, both origins | dominated |
 | Evaluated commit | [66221a04f32e66750f0865a49af1e6cb500924bb](https://github.com/Layr-Labs/recursion.fast/commit/66221a04f32e66750f0865a49af1e6cb500924bb) |
 | Submission tree | `262b13503ba3dea8c166ee6ec4a68b22e4480312` |
 | Created | 2026-12-26T05:02:40.612Z |
@@ -36,6 +36,6 @@ relations:
 
 The judgment vector gives **4.472430358175188 s × 145,558 bytes**, stored as **650998.0180752641 s·B**. Yukon’s separate scalar field reads `650998.018075264`. Final bytes 145,175. Peak bytes 145,558. A dash means unavailable. The raw fields allow a check of the charged size.
 
-No accepted row on this track in the cohort is at least as good on all three coordinates and strictly better on one.
+3 rows dominate it on the full track. [7446310c](https://api.yukon.org/api/submissions/7446310c-c6fc-4669-ae09-56dd8a07a993) records 4.375267546158284 s and 145,283 bytes, for 635651.994908514 s·B.
 
-[Read the comparison](../overview/changes-017.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
+[Read the comparison](../overview/changes-019.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).

@@ -2,7 +2,7 @@
   "schema": "yukon-commons-negatives/1",
   "challenge": "eigenlabs/recursion-fast",
   "licence": "CC0-1.0",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
   "negatives": [
     {
@@ -135,12 +135,12 @@
     },
     {
       "id": "budget-gap-limit",
-      "title": "Look for a faster final result at 43,249 bytes",
+      "title": "Check the fastest fit just below the Maximum step",
       "kind": "lead-limit",
       "page": "leads/budget-gap.md",
       "status": "active-lead",
-      "claim_ruled_out": "In 017, the comparison used 43,533 bytes. The new 43,250-byte result now qualifies at that old limit but misses this one by a byte. The observed gap does not establish the time cost of reducing a proof by one byte.",
-      "revisit_if": "Revisit when a qualifying measurement or the application budget changes.",
+      "claim_ruled_out": "The last proof of 7446310c was 145,042 bytes. Charging that value would wrongly admit it to this comparison.",
+      "revisit_if": "Reopen the comparison after a new qualifying result, corrected measurement or different application limit.",
       "leads": [
         "budget-gap"
       ],
@@ -148,9 +148,8 @@
         "kung1975"
       ],
       "submissions": [
-        "a3a7cd62-0012-4eb6-bbc4-c734fa316d56",
-        "d4e6b8d5-4bd9-472f-a4d6-61471b99ebb1",
-        "0640bca2-fabc-4d0d-97ee-b967ee55e746"
+        "d6b6a3e7-f66a-45d4-a2be-290e4ca663ce",
+        "7446310c-c6fc-4669-ae09-56dd8a07a993"
       ]
     },
     {
