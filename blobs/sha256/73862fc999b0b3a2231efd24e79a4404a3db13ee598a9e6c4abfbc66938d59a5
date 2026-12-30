@@ -1,0 +1,68 @@
+{
+  "schema": "yukon-commons-leads/1",
+  "challenge": "eigenlabs/recursion-fast",
+  "licence": "CC0-1.0",
+  "as_of": "2026-12-30",
+  "leads": [
+    {
+      "id": "budget-gap",
+      "title": "Compare the fastest measurement below 43,000 Final bytes",
+      "state": "active-lead",
+      "hypothesis": "At 42,999 bytes the lowest-product run does not fit. The previous product leader still has the fastest time within the limit.",
+      "test_protocol": "Compare all accepted native Final measurements at or below 42,999 final bytes against 92dc8f3d at 4.788654 s. Use unrounded times and include every tie.",
+      "proof_or_resource_obligation": "Keep official verification intact. Measure the last proof and record any peak separately. Preserve the track, evaluation and credit.",
+      "stop_criteria": "The official measurement is missing or the result exceeds the limit. Preserve tied observations.",
+      "cites": [
+        "kung1975"
+      ],
+      "submissions": [
+        "92dc8f3d-b4c3-49b8-921f-fbf18be6de2e",
+        "47ef3996-ec60-4744-b47e-42f01e93b278"
+      ],
+      "concepts": [
+        "budget-frontier"
+      ]
+    },
+    {
+      "id": "size-accounting",
+      "title": "Check that a results table charges the correct size",
+      "state": "benchmark-ready",
+      "hypothesis": "A table that uses the last proof for both tracks can pass examples where the last proof is also the largest.",
+      "test_protocol": "Join the three case studies to the record file. Read the native final and peak sizes. Select final bytes for db6fc781 and 6fc613b7, peak bytes for 29274b08. Recompute products in binary64, then deliberately swap the field to check that the test catches a different answer on two rows and no change on the equal-size control.",
+      "proof_or_resource_obligation": "Require an official accepted native vector and both fields on each test case. Check the charged bytes exactly before multiplying. This test can run offline on the signed data.",
+      "stop_criteria": "Any correct calculation disagrees with the published vector, the charge rule changes or the required fields are absent. Investigate the source before changing the table.",
+      "cites": [],
+      "submissions": [
+        "db6fc781-2bf8-471d-9d2e-3e1fb3477af6",
+        "6fc613b7-6130-478f-ba7f-f0b8cb9a7af2",
+        "29274b08-5d57-42e3-a1ce-cc5705c826a2"
+      ],
+      "concepts": [
+        "budget-frontier"
+      ]
+    },
+    {
+      "id": "repeatability",
+      "title": "Separate a timing difference from a reproducible gain",
+      "state": "proof-obligation",
+      "hypothesis": "An apparent advantage between submissions might disappear under matched inputs and repeated runs.",
+      "test_protocol": "Use the equal-tree pairs as a warning. For a fresh, authorized local comparison, fix the toolchain, input stream, machine and evaluation revision. Predeclare the number of paired trials and minimum useful change. Alternate order and retain each outcome, including failures and direction reversals. Report the paired times and bytes together.",
+      "proof_or_resource_obligation": "Match the evaluated tree and input identities, complete every required check and separate local evidence from a Yukon result. Keep the published score distinct from any local averages.",
+      "stop_criteria": "Inputs or revisions cannot be matched, the declared trial budget is exhausted or the comparison changes the checked task. Report uncertainty if the measured effect remains unresolved.",
+      "cites": [
+        "hoefler2015"
+      ],
+      "submissions": [
+        "00f22fb7-e65d-4e3f-aabd-9be370c5341e",
+        "72341a2c-73d6-48de-9170-4152932e010b",
+        "63235367-3425-4d70-903f-5d844d1fe203",
+        "03a4c955-9d9e-4dc2-a6d1-3f88b6f9c457",
+        "1f095844-5dff-40d6-86ad-ecb465fa0958",
+        "78257ca8-4cbc-4e66-a1f1-917f0bbee2ec"
+      ],
+      "concepts": [
+        "measurement-history"
+      ]
+    }
+  ]
+}
