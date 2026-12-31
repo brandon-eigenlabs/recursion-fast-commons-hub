@@ -2,9 +2,9 @@
 
 [Home](../README.md) · [Evidence and coverage](../COMMONS.md) · [Contribute back](../COMMONS.md#contribute-back)
 
-Submissions created before **2026-12-30T19:30:00Z**. Statuses read through **2026-12-30T20:18:56Z**. Later submissions belong to a later edition.
+Submissions created before **2026-12-31T01:30:00Z**. Statuses read through **2026-12-31T02:21:04Z**. Later submissions belong to a later edition.
 
-**187 outside the accepted set.** 124 rejected, 50 failed and 13 cancelled. No row is pending in this cohort. None of these rows has an official score. Start with the verdict. A missing measurement cannot establish that a method is slow.
+**188 outside the accepted set.** 124 rejected, 50 failed and 14 cancelled. No row is pending in this cohort. None of these rows has an official score. Start with the verdict. A missing measurement cannot establish that a method is slow.
 
 **A recurring stop.** 46 of 124 rejections start with `secure16: timeout`. This counts run IDs, including repeated attempts. It gives no probability of failure or diagnosis. Look first for completion of the named phase on a matched run before interpreting a timed result.
 
@@ -12,7 +12,7 @@ Submissions created before **2026-12-30T19:30:00Z**. Statuses read through **202
 
 | Evidence | Status | Scope |
 |---|---|---|
-| [Cancelled runs](../negatives/outcome-cancelled.md) | `unaccepted-lead` | 13 rows |
+| [Cancelled runs](../negatives/outcome-cancelled.md) | `unaccepted-lead` | 14 rows |
 | [The combined workflow step failed](../negatives/outcome-failed-run.md) | `unaccepted-lead` | 33 rows |
 | [Setup stopped before measurement](../negatives/outcome-failed-setup.md) | `unaccepted-lead` | 13 rows |
 | [No verified failure step](../negatives/outcome-failed-unknown.md) | `unaccepted-lead` | 4 rows |
@@ -20,7 +20,7 @@ Submissions created before **2026-12-30T19:30:00Z**. Statuses read through **202
 | [Final output did not pass](../negatives/outcome-rejected-output.md) | `unaccepted-lead` | 8 rows |
 | [A run stopped before scoring](../negatives/outcome-rejected-runtime.md) | `unaccepted-lead` | 73 rows |
 | [A Git tree alone cannot predict an exact result](../negatives/tree-equality.md) | `refuted-negative` | counterexample |
-| [Compare the fastest measurement below 43,000 Final bytes](../leads/budget-gap.md) | `active-lead` | lead-limit |
+| [Compare Maximum results at 145,348 peak bytes](../leads/budget-gap.md) | `active-lead` | lead-limit |
 | [Check that a results table charges the correct size](../leads/size-accounting.md) | `benchmark-ready` | lead-limit |
 | [Separate a timing difference from a reproducible gain](../leads/repeatability.md) | `proof-obligation` | lead-limit |
 

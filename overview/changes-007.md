@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [0187e50b-85f0-47ff-84d8-65fec1698901, 01a36606-eeae-431d-8259-acdd3779eb3d, 069d9b23-75b8-4ac6-ac20-82d3bac02264, 08f36c7d-2c95-4fcf-ad61-bb7563b10ab3, 0c61a0a5-61d3-4b77-b06e-61def1fa0579, 3841ee1b-5a1f-439e-a814-4b8589d5d176, 4a6b5bf6-8fa3-4750-b37e-49fbecba0ed5, 57e49550-0614-4fbb-8989-a9af792bd92f, 5a72b6e9-352f-4f75-a8dc-440e306905e2, 65bf4793-bffe-4943-a147-4fa9bfdfff44, 6bcae4b0-217e-47fa-b84d-43cce8473632, 7ac9f1da-46ea-4879-96c5-bb7f0623f1b9, 941f0e95-16c5-4203-bc19-72f579f56c88, 97bbf442-7770-45a2-8a3e-49a474f8a046, a8d4a08f-7e9f-4995-8b4f-3462c1851188, aa50fc02-6180-4815-8bc1-d1594c16c5f4, c0703a30-9b1e-4dca-b27c-f4b1d2287fb1, e2a865ba-eb8f-4f57-a530-bf8c730b6e78, f89ea8bb-e3ee-48d8-af06-3ee2677d8818, fa775574-c4e9-46cc-a011-4a7c6e20cf0e, fdac5943-f88c-4c82-b737-10787c406b12]
 relations:
-  - { rel: related, target: overview/changes-021.md }
+  - { rel: related, target: overview/changes-022.md }
 ---
 
 # Where does one more byte change the fastest choice?
 
-[Recursion.fast · 021](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/021/)
+[Recursion.fast · 022](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/022/)
 
-**Historical comparison for [007](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-007/overview/changes-007.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 021 with 020](changes-021.md).
+**Historical comparison for [007](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-007/overview/changes-007.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 022 with 021](changes-022.md).
 
 Submissions created before **2026-12-26T08:00:00Z**. Statuses read through **2026-12-26T09:15:45Z**. Later submissions belong to a later edition.
 

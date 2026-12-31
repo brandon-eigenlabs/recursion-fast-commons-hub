@@ -2,7 +2,7 @@
   "schema": "yukon-commons-negatives/1",
   "challenge": "eigenlabs/recursion-fast",
   "licence": "CC0-1.0",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
   "negatives": [
     {
@@ -17,7 +17,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "cancelled",
-      "rows": 13
+      "rows": 14
     },
     {
       "id": "outcome-failed-run",
@@ -135,12 +135,12 @@
     },
     {
       "id": "budget-gap-limit",
-      "title": "Compare the fastest measurement below 43,000 Final bytes",
+      "title": "Compare Maximum results at 145,348 peak bytes",
       "kind": "lead-limit",
       "page": "leads/budget-gap.md",
       "status": "active-lead",
-      "claim_ruled_out": "A single measured difference cannot establish repeatability. A Final run cannot supply a Maximum verdict.",
-      "revisit_if": "Check again after a new qualifying measurement or a change to the requested limit.",
+      "claim_ruled_out": "One timing does not establish repeatability. A Final measurement cannot stand in for a Maximum result.",
+      "revisit_if": "Refresh after a new qualifying measurement or a change to the requested limit.",
       "leads": [
         "budget-gap"
       ],
@@ -148,8 +148,8 @@
         "kung1975"
       ],
       "submissions": [
-        "92dc8f3d-b4c3-49b8-921f-fbf18be6de2e",
-        "47ef3996-ec60-4744-b47e-42f01e93b278"
+        "7446310c-c6fc-4669-ae09-56dd8a07a993",
+        "b7295fea-adf7-4e4d-a354-e015987b46e2"
       ]
     },
     {

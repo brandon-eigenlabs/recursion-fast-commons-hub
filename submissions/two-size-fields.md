@@ -4,7 +4,7 @@ title: "Why the last proof and the peak tell different stories"
 role: overview
 status: verified
 cites: []
-submissions: [db6fc781-2bf8-471d-9d2e-3e1fb3477af6, 6fc613b7-6130-478f-ba7f-f0b8cb9a7af2, 29274b08-5d57-42e3-a1ce-cc5705c826a2, 7446310c-c6fc-4669-ae09-56dd8a07a993]
+submissions: [db6fc781-2bf8-471d-9d2e-3e1fb3477af6, 6fc613b7-6130-478f-ba7f-f0b8cb9a7af2, 29274b08-5d57-42e3-a1ce-cc5705c826a2, b7295fea-adf7-4e4d-a354-e015987b46e2]
 relations:
   - { rel: derives-from, target: data/records.json }
   - { rel: motivates, target: leads/size-accounting.md }
@@ -12,7 +12,7 @@ relations:
 
 # Why the last proof and the peak tell different stories
 
-[Recursion.fast · 021](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/021/)
+[Recursion.fast · 022](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/022/)
 
 A final-track result can have a small last proof and a much larger earlier one. Charge the size for the **submitted track**. Reserve any other calculation for sensitivity analysis. See the [scoring rule](https://github.com/Layr-Labs/recursion.fast/blob/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13/AGENTS.md#7-the-score).
 
@@ -35,8 +35,8 @@ That substitution reverses the order. It establishes only the effect of changing
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---:|---:|---:|---|
 | [29274b08](https://api.yukon.org/api/submissions/29274b08-5d57-42e3-a1ce-cc5705c826a2) | `carni-ships` | — | native | 4.501801 | 324,408 | 1,460,420.150 | [7db15e2181](https://github.com/Layr-Labs/recursion.fast/commit/7db15e21816e4999aff1048471cc55f5fb01abea) |
-| [7446310c](https://api.yukon.org/api/submissions/7446310c-c6fc-4669-ae09-56dd8a07a993) | `odinfree` | — | native | 4.375268 | 145,283 | 635,651.995 | [6eb11cccc1](https://github.com/Layr-Labs/recursion.fast/commit/6eb11cccc1cacd958237e98d6d37ea3efaa9d57e) |
+| [b7295fea](https://api.yukon.org/api/submissions/b7295fea-adf7-4e4d-a354-e015987b46e2) | `odinfree` | — | native | 4.370990 | 145,349 | 635,319.024 | [034c8b6fa2](https://github.com/Layr-Labs/recursion.fast/commit/034c8b6fa2ef42998cf6f3b59195a85e9215ceb4) |
 
-[`29274b08`](../submissions/29274b08.md) ended at **306,968** bytes. Yukon charges **324,408**. Reading only the last proof would understate the size by 17,440 bytes. For comparison, [`7446310c`](../submissions/7446310c.md) has the lowest published maximum-track product in this edition.
+[`29274b08`](../submissions/29274b08.md) ended at **306,968** bytes. Yukon charges **324,408**. Reading only the last proof would understate the size by 17,440 bytes. For comparison, [`b7295fea`](../submissions/b7295fea.md) has the lowest published maximum-track product in this edition.
 
 [Reproduce with the record file](../overview/02-reproduce.md) · [Test a fixed budget](../concepts/budget-frontier.md)

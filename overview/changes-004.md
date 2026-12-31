@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [64522518-81cf-40b5-8ab5-71eae14fbd12, 3d2d9694-efb8-4e52-bbda-eb188bcee58e, 2639c02e-abde-4dbf-acc3-8745d3c661d2, 8b6433fc-2430-45ed-8fc4-cee7ff49fea3, 76b340f5-3a31-4b1e-a4f5-0c1ad0d4d298, b7ffc3b7-2126-4c38-b6c2-7747f1d75fde, 7045977d-7b83-489a-a9e3-3d69990c8de2, c6dc5879-ad86-4fda-9dde-12826e3f4139, aceb790f-79a7-4f1d-b7ac-5044f6eebc16]
 relations:
-  - { rel: related, target: overview/changes-021.md }
+  - { rel: related, target: overview/changes-022.md }
 ---
 
 # Which result fit 140,000 bytes on Maximum in 004?
 
-[Recursion.fast · 021](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/021/)
+[Recursion.fast · 022](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/022/)
 
-**Historical comparison for [004](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-004/overview/changes-004.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 021 with 020](changes-021.md).
+**Historical comparison for [004](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-004/overview/changes-004.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 022 with 021](changes-022.md).
 
 Submissions created before **2026-12-25T14:00:00Z**. Statuses read through **2026-12-25T14:25:03Z**. Later submissions belong to a later edition.
 
@@ -54,4 +54,4 @@ The other arrival, [8b6433fc-2430-45ed-8fc4-cee7ff49fea3](https://api.yukon.org/
 
 **Reproduce it.** Compare [002](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-002/data/records.json), [003](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-003/data/records.json) and [004](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-004/data/records.json). For each track and origin filter, keep accepted records within the limit. Order by unrounded time, charged size and full ID. Repeat at every distinct size in the union of the two editions under comparison. Between successive sizes the set of eligible rows stays fixed.
 
-[Reproduction steps](02-reproduce.md) · [Earlier byte limits](changes-002.md) · [All other outcomes](../negatives/README.md)
+[Reproduction steps](02-reproduce.md) · [Earlier byte limits](changes-002.md) · [All other outcomes](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-004/negatives/README.md)
