@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [3d2d9694-efb8-4e52-bbda-eb188bcee58e, 64522518-81cf-40b5-8ab5-71eae14fbd12, 2639c02e-abde-4dbf-acc3-8745d3c661d2, 8be9866f-83f6-4930-b587-eef72eca807e, fdec5eea-9ed4-4ccb-a120-6bf85b84caf7, cc9ae0a8-6280-4789-8667-95c122957c75, fdac5943-f88c-4c82-b737-10787c406b12, 78046f5b-aacd-4a17-8bf4-918edaf62131, 069d9b23-75b8-4ac6-ac20-82d3bac02264, c0703a30-9b1e-4dca-b27c-f4b1d2287fb1, 12cfab1b-6a72-4903-a28a-bcc82b7a5c86]
 relations:
-  - { rel: related, target: overview/changes-022.md }
+  - { rel: related, target: overview/changes-023.md }
 ---
 
 # Which choices from 003 held through 004?
 
-[Recursion.fast · 022](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/022/)
+[Recursion.fast · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/)
 
-**Historical comparison for [003](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-003/overview/changes-003.md).** The original results are followed through 004. Read each range with its stated edition. Local case links open updated accounts. [Compare 022 with 021](changes-022.md).
+**Historical comparison for [003](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-003/overview/changes-003.md).** The original results are followed through 004. Read each range with its stated edition. Local case links open updated accounts. [Compare 023 with 022](changes-023.md).
 
 [Original at wiki-003](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-003/overview/changes-003.md) · [Change in 004](changes-004.md) · [Previous comparison](changes-002.md)
 

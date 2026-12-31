@@ -101,7 +101,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "rejected-runtime",
-      "rows": 73
+      "rows": 74
     },
     {
       "id": "tree-equality",
@@ -135,12 +135,12 @@
     },
     {
       "id": "budget-gap-limit",
-      "title": "Compare Maximum results at 145,348 peak bytes",
+      "title": "Compare Maximum results at 145,228 peak bytes",
       "kind": "lead-limit",
       "page": "leads/budget-gap.md",
       "status": "active-lead",
-      "claim_ruled_out": "One timing does not establish repeatability. A Final measurement cannot stand in for a Maximum result.",
-      "revisit_if": "Refresh after a new qualifying measurement or a change to the requested limit.",
+      "claim_ruled_out": "A single measurement gives no estimate of repeatability. A result on Final cannot establish the fastest Maximum entry.",
+      "revisit_if": "Refresh after a new qualifying measurement or a change in limit.",
       "leads": [
         "budget-gap"
       ],
@@ -148,8 +148,8 @@
         "kung1975"
       ],
       "submissions": [
-        "7446310c-c6fc-4669-ae09-56dd8a07a993",
-        "b7295fea-adf7-4e4d-a354-e015987b46e2"
+        "a2e28a9f-097d-403a-a1ce-23745bde9995",
+        "73cb05e6-543b-445d-baaf-ec3834de334c"
       ]
     },
     {

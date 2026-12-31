@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [e2a865ba-eb8f-4f57-a530-bf8c730b6e78, 7624574e-550d-46a6-937a-d02ec91a1e36, 0c61a0a5-61d3-4b77-b06e-61def1fa0579, c988bfa4-9ec6-448d-8018-ddfeca20258e, fdac5943-f88c-4c82-b737-10787c406b12, 78046f5b-aacd-4a17-8bf4-918edaf62131, db6fc781-2bf8-471d-9d2e-3e1fb3477af6, 7ac9f1da-46ea-4879-96c5-bb7f0623f1b9, 5beb64e8-617c-465a-a0e4-aaf599695980, 0187e50b-85f0-47ff-84d8-65fec1698901, 65bf4793-bffe-4943-a147-4fa9bfdfff44, 8be9866f-83f6-4930-b587-eef72eca807e, fdec5eea-9ed4-4ccb-a120-6bf85b84caf7, a5e528a8-be25-4cc6-bf37-1f792a98e314, e7be2f02-0edb-40c8-8dd1-b48920232de7, 587bfa6e-175d-420e-baa3-8ff41fe8f866, c0703a30-9b1e-4dca-b27c-f4b1d2287fb1, 6bcae4b0-217e-47fa-b84d-43cce8473632, a8d4a08f-7e9f-4995-8b4f-3462c1851188, 82a2ebad-94e8-47f4-9fe5-073bfab7dfcd, dc9cfe5a-8b39-4a3a-a550-fd3b229391e2, a6fd2e0f-4de7-469b-b38c-56872a806297, a629c8e3-6e8b-46e1-aacb-a9879b50bb8a, 73f06c1d-7fd6-4b1b-adaf-513304a00158, 39e2b517-0b71-45fb-bd45-cf3b7e9b57dc, 2639c02e-abde-4dbf-acc3-8745d3c661d2, 7045977d-7b83-489a-a9e3-3d69990c8de2]
 relations:
-  - { rel: related, target: overview/changes-022.md }
+  - { rel: related, target: overview/changes-023.md }
 ---
 
 # Which limits changed from 004 to 006?
 
-[Recursion.fast · 022](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/022/)
+[Recursion.fast · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/)
 
-**Historical comparison for [006](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/overview/changes-006.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 022 with 021](changes-022.md).
+**Historical comparison for [006](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/overview/changes-006.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 023 with 022](changes-023.md).
 
 Submissions created before **2026-12-26T04:45:00Z**. Statuses read through **2026-12-26T05:58:12Z**. Later submissions belong to a later edition.
 
@@ -48,13 +48,13 @@ At [40,027 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub
 
 At [145,309 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=maximum&bytes=145309&origin=all) 7ac9f1da still wins. The 145,246-byte last proof of 5beb64e8 understates its peak by **64 bytes**. It leads from 145,310 through [145,334 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=maximum&bytes=145334&origin=all).
 
-**One more byte changes the answer.** At [145,335 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=maximum&bytes=145335&origin=all) 0187e50b becomes eligible. Its last proof is 471 bytes smaller than that of 5beb64e8, yet its peak is 25 bytes larger. A filter using the last proof would admit it 560 bytes too early. The two results have the [same evaluated tree](../negatives/tree-equality.md). The later result records about **4.73 ms** less. At [145,632](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=maximum&bytes=145632&origin=all) carni-ships’ [`65bf4793`](../submissions/65bf4793.md) takes over in this window.
+**One more byte changes the answer.** At [145,335 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=maximum&bytes=145335&origin=all) 0187e50b becomes eligible. Its last proof is 471 bytes smaller than that of 5beb64e8, yet its peak is 25 bytes larger. A filter using the last proof would admit it 560 bytes too early. The two results have the [same evaluated tree](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/negatives/tree-equality.md). The later result records about **4.73 ms** less. At [145,632](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=maximum&bytes=145632&origin=all) carni-ships’ [`65bf4793`](../submissions/65bf4793.md) takes over in this window.
 
 At [145,715](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=maximum&bytes=145715&origin=all) c0703a30 still wins. GumbiiDigital’s 6bcae4b0 ends with 145,529 bytes but peaks at **145,716**. Using the last proof would admit it too early. It needs 24 more bytes than c0703a30 and records about **0.276 ms** less. At [146,132](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=maximum&bytes=146132&origin=all) carni-ships’ [`a8d4a08f`](../submissions/a8d4a08f.md) fits at 4.449942 s. It still has the lowest Maximum product.
 
 At 324,407 bytes the fastest time with [both origins](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=maximum&bytes=324407&origin=all) comes from carni-ships’ attested [`a6fd2e0f`](../submissions/a6fd2e0f.md). [Native only](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/006/?track=maximum&bytes=324407&origin=native) selects the same submitter’s [`a629c8e3`](../submissions/a629c8e3.md). One more byte admits dc9cfe5a. It records about **2.393 ms** less than the previous fastest time at the same size. This displaced 82a2ebad from the boundary. Among the 1,104 records already in 004, only the boundary flags for 82a2ebad, e7be2f02 and 78046f5b changed. Their measurements remain unchanged.
 
-These are differences between published measurements. A single difference cannot establish a repeatable gain. [What a repeat would need](../leads/repeatability.md).
+These are differences between published measurements. A single difference cannot establish a repeatable gain. [What a repeat would need](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/leads/repeatability.md).
 
 | Track | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---|---:|---:|---:|---|
@@ -92,7 +92,7 @@ The cutoff applies to creation. Yukon published four of the eight new winning me
 
 These proposals remain pending. No verified parent was returned for any of the eight winners. See the case pages for the exact declarations.
 
-Of the 34 additional records, 21 were accepted, 12 were rejected and one failed. The [failed run](../negatives/outcome-failed-run.md) for eylonyogev’s [73f06c1d](https://api.yukon.org/api/submissions/73f06c1d-7fd6-4b1b-adaf-513304a00158) reached the combined measurement step. The evidence does not isolate a cause. There is no official vector, and HTTP 404 on attribution leaves the parentage unknown.
+Of the 34 additional records, 21 were accepted, 12 were rejected and one failed. The [failed run](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/negatives/outcome-failed-run.md) for eylonyogev’s [73f06c1d](https://api.yukon.org/api/submissions/73f06c1d-7fd6-4b1b-adaf-513304a00158) reached the combined measurement step. The evidence does not isolate a cause. There is no official vector, and HTTP 404 on attribution leaves the parentage unknown.
 
 ## Signed history
 
@@ -100,9 +100,9 @@ Of the 34 additional records, 21 were accepted, 12 were rejected and one failed.
 
 ## Repeat the comparison
 
-Keep the same track and origin filter in both editions. For each distinct size in either set of accepted rows, test that limit and one byte less, including the largest and an unrestricted comparison. Keep every result tied for the lowest time. No accepted times tied within either track here. [The budget table](../concepts/budget-frontier.md) gives adjacent examples.
+Keep the same track and origin filter in both editions. For each distinct size in either set of accepted rows, test that limit and one byte less, including the largest and an unrestricted comparison. Keep every result tied for the lowest time. No accepted times tied within either track here. [The budget table](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/concepts/budget-frontier.md) gives adjacent examples.
 
-**Do not discard repeated trees.** The smallest Final result shares its evaluated root tree with 7624574e. On Maximum, carni-ships’ 39e2b517 shares the evaluated tree of 6bcae4b0 but is slower despite saving one byte. [Compare the six matched trees](../negatives/tree-equality.md).
+**Do not discard repeated trees.** The smallest Final result shares its evaluated root tree with 7624574e. On Maximum, carni-ships’ 39e2b517 shares the evaluated tree of 6bcae4b0 but is slower despite saving one byte. [Compare the six matched trees](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-006/negatives/tree-equality.md).
 
 ## Correcting a shared link from 004
 

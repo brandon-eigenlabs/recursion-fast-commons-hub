@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [2a186eb0-4b19-4b4a-a813-cadb4fd94700, 4a6b5bf6-8fa3-4750-b37e-49fbecba0ed5, a89c17c3-c1d4-44a9-b8f5-07827422819e, aa50fc02-6180-4815-8bc1-d1594c16c5f4, e2a865ba-eb8f-4f57-a530-bf8c730b6e78, e3d5ddc9-e751-4961-991e-d64f3d734e39, fa775574-c4e9-46cc-a011-4a7c6e20cf0e]
 relations:
-  - { rel: related, target: overview/changes-022.md }
+  - { rel: related, target: overview/changes-023.md }
 ---
 
 # Where does a tighter budget change the choice?
 
-[Recursion.fast · 022](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/022/)
+[Recursion.fast · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/)
 
-**Historical comparison for [008](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-008/overview/changes-008.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 022 with 021](changes-022.md).
+**Historical comparison for [008](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-008/overview/changes-008.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 023 with 022](changes-023.md).
 
 Submissions created before **2026-12-26T14:00:00Z**. Statuses read through **2026-12-26T14:28:36Z**. Later submissions belong to a later edition.
 
@@ -50,6 +50,6 @@ The three new results span two tracks. **Final** charges the last proof. **Maxim
 
 For each track, combine the distinct charged sizes from both editions. At each size, take the lowest unrounded prover time among accepted rows that fit in each edition. The eligible set stays fixed until the next size. Include the interval after the largest size. Merge adjacent changes only when the same old and new entries win. Repeat for native and attested measurements separately. The native filter produces the same two changes and the attested filter produces none.
 
-For each new entry the submitted and evaluated revisions match, and Yukon shows no promotion status. Both Maximum entries propose aa50fc02 as a dependency. The Final entry proposes fa775574. All three additions are pending. None has a verified parent. [Earlier comparison](changes-007.md) · [Source and attribution checks](../COMMONS.md)
+For each new entry the submitted and evaluated revisions match, and Yukon shows no promotion status. Both Maximum entries propose aa50fc02 as a dependency. The Final entry proposes fa775574. All three additions are pending. None has a verified parent. [Earlier comparison](changes-007.md) · [Source and attribution checks](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-008/COMMONS.md)
 
 [Signed history and the 005 limitation](../COMMONS.md).

@@ -7,14 +7,14 @@ cites: []
 submissions: []
 relations:
   - { rel: derives-from, target: data/records.json }
-  - { rel: related, target: overview/changes-022.md }
+  - { rel: related, target: overview/changes-023.md }
 ---
 
 # Maximum · a6fd2e0f · 320,000 bytes
 
-[Recursion.fast · 022](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/022/)
+[Recursion.fast · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/)
 
-**Fastest recorded Maximum result from 320,000 bytes through 324,407 bytes.**
+**At a 320,000-byte limit on the largest proof, 5a40d0b7 was faster by 186.908 ms on Maximum.**
 
 | Public record | Value |
 |---|---|
@@ -24,7 +24,7 @@ relations:
 | Track | `max-proof-size` |
 | Status | accepted · attested |
 | Promotion | null on Yukon · `none` in the normalized data |
-| Full track, both origins | on the frontier |
+| Full track, both origins | dominated |
 | Evaluated commit | [a0f8163023c41a8040731192eda12045bdb2d823](https://github.com/Layr-Labs/recursion.fast/commit/a0f8163023c41a8040731192eda12045bdb2d823) |
 | Submission tree | `f8145a66d1496a61359f20021692d7d02e3a6ac9` |
 | Created | 2026-12-16T10:27:33.321Z |
@@ -36,6 +36,6 @@ relations:
 
 The judgment vector gives **4.353051200974733 s × 320,000 bytes**, stored as **1392976.3843119144 s·B**. Yukon’s separate scalar field reads `1392976.38431191`. Final bytes —. Peak bytes —. A dash means unavailable. Yukon has attached a score to an earlier validity result. Treat the size as the published value. Its native breakdown is unavailable.
 
-No accepted row on this track in the cohort is at least as good on all three coordinates and strictly better on one.
+4 rows dominate it on the full track. [73cb05e6](https://api.yukon.org/api/submissions/73cb05e6-543b-445d-baaf-ec3834de334c) records 4.304734249599278 s and 145,229 bytes, for 625172.2503350535 s·B.
 
-[Read the comparison](../overview/changes-022.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
+[Read the comparison](../overview/changes-023.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).

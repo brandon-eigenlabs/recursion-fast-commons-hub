@@ -1,30 +1,30 @@
 ---
 id: budget-gap
-title: "Compare Maximum results at 145,348 peak bytes"
+title: "Compare Maximum results at 145,228 peak bytes"
 role: lead
 status: active-lead
 cites: [kung1975]
-submissions: [7446310c-c6fc-4669-ae09-56dd8a07a993, b7295fea-adf7-4e4d-a354-e015987b46e2]
+submissions: [a2e28a9f-097d-403a-a1ce-23745bde9995, 73cb05e6-543b-445d-baaf-ec3834de334c]
 relations:
   - { rel: derives-from, target: concepts/budget-frontier.md }
 ---
 
-# Compare Maximum results at 145,348 peak bytes
+# Compare Maximum results at 145,228 peak bytes
 
-[Recursion.fast · 022](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/022/)
+[Recursion.fast · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/)
 
-**active-lead** · The new lowest-product submission first fits at 145,349 peak bytes. Its final proof is within the lower limit and would give the wrong answer if used for eligibility.
+**active-lead** · The lowest-product entry first fits at 145,229 peak bytes. Its last proof would appear to fit the smaller limit.
 
 ## Run the comparison
 
-Filter accepted native Maximum measurements to peaks at or below 145,348 bytes. Check the fastest fit against 7446310c at 4.375268 s and then add one byte of budget. Use full precision and retain ties.
+Compare accepted native Maximum records with peaks of at most 145,228 bytes. Check the fastest fit against a2e28a9f at 4.339233 s and then add one byte of budget. Use full precision and retain ties.
 
-**Required evidence.** Preserve the official track, verification, evaluation, origin and credit. Record both the last size and the peak.
+**Required evidence.** Preserve track, origin, credit and official verdict. Record the last size and the peak separately.
 
-**Stop when** an official measurement is missing or the peak exceeds the selected limit. Keep every tied measurement.
+**Stop when** a missing measurement or larger peak rules out the comparison at this limit.
 
 ## Limit of this test
 
-One timing does not establish repeatability. A Final measurement cannot stand in for a Maximum result. Refresh after a new qualifying measurement or a change to the requested limit.
+A single measurement gives no estimate of repeatability. A result on Final cannot establish the fastest Maximum entry. Refresh after a new qualifying measurement or a change in limit.
 
-[Why this test](../concepts/budget-frontier.md) · [`7446310c`](../submissions/7446310c.md) · [`b7295fea`](../submissions/b7295fea.md) · [Report the result](../COMMONS.md#contribute-back)
+[Why this test](../concepts/budget-frontier.md) · [`a2e28a9f`](../submissions/a2e28a9f.md) · [`73cb05e6`](../submissions/73cb05e6.md) · [Report the result](../COMMONS.md#contribute-back)
