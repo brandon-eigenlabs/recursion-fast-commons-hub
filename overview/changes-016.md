@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [009faad6-3055-4212-87d2-0d58e432a110, 03a3fb9e-32ef-477e-bb4c-eaa27d7d9876, 0ae9c12e-e790-4e63-a23e-567bdbee0cd4, 16c0d566-533e-48e0-bf04-e8d270404629, 16cfe13b-080b-4f0a-99b6-466b84af26f5, 1f4dad60-33eb-4cc4-93f5-44398c8d23ea, 2818efa0-ac74-497e-9786-6fb9533184ce, 356e2782-d2b9-490f-93d5-baaddcb74888, 37e89f8e-2436-4d75-a118-73f90eb98df1, 3a1ff80e-3856-4eb0-a042-d5614c4cea49, 3ee65a79-3c41-4eed-b016-feac803936a1, 3f1034a9-16e5-4927-bfc6-c938bd80fa2a, 49dece27-f40a-4156-9ba3-991723fe361e, 50f13ef4-4d8a-4834-b981-7be2d0532228, 51574936-99e2-4e9d-bb15-f79f895d2b69, 57e49550-0614-4fbb-8989-a9af792bd92f, 5823dc3f-60c8-4cbb-a32d-1c15022473cf, 587bfa6e-175d-420e-baa3-8ff41fe8f866, 5bbc7f99-26c7-4aab-94e9-befb71aee45d, 62f39908-c078-4b88-bb5f-eb48f3593bc0, 69658e36-a678-4250-af9e-57ce09b34487, 7650a7c8-0ec8-422d-93a7-57ba63f6ef96, 78be2d00-a323-417f-89bb-a526d4b5b50e, 84e44895-ff13-4af1-ab0b-2a3ae0a468b5, 867d7a44-e0a2-44da-92c8-58b16c1b4fe5, 91362bf0-63d9-413e-8467-2a16ac35002b, 9a9a8295-2a8b-48d4-b13e-92b4d7990360, a43d1792-8cdd-436b-85ff-0a79257c14bb, a4a3ad63-72ee-4ed8-8370-d192f2696713, a5e528a8-be25-4cc6-bf37-1f792a98e314, bde4ad4f-9a08-46b8-bcb9-ac47f21800e2, c2694bfb-5520-4cb7-85cb-d852591c231c, c9c7b8b8-05cb-4dd7-90a0-07cf988134ab, d2f037d0-54dd-4183-b63f-42f07550562c, d4a97f5c-b82f-4497-95af-fd035480d18f, db151e79-6479-4f37-ab54-3c32b78353f8, db6fc781-2bf8-471d-9d2e-3e1fb3477af6, e2b77982-1233-4758-8b2b-69e76ad18d91, e48521f5-cb5b-4f49-b023-0cc6b6822364, efc4c002-1416-49b8-ab1b-4fd8a675dce9, f83eabac-0917-43e5-b061-a707bd43fe73, fca0be94-b98c-4ef7-bdd3-e57a3370afde, fff77d76-6d8c-44d5-9227-79ac5c66e78e]
 relations:
-  - { rel: related, target: overview/changes-023.md }
+  - { rel: related, target: overview/changes-024.md }
 ---
 
 # Two product leads changed twice and twenty size ranges moved
 
-[Recursion.fast · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/)
+[Recursion.fast · 024](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/024/)
 
-**Historical comparison for [016](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-016/overview/changes-016.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 023 with 022](changes-023.md).
+**Historical comparison for [016](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-016/overview/changes-016.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 024 with 023](changes-024.md).
 
 Submissions created before **2026-12-29T07:59:57Z**. Statuses read through **2026-12-29T08:07:27Z**. Later submissions belong to a later edition. Compare [015](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-015) with this edition. The cutoff applies to filing time. Verdicts can arrive later.
 

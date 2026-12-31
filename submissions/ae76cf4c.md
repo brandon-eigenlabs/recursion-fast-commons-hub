@@ -12,7 +12,7 @@ relations:
 
 # Maximum · ae76cf4c · 102,919 bytes
 
-[Recursion.fast · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/)
+[Recursion.fast · 024](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/024/)
 
 **Fastest recorded Maximum result from 102,919 bytes through 110,695 bytes.**
 

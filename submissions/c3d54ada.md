@@ -12,7 +12,7 @@ relations:
 
 # Maximum · c3d54ada · 145,351 bytes
 
-[Recursion.fast · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/)
+[Recursion.fast · 024](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/024/)
 
 **At a 145,351-byte limit on the largest proof, 73cb05e6 was faster by 87.361 ms on Maximum.**
 
@@ -36,6 +36,6 @@ relations:
 
 The judgment vector gives **4.392095183953643 s × 145,351 bytes**, stored as **638395.4270828459 s·B**. Yukon’s separate scalar field reads `638395.427082846`. Final bytes 145,351. Peak bytes 145,351. A dash means unavailable. The raw fields allow a check of the charged size.
 
-6 rows dominate it on the full track. [73cb05e6](https://api.yukon.org/api/submissions/73cb05e6-543b-445d-baaf-ec3834de334c) records 4.304734249599278 s and 145,229 bytes, for 625172.2503350535 s·B.
+7 rows dominate it on the full track. [73cb05e6](https://api.yukon.org/api/submissions/73cb05e6-543b-445d-baaf-ec3834de334c) records 4.304734249599278 s and 145,229 bytes, for 625172.2503350535 s·B.
 
 [Read the comparison](../overview/changes-022.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).

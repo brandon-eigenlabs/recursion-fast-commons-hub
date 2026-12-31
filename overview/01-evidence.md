@@ -1,6 +1,6 @@
 ---
 id: 01-evidence
-title: "Two ways the minimum product changed"
+title: "How the two current product records were set"
 role: overview
 status: verified
 cites: [hoefler2015]
@@ -9,11 +9,11 @@ relations:
   - { rel: derives-from, target: data/records.json }
 ---
 
-# Two ways the minimum product changed
+# How the two current product records were set
 
-[Recursion.fast · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/)
+[Recursion.fast · 024](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/024/)
 
-Both product minima changed. The last step used a larger last proof on Final and a smaller peak on Maximum. Compare the latest product leader on each track with the lowest product published before it. A single timing gap cannot establish repeatability.
+Both minima held from 023 through 024. Each table compares the current record with its immediate predecessor by publication time. Compare the latest product leader on each track with the lowest product published before it. A single timing gap cannot establish repeatability.
 
 ## Final proof size
 
@@ -24,7 +24,7 @@ Both product minima changed. The last step used a larger last proof on Final and
 
 [`47ef3996`](../submissions/47ef3996.md) was published at **2026-12-30T18:56:42.069+00:00**. [`140b8393`](../submissions/140b8393.md) followed at **2026-12-31T03:37:30.279+00:00**. The product changed by **-1.0041%**, time by **-1.3414%** and priced size by **+147 bytes**.
 
-The new record saved 63.914 ms and used 147 extra final bytes. Check 53fa9f86 if the limit is below 43,147 and at least 42,997 bytes. [See the limits](changes-023.md). [See the boundary](final.md).
+In 023, the last improvement saved 63.914 ms and used 147 more final bytes. This product held in 024. [Compare the faster entry at 324,408 bytes](changes-024.md). [See the boundary](final.md).
 ## Maximum proof size
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
@@ -34,7 +34,7 @@ The new record saved 63.914 ms and used 147 extra final bytes. Check 53fa9f86 if
 
 [`73e4fde3`](../submissions/73e4fde3.md) was published at **2026-12-31T06:13:23.112+00:00**. [`73cb05e6`](../submissions/73cb05e6.md) followed at **2026-12-31T07:38:44.506+00:00**. The product changed by **-0.4891%**, time by **-0.4021%** and priced size by **-127 bytes**.
 
-The last step saved 17.379 ms and 127 peak bytes. The comparison with 022 starts two steps earlier. [See all three steps](changes-023.md). [See the boundary](maximum.md).
+In 023, the last improvement saved 17.379 ms and used 127 fewer peak bytes. This product held in 024. [Check the new time at 92,904 bytes](changes-024.md). [See the boundary](maximum.md).
 
 ## How to read the dates
 

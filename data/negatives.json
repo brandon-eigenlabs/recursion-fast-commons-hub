@@ -31,7 +31,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "failed-run",
-      "rows": 33
+      "rows": 34
     },
     {
       "id": "outcome-failed-setup",
@@ -101,7 +101,7 @@
       "cites": [],
       "submissions": [],
       "outcome_class": "rejected-runtime",
-      "rows": 74
+      "rows": 75
     },
     {
       "id": "tree-equality",
@@ -130,7 +130,10 @@
         "39e2b517-0b71-45fb-bd45-cf3b7e9b57dc",
         "5beb64e8-617c-465a-a0e4-aaf599695980",
         "0187e50b-85f0-47ff-84d8-65fec1698901",
-        "c0703a30-9b1e-4dca-b27c-f4b1d2287fb1"
+        "c0703a30-9b1e-4dca-b27c-f4b1d2287fb1",
+        "666b1dab-d158-44e2-887f-2c0fb9476d30",
+        "3f0a02f5-49fe-4ac5-9e10-81db4778bb05",
+        "4b896b40-8853-42d8-b45e-1bcbd2909649"
       ]
     },
     {

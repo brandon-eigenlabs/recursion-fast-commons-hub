@@ -11,7 +11,7 @@ relations:
 
 # Compare Maximum results at 145,228 peak bytes
 
-[Recursion.fast · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/)
+[Recursion.fast · 024](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/024/)
 
 **active-lead** · The lowest-product entry first fits at 145,229 peak bytes. Its last proof would appear to fit the smaller limit.
 

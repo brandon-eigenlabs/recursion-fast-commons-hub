@@ -4,7 +4,7 @@ title: "Final proof size · 12 tradeoffs"
 role: overview
 status: verified
 cites: [kung1975]
-submissions: [140b8393-9663-42bc-beef-9fe44f0b676c, 4fa8c00e-f6cf-447a-948b-688365b9d661, 3ee65a79-3c41-4eed-b016-feac803936a1]
+submissions: [140b8393-9663-42bc-beef-9fe44f0b676c, 8752e226-1a9c-4935-92e2-19c7fec8b704, 3ee65a79-3c41-4eed-b016-feac803936a1]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/budget-frontier.md }
@@ -12,27 +12,27 @@ relations:
 
 # Final proof size · 12 tradeoffs
 
-[Recursion.fast · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/)
+[Recursion.fast · 024](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/024/)
 
-Submissions created before **2026-12-31T07:55:00Z**. Statuses read through **2026-12-31T08:20:56Z**. Later submissions belong to a later edition.
+Submissions created before **2026-12-31T13:50:00Z**. Statuses read through **2026-12-31T14:19:45Z**. Later submissions belong to a later edition.
 
 For `final-proof-size`, use the **final proof**. The product, prover time and size all go down for a strict improvement in all three objectives. A point can improve just one and remain useful.
 
 | Question | Case | Seconds | Bytes | Product s·B |
 |---|---|---:|---:|---:|
 | Lowest product | [`140b8393`](../submissions/140b8393.md) | 4.700911 | 43,147 | 202,830.227 |
-| Fastest | [`4fa8c00e`](../submissions/4fa8c00e.md) | 4.050667 | 324,408 | 1,314,068.907 |
+| Fastest | [`8752e226`](../submissions/8752e226.md) | 4.043248 | 324,408 | 1,311,661.990 |
 | Smallest | [`3ee65a79`](../submissions/3ee65a79.md) | 29.444841 | 35,391 | 1,042,082.375 |
 
 For a tie on size the summary chooses the faster time. For a tie on time it chooses the smaller size. Equal products favor faster time and then smaller size. The full boundary retains all exact ties.
 
 ## Full boundary
 
-Of 723 accepted rows, **12** are nondominated. 0 of these use attested scores. Read down from the fastest until the size fits your budget. The first match gives a fastest result. The reader can recompute this list using [native results alone](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/?track=final&origin=native), which yields 12 boundary rows.
+Of 728 accepted rows, **12** are nondominated. 0 of these use attested scores. Read down from the fastest until the size fits your budget. The first match gives a fastest result. The reader can recompute this list using [native results alone](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/024/?track=final&origin=native), which yields 12 boundary rows.
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---:|---:|---:|---|
-| [4fa8c00e](https://api.yukon.org/api/submissions/4fa8c00e-f6cf-447a-948b-688365b9d661) | `odinfree` | — | native | 4.050667 | 324,408 | 1,314,068.907 | [1e1b0fec1b](https://github.com/Layr-Labs/recursion.fast/commit/1e1b0fec1ba2f10982e6a1e9c660e16e02427515) |
+| [8752e226](https://api.yukon.org/api/submissions/8752e226-1a9c-4935-92e2-19c7fec8b704) | `carni-ships` | — | native | 4.043248 | 324,408 | 1,311,661.990 | [14c26ef125](https://github.com/Layr-Labs/recursion.fast/commit/14c26ef125e3ad67b1af246aa657e168d2fe0f96) |
 | [383684f4](https://api.yukon.org/api/submissions/383684f4-af47-4013-be87-204dd6d28288) | `carloshmiranda` | — | native | 4.170305 | 292,680 | 1,220,564.978 | [7db0e27f63](https://github.com/Layr-Labs/recursion.fast/commit/7db0e27f63035fc26dd6c7390106d42e661415c9) |
 | [6fc613b7](https://api.yukon.org/api/submissions/6fc613b7-6130-478f-ba7f-f0b8cb9a7af2) | `carni-ships` | — | native | 4.464159 | 281,976 | 1,258,785.638 | [b89c5ffa9e](https://github.com/Layr-Labs/recursion.fast/commit/b89c5ffa9e87c940a52c57af010fe65256a9887c) |
 | [140b8393](https://api.yukon.org/api/submissions/140b8393-9663-42bc-beef-9fe44f0b676c) | `mickeyjoes` | — | native | 4.700911 | 43,147 | 202,830.227 | [9b192477d8](https://github.com/Layr-Labs/recursion.fast/commit/9b192477d8adf6eb3bedf080bdc6813c848429a6) |

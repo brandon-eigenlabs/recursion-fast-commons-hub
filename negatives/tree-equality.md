@@ -4,7 +4,7 @@ title: "A Git tree alone cannot predict an exact result"
 role: negative-result
 status: refuted-negative
 cites: [hoefler2015]
-submissions: [00f22fb7-e65d-4e3f-aabd-9be370c5341e, 72341a2c-73d6-48de-9170-4152932e010b, 63235367-3425-4d70-903f-5d844d1fe203, 03a4c955-9d9e-4dc2-a6d1-3f88b6f9c457, 1f095844-5dff-40d6-86ad-ecb465fa0958, 78257ca8-4cbc-4e66-a1f1-917f0bbee2ec, 7624574e-550d-46a6-937a-d02ec91a1e36, e2a865ba-eb8f-4f57-a530-bf8c730b6e78, 6bcae4b0-217e-47fa-b84d-43cce8473632, 39e2b517-0b71-45fb-bd45-cf3b7e9b57dc, 5beb64e8-617c-465a-a0e4-aaf599695980, 0187e50b-85f0-47ff-84d8-65fec1698901, c0703a30-9b1e-4dca-b27c-f4b1d2287fb1]
+submissions: [00f22fb7-e65d-4e3f-aabd-9be370c5341e, 72341a2c-73d6-48de-9170-4152932e010b, 63235367-3425-4d70-903f-5d844d1fe203, 03a4c955-9d9e-4dc2-a6d1-3f88b6f9c457, 1f095844-5dff-40d6-86ad-ecb465fa0958, 78257ca8-4cbc-4e66-a1f1-917f0bbee2ec, 7624574e-550d-46a6-937a-d02ec91a1e36, e2a865ba-eb8f-4f57-a530-bf8c730b6e78, 6bcae4b0-217e-47fa-b84d-43cce8473632, 39e2b517-0b71-45fb-bd45-cf3b7e9b57dc, 5beb64e8-617c-465a-a0e4-aaf599695980, 0187e50b-85f0-47ff-84d8-65fec1698901, c0703a30-9b1e-4dca-b27c-f4b1d2287fb1, 666b1dab-d158-44e2-887f-2c0fb9476d30, 3f0a02f5-49fe-4ac5-9e10-81db4778bb05, 4b896b40-8853-42d8-b45e-1bcbd2909649]
 relations:
   - { rel: derives-from, target: data/records.json }
   - { rel: motivates, target: leads/repeatability.md }
@@ -12,11 +12,11 @@ relations:
 
 # A Git tree alone cannot predict an exact result
 
-[Recursion.fast · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/023/)
+[Recursion.fast · 024](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/024/)
 
 **Claim ruled out.** Two accepted rows with the same evaluated Git tree and track must have identical published vectors.
 
-The [source join](../overview/02-reproduce.md) groups accepted commits by their full root tree. Six trees occur more than once. The commits in each pair are distinct. Each comparison holds the track and evaluation origin fixed.
+The [source join](../overview/02-reproduce.md) groups accepted commits by their full root tree. Seven trees occur more than once. The commits in each pair are distinct. Each comparison holds the track and evaluation origin fixed.
 
 ## Final · native
 
@@ -85,6 +85,19 @@ carni-ships’ [`39e2b517`](../submissions/39e2b517.md) uses one byte less at th
 GumbiiDigital’s [`5beb64e8`](../submissions/5beb64e8.md) ends at 145,246 bytes. carni-ships’ [`0187e50b`](../submissions/0187e50b.md) ends at 144,775. Their peak sizes reverse that order. At 145,334 bytes the first one fits and the second misses by one byte. At 145,335 both fit and the second records about **4.73 ms less**. Counting the smaller last proof would lead to the wrong choice between these two. [The 011 result 0fd6e264](../submissions/0fd6e264.md) is faster than either at both limits. [Check the two limits](../overview/changes-006.md).
 
 In all three pairs added in 006 the later entry names the earlier one in a pending declaration. None of these proposals is a confirmed dependency. Distinct commits and a matching tree alone cannot establish independent reproduction.
+
+## Maximum · equal sizes and different times in 024
+
+`63337465630de2dae8f0f627382f121abd4a9261`
+
+| Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
+|---|---|---|---|---:|---:|---:|---|
+| [666b1dab](https://api.yukon.org/api/submissions/666b1dab-d158-44e2-887f-2c0fb9476d30) | `carni-ships` | — | native | 4.075465 | 324,408 | 1,322,113.483 | [140aef7ba4](https://github.com/Layr-Labs/recursion.fast/commit/140aef7ba4971c9a0d093bf5bf464bd482e00ded) |
+| [3f0a02f5](https://api.yukon.org/api/submissions/3f0a02f5-49fe-4ac5-9e10-81db4778bb05) | `carni-ships` | — | native | 4.058038 | 324,408 | 1,316,460.088 | [e1bef14c91](https://github.com/Layr-Labs/recursion.fast/commit/e1bef14c91a37553cb19d41ede2ccf02bd57e770) |
+
+carni-ships submitted two distinct commits with this same root tree. Both native runs used 324,408 bytes at the peak and at the end. The recorded time fell by **17.427 ms** from [`666b1dab`](../submissions/666b1dab.md) to [`3f0a02f5`](../submissions/3f0a02f5.md). Both declared odinfree’s [`4b896b40`](../submissions/4b896b40.md). Both declarations are pending and neither establishes a verified dependency.
+
+The difference is larger than the [7.419 ms change on Final](../overview/changes-024.md). Two runs on Maximum cannot estimate variation on Final. Use the published numbers to choose a result at a given limit. A repeatable speed claim needs comparable repeats.
 
 ## Boundary of the finding
 
