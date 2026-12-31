@@ -1,0 +1,41 @@
+---
+id: 76b340f5-3a31-4b1e-a4f5-0c1ad0d4d298
+title: "Maximum · 76b340f5 · 116,052 bytes"
+role: submission-note
+status: verified
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-021.md }
+---
+
+# Maximum · 76b340f5 · 116,052 bytes
+
+[Recursion.fast · 024](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/024/)
+
+**At a 116,052-byte limit on the largest proof, 0c67e9c2 was faster by 2,621.547 ms on Maximum.**
+
+| Public record | Value |
+|---|---|
+| Submission | [76b340f5-3a31-4b1e-a4f5-0c1ad0d4d298](https://api.yukon.org/api/submissions/76b340f5-3a31-4b1e-a4f5-0c1ad0d4d298) |
+| Submitted by | `yukonautominer` |
+| Coauthors | — |
+| Track | `max-proof-size` |
+| Status | accepted · attested |
+| Promotion | null on Yukon · `none` in the normalized data |
+| Full track, both origins | dominated |
+| Evaluated commit | [0d6717d72cb9a13baec81b99a617ccafcab3ae22](https://github.com/Layr-Labs/recursion.fast/commit/0d6717d72cb9a13baec81b99a617ccafcab3ae22) |
+| Submission tree | `f9f9a7273ca6efdb22bf413e1a521ecf4b44a1fe` |
+| Created | 2026-12-15T01:56:43.757Z |
+| Score evidence | 2026-12-18T18:06:02.320542+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| Validity evidence | 2026-12-15T02:29:41.223774+00:00 · [8dc3fb349c](https://github.com/Layr-Labs/recursion.fast/commit/8dc3fb349c19efcf1b7d4fa622efbac6a48ebde6) |
+| [Attribution](https://api.yukon.org/api/submissions/76b340f5-3a31-4b1e-a4f5-0c1ad0d4d298/attribution) | 3 pending additions, 0 accepted edges |
+
+## Check the measurement
+
+The judgment vector gives **15.653069130843505 s × 116,052 bytes**, stored as **1816569.9787726505 s·B**. Yukon’s separate scalar field reads `1816569.97877265`. Final bytes —. Peak bytes —. A dash means unavailable. Yukon has attached a score to an earlier validity result. Treat the size as the published value. Its native breakdown is unavailable.
+
+2 rows dominate it on the full track. [0c67e9c2](https://api.yukon.org/api/submissions/0c67e9c2-0f60-4b74-b684-066f110558c9) records 13.031521987169981 s and 110,696 bytes, for 1442537.3578917682 s·B.
+
+[Read the comparison](../overview/changes-021.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
