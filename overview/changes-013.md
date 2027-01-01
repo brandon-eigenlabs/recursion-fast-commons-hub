@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [0bb99b45-4f11-4b19-bb2a-0e1b085a1e79, 1280be3e-19f8-41fe-9160-889f6a1eeddd, 1c853c01-2a06-4301-a043-7097b6afd3e4, 1eb77ad4-42ed-4af0-be2f-e38ecbecfb28, 1fe2f07f-2418-4224-b155-126c55659041, 2499cf61-ef90-4711-9757-8207b598ee1f, 2a186eb0-4b19-4b4a-a813-cadb4fd94700, 3a8e0fb4-fa5e-4f64-98c6-76c83f32be38, 4e9bf28a-2dc4-4421-91d1-e6fc46769fec, 5e7db324-f875-4fc7-92ab-b343fa5760b1, 6bd7659c-f33a-45ad-a812-1626bf3144b2, 7bc0ef96-ffbc-4e34-b564-16f492c4b772, 805893be-be5f-48bc-9593-34c7de610394, 865de4cc-8e15-4946-a335-a6050503778b, 880d1825-3454-4bba-a111-2e7be313ac6c, 8be9866f-83f6-4930-b587-eef72eca807e, 8e1f08e2-a97e-432d-92f0-ceb62a611edd, 9998d58f-406b-4f12-8d5f-ee59f6ecec77, a023c1e4-af3d-4c92-b8dd-9d23461653ab, a89c17c3-c1d4-44a9-b8f5-07827422819e, a8d4a08f-7e9f-4995-8b4f-3462c1851188, aa50fc02-6180-4815-8bc1-d1594c16c5f4, aaccb04a-bcda-493d-af13-39407300ae13, aceb76b4-cfc9-4dca-9093-4973b1f5aa7e, af69df02-0807-4d59-80be-cee845e8fb79, bc7c5b03-e3b4-4e75-b16d-bdea3406bf4f, c3c342e3-7775-421f-8de8-e57d42cfb175, d09bee98-e048-449c-a374-0fe6f0b49f1e, db1d592a-9078-429d-b4a6-f8ef207be3a9, db6fc781-2bf8-471d-9d2e-3e1fb3477af6, dc9cfe5a-8b39-4a3a-a550-fd3b229391e2, e2a865ba-eb8f-4f57-a530-bf8c730b6e78, e3d5ddc9-e751-4961-991e-d64f3d734e39, e6b1fa67-341f-4965-9ce5-675edbe002ce, edc07871-5133-4494-a365-496e9ba547b8, ef7b1c60-0b2f-49ca-b553-48cf74f473c7, f077c80f-013b-4192-9cdd-d5ca0a939932, fa775574-c4e9-46cc-a011-4a7c6e20cf0e, fbef59d5-2147-4d88-ae48-b55a2c26977b]
 relations:
-  - { rel: related, target: overview/changes-026.md }
+  - { rel: related, target: overview/changes-027.md }
 ---
 
 # One Final choice replaces four
 
-[Recursion.fast · 026](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/026/)
+[Recursion.fast · 027](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/)
 
-**Historical comparison for [013](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-013/overview/changes-013.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 026 with 025](changes-026.md).
+**Historical comparison for [013](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-013/overview/changes-013.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 027 with 026](changes-027.md).
 
 Submissions created before **2026-12-27T20:00:00Z**. Statuses read through **2026-12-27T21:01:38Z**. Later submissions belong to a later edition.
 

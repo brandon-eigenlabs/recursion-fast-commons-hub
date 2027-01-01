@@ -7,12 +7,12 @@ cites: []
 submissions: []
 relations:
   - { rel: derives-from, target: data/records.json }
-  - { rel: related, target: overview/changes-012.md }
+  - { rel: related, target: overview/changes-027.md }
 ---
 
 # Maximum · fbef59d5 · 95,741 bytes
 
-[Recursion.fast · 026](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/026/)
+[Recursion.fast · 027](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/)
 
 **Fastest recorded Maximum result from 95,741 bytes through 95,960 bytes. Charging only the last proof would undercount by 315 bytes.**
 
@@ -38,4 +38,4 @@ The judgment vector gives **40.56705075246282 s × 95,741 bytes**, stored as **3
 
 No accepted row on this track in the cohort is at least as good on all three coordinates and strictly better on one.
 
-[Read the comparison](../overview/changes-012.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
+[Read the comparison](../overview/changes-027.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
