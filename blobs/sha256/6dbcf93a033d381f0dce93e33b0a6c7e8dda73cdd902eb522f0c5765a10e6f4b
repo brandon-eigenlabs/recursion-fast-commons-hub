@@ -1,0 +1,41 @@
+---
+id: 2818efa0-ac74-497e-9786-6fb9533184ce
+title: "Maximum · 2818efa0 · 324,408 bytes"
+role: submission-note
+status: verified
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-016.md }
+---
+
+# Maximum · 2818efa0 · 324,408 bytes
+
+[Recursion.fast · 027](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/)
+
+**At a 324,408-byte limit on the largest proof, dff6b441 was faster by 631.215 ms on Maximum.**
+
+| Public record | Value |
+|---|---|
+| Submission | [2818efa0-ac74-497e-9786-6fb9533184ce](https://api.yukon.org/api/submissions/2818efa0-ac74-497e-9786-6fb9533184ce) |
+| Submitted by | `carni-ships` |
+| Coauthors | — |
+| Track | `max-proof-size` |
+| Status | accepted · native |
+| Promotion | null on Yukon · `none` in the normalized data |
+| Full track, both origins | dominated |
+| Evaluated commit | [10b7ce5749af2a516e0562d7734564311d1985ac](https://github.com/Layr-Labs/recursion.fast/commit/10b7ce5749af2a516e0562d7734564311d1985ac) |
+| Submission tree | `b34e37d35fb9909169130d4cb035dc361777d986` |
+| Created | 2026-12-29T05:11:51.244Z |
+| Score evidence | 2026-12-29T06:04:28.551293+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| Validity evidence | 2026-12-29T06:04:28.551293+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| [Attribution](https://api.yukon.org/api/submissions/2818efa0-ac74-497e-9786-6fb9533184ce/attribution) | 1 pending addition, 0 accepted edges |
+
+## Check the measurement
+
+The judgment vector gives **4.353188939392567 s × 324,408 bytes**, stored as **1412209.3174504638 s·B**. Yukon’s separate scalar field reads `1412209.31745046`. Final bytes 324,408. Peak bytes 324,408. A dash means unavailable. The raw fields allow a check of the charged size.
+
+45 rows dominate it on the full track. [62c0af6a](https://api.yukon.org/api/submissions/62c0af6a-7199-4846-ba27-62d916575b54) records 4.122869402635843 s and 145,381 bytes, for 599386.8766246014 s·B.
+
+[Read the comparison](../overview/changes-016.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
