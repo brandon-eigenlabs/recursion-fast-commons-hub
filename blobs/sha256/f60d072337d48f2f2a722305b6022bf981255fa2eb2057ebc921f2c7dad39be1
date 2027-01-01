@@ -1,0 +1,41 @@
+---
+id: 01302305-f01f-43d7-ad6b-d45418074e93
+title: "Maximum · 01302305 · 131,901 bytes"
+role: submission-note
+status: verified
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-028.md }
+---
+
+# Maximum · 01302305 · 131,901 bytes
+
+[Recursion.fast · 028](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/)
+
+**Fastest recorded Maximum result from 131,901 bytes through 132,228 bytes.**
+
+| Public record | Value |
+|---|---|
+| Submission | [01302305-f01f-43d7-ad6b-d45418074e93](https://api.yukon.org/api/submissions/01302305-f01f-43d7-ad6b-d45418074e93) |
+| Submitted by | `carni-ships` |
+| Coauthors | — |
+| Track | `max-proof-size` |
+| Status | accepted · attested |
+| Promotion | null on Yukon · `none` in the normalized data |
+| Full track, both origins | on the frontier |
+| Evaluated commit | [d72646e0942029612676d1ccae28724b45863f91](https://github.com/Layr-Labs/recursion.fast/commit/d72646e0942029612676d1ccae28724b45863f91) |
+| Submission tree | `2172fb1b0d098f818a00a1c1ee2142fa201b1326` |
+| Created | 2026-12-16T16:33:47.185Z |
+| Score evidence | 2026-12-18T18:14:53.805272+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| Validity evidence | 2026-12-16T17:06:34.687434+00:00 · [8dc3fb349c](https://github.com/Layr-Labs/recursion.fast/commit/8dc3fb349c19efcf1b7d4fa622efbac6a48ebde6) |
+| [Attribution](https://api.yukon.org/api/submissions/01302305-f01f-43d7-ad6b-d45418074e93/attribution) | 1 pending addition, 0 accepted edges |
+
+## Check the measurement
+
+The judgment vector gives **10.39421678823419 s × 131,901 bytes**, stored as **1371007.5885848778 s·B**. Yukon’s separate scalar field reads `1371007.58858488`. Final bytes —. Peak bytes —. A dash means unavailable. Yukon has attached a score to an earlier validity result. Treat the size as the published value. Its native breakdown is unavailable.
+
+No accepted row on this track in the cohort is at least as good on all three coordinates and strictly better on one.
+
+[Read the comparison](../overview/changes-028.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).

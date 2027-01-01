@@ -1,0 +1,41 @@
+---
+id: d6b6a3e7-f66a-45d4-a2be-290e4ca663ce
+title: "Maximum · d6b6a3e7 · 145,255 bytes"
+role: submission-note
+status: verified
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-023.md }
+---
+
+# Maximum · d6b6a3e7 · 145,255 bytes
+
+[Recursion.fast · 028](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/)
+
+**At a 145,255-byte limit on the largest proof, 87b3778d was faster by 204.907 ms on Maximum. Charging only the last proof would undercount by 757 bytes.**
+
+| Public record | Value |
+|---|---|
+| Submission | [d6b6a3e7-f66a-45d4-a2be-290e4ca663ce](https://api.yukon.org/api/submissions/d6b6a3e7-f66a-45d4-a2be-290e4ca663ce) |
+| Submitted by | `odinfree` |
+| Coauthors | — |
+| Track | `max-proof-size` |
+| Status | accepted · native |
+| Promotion | null on Yukon · `none` in the normalized data |
+| Full track, both origins | dominated |
+| Evaluated commit | [322d9d9a3382ebae3aaa9287d7519948e0207c7a](https://github.com/Layr-Labs/recursion.fast/commit/322d9d9a3382ebae3aaa9287d7519948e0207c7a) |
+| Submission tree | `303e17466098f24d0213da6e1a267353fc569784` |
+| Created | 2026-12-30T00:56:06.592Z |
+| Score evidence | 2026-12-30T01:32:31.152181+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| Validity evidence | 2026-12-30T01:32:31.152181+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| [Attribution](https://api.yukon.org/api/submissions/d6b6a3e7-f66a-45d4-a2be-290e4ca663ce/attribution) | 6 pending additions, 0 accepted edges |
+
+## Check the measurement
+
+The judgment vector gives **4.407799767330289 s × 145,255 bytes**, stored as **640254.9552035611 s·B**. Yukon’s separate scalar field reads `640254.955203561`. Final bytes 144,498. Peak bytes 145,255. A dash means unavailable. The raw fields allow a check of the charged size.
+
+3 rows dominate it on the full track. [87b3778d](https://api.yukon.org/api/submissions/87b3778d-cf8a-4347-807d-a74f85548814) records 4.2028927453793585 s and 132,229 bytes, for 555744.3048287672 s·B.
+
+[Read the comparison](../overview/changes-023.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
