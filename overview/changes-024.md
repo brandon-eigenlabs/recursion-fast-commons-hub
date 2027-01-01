@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [0346b04d-37b6-4da2-b744-c20f4e2cc747, 06b7dd78-536d-44e3-b392-fd4836a77ff2, 0c67e9c2-0f60-4b74-b684-066f110558c9, 140b8393-9663-42bc-beef-9fe44f0b676c, 178eb3e4-1bfe-48ea-96c0-efea03264847, 30b80ed3-91a8-45d5-9c6b-b5b6b58650a1, 383684f4-af47-4013-be87-204dd6d28288, 3ee65a79-3c41-4eed-b016-feac803936a1, 3f0a02f5-49fe-4ac5-9e10-81db4778bb05, 40a8ad43-232b-499e-907b-ebb378aa29a2, 4b896b40-8853-42d8-b45e-1bcbd2909649, 4e0a64bd-374d-42bc-88b3-0f0068d1840f, 4fa8c00e-f6cf-447a-948b-688365b9d661, 5a40d0b7-1dc8-4197-881f-55148bc97e77, 5bbc7f99-26c7-4aab-94e9-befb71aee45d, 7045977d-7b83-489a-a9e3-3d69990c8de2, 73cb05e6-543b-445d-baaf-ec3834de334c, 73fdd030-371e-445d-beec-659e1797f5ea, 8752e226-1a9c-4935-92e2-19c7fec8b704, 9394e8bf-b47c-4f59-bb44-b1f863e5f0de, c2549303-d861-435e-9734-cd2414b3eb66, e9dac872-69f9-4838-8597-6780178728ff]
 relations:
-  - { rel: related, target: overview/changes-027.md }
+  - { rel: related, target: overview/changes-028.md }
 ---
 
 # Two faster choices at unchanged sizes
 
-[Recursion.fast · 027](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/)
+[Recursion.fast · 028](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/)
 
-**Historical comparison for [024](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-024/overview/changes-024.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 027 with 026](changes-027.md).
+**Historical comparison for [024](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-024/overview/changes-024.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 028 with 027](changes-028.md).
 
 Submissions created before **2026-12-31T13:50:00Z**. Statuses read through **2026-12-31T14:19:45Z**. Later submissions belong to a later edition. Compare [023](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-023) with 024. Two questions give different answers. Which record has the lowest time × charged bytes? Which is fastest under your byte limit?
 

@@ -1,34 +1,33 @@
-# Recursion.fast · Edition 027
+# Recursion.fast · Edition 028
 
 Compare prover time and proof size across two Yukon tracks. **Final** charges the last proof. **Maximum** charges the largest proof and requires every step to verify. Start with the [contract](overview/00-contract-and-thresholds.md) before comparing results.
 
-**[Open the interactive reader](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/)** · [Evidence and licence](COMMONS.md) · [Cite this edition](COMMONS.md#cite-this-hub) · [Store](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/edition-027)
+**[Open the interactive reader](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/)** · [Evidence and licence](COMMONS.md) · [Cite this edition](COMMONS.md#cite-this-hub) · [Store](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/edition-028)
 
-Submissions created before **2027-01-01T08:00:00Z**. Statuses read through **2027-01-01T08:36:06Z**. Later submissions belong to a later edition. Across both tracks, 1,318 of 1,516 were accepted and 198 had [other outcomes](negatives/README.md).
+Submissions created before **2027-01-01T14:00:00Z**. Statuses read through **2027-01-01T14:15:51Z**. Later submissions belong to a later edition. Across both tracks, 1,324 of 1,522 were accepted and 198 had [other outcomes](negatives/README.md).
 
-## When is the old record still the faster choice?
+## What fits one byte above your limit?
 
-Both product records fell. On **Final**, the smaller product took **12.822 ms longer**. On **Maximum**, the faster run needed **31 more peak bytes**. Multiply prover seconds by the charged bytes to compare products. Use the time column to find the fastest run within a byte limit.
+At **132,228 peak bytes** on Maximum, carni-ships’ [01302305](submissions/01302305.md) leads at 10.394217 s with both origins included. Restrict the search to native measurements and odinfree’s [0c67e9c2](submissions/0c67e9c2.md) leads at 13.031522 s. [Add one byte](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=maximum&bytes=132229&origin=all) and both searches give the same answer, odinfree’s [87b3778d](submissions/87b3778d.md) at **4.202893 s**. Its last proof used 132,061 bytes. Its peak determines when it fits.
 
-| Your limit | Fastest accepted result in 027 |
+| Track and limit | Fastest recorded fit with both origins |
 |---|---|
-| Final, [42,843](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/?track=final&bytes=42843&origin=all) through [43,486](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/?track=final&bytes=43486&origin=all) bytes | odinfree’s [a3eb1764](submissions/a3eb1764.md) took 4.561851 s. It has the lowest Final product. At [43,487](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/?track=final&bytes=43487&origin=all) the previous product record [c730c637](submissions/c730c637.md) fits and takes 4.549029 s. |
-| Maximum below the old minimum of 92,904 bytes | odinfree’s [6b0ae9cc](submissions/6b0ae9cc.md) fits from [88,376](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/?track=maximum&bytes=88376&origin=all) peak bytes and took 41.445416 s. [One byte less](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/?track=maximum&bytes=88375&origin=all) still leaves no recorded fit. |
-| Maximum near 145,380 bytes | At [145,380](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/?track=maximum&bytes=145380&origin=all) odinfree’s [435efd5f](submissions/435efd5f.md) leads. At [145,381](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/?track=maximum&bytes=145381&origin=all) [62c0af6a](submissions/62c0af6a.md) fits. Its last proof used 145,000 bytes. Its peak sets eligibility. |
-| No size limit | odinfree’s [Final result](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/?track=final&bytes=324408&origin=all) took 3.724784 s and [Maximum result](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/?track=maximum&bytes=324408&origin=all) took 3.721974 s. Both charge 324,408 bytes. |
+| Maximum, [132,229](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=maximum&bytes=132229&origin=all) through [145,260](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=maximum&bytes=145260&origin=all) bytes | [87b3778d](submissions/87b3778d.md) also has the lowest product of prover seconds and charged bytes. It used **13,152 fewer peak bytes** and took **80.023 ms longer** than [62c0af6a](submissions/62c0af6a.md), which remains fastest at [145,381](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=maximum&bytes=145381&origin=all). |
+| Maximum, [145,261](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=maximum&bytes=145261&origin=all) through [145,285](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=maximum&bytes=145285&origin=all) bytes | In this 25-byte range [ef3866c6](submissions/ef3866c6.md) leads at 4.201606 s. At [145,286](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=maximum&bytes=145286&origin=all), [ce5d4a86](submissions/ce5d4a86.md) fits and takes 4.142209 s. |
+| Final, [42,843](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=final&bytes=42843&origin=all) through [43,212](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=final&bytes=43212&origin=all) bytes | [a3eb1764](submissions/a3eb1764.md) still holds the product record and leads on time. At [43,213](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=final&bytes=43213&origin=all) the new [9176c45a](submissions/9176c45a.md) fits. It took **26.171 ms less** and stays fastest through [281,975](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=final&bytes=281975&origin=all) bytes. Final charges the last proof. |
 
-[See the 16 changed ranges](overview/changes-027.md) · [Check both product records](overview/01-evidence.md) · [Compare origins](concepts/measurement-history.md). These are single published measurements. An individual difference does not establish a repeatable speedup.
+[Check the 16 changed ranges and all six arrivals](overview/changes-028.md) · [Compare product records](overview/01-evidence.md) · [Try both origins](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=maximum&bytes=132228&origin=all) · [Try native only](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=maximum&bytes=132228&origin=native). These are individual measurements. Timing differences do not establish repeatability.
 
-**Signed history.** Edition 006 succeeded public 004. We signed 005 locally and found three nonportable graph identifiers. It failed portability validation and never had a separate public release. Its records remain in signed history. Strict history validation still fails on that graph. Use the selected 027 approval for this edition.
+**Signed history.** Edition 006 succeeded public 004. We signed 005 locally and found three nonportable graph identifiers. It failed portability validation and never had a separate public release. Its records remain in signed history. Strict history validation still fails on that graph. Use the selected 028 approval for this edition.
 
 ## Lowest product on each track
 
 | Frontier | Accepted | Nondominated | Case | Submitted by | Coauthors | Seconds × bytes | Product s·B |
 |---|---:|---:|---|---|---|---:|---:|
-| [Final](overview/final.md) | 747 | 12 | [a3eb1764](submissions/a3eb1764.md) | `odinfree` | — | 4.561851 × 42,843 | 195,443.378 |
-| [Maximum](overview/maximum.md) | 571 | 27 | [62c0af6a](submissions/62c0af6a.md) | `odinfree` | — | 4.122869 × 145,381 | 599,386.877 |
+| [Final](overview/final.md) | 750 | 12 | [a3eb1764](submissions/a3eb1764.md) | `odinfree` | — | 4.561851 × 42,843 | 195,443.378 |
+| [Maximum](overview/maximum.md) | 574 | 17 | [87b3778d](submissions/87b3778d.md) | `odinfree` | — | 4.202893 × 132,229 | 555,744.305 |
 
-These are two points among 39 tradeoffs. Use the full values in [the data](data/records.json) for calculations. Times and products above are rounded.
+These are two points among 29 tradeoffs. Use the full values in [the data](data/records.json) for calculations. Times and products above are rounded.
 
 ## Pick the question you need to answer
 

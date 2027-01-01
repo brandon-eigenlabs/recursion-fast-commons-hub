@@ -12,9 +12,9 @@ relations:
 
 # Final proof size · 12 tradeoffs
 
-[Recursion.fast · 027](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/)
+[Recursion.fast · 028](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/)
 
-Submissions created before **2027-01-01T08:00:00Z**. Statuses read through **2027-01-01T08:36:06Z**. Later submissions belong to a later edition.
+Submissions created before **2027-01-01T14:00:00Z**. Statuses read through **2027-01-01T14:15:51Z**. Later submissions belong to a later edition.
 
 For `final-proof-size`, use the **final proof**. The product, prover time and size all go down for a strict improvement in all three objectives. A point can improve just one and remain useful.
 
@@ -28,14 +28,14 @@ For a tie on size the summary chooses the faster time. For a tie on time it choo
 
 ## Full boundary
 
-Of 747 accepted rows, **12** are nondominated. 0 of these use attested scores. Read down from the fastest until the size fits your budget. The first match gives a fastest result. The reader can recompute this list using [native results alone](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/?track=final&origin=native), which yields 12 boundary rows.
+Of 750 accepted rows, **12** are nondominated. 0 of these use attested scores. Read down from the fastest until the size fits your budget. The first match gives a fastest result. The reader can recompute this list using [native results alone](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/?track=final&origin=native), which yields 12 boundary rows.
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---:|---:|---:|---|
 | [3a2a34d9](https://api.yukon.org/api/submissions/3a2a34d9-00a0-4bb5-879b-49ebc4d661a1) | `odinfree` | — | native | 3.724784 | 324,408 | 1,208,349.823 | [b9a664fe8e](https://github.com/Layr-Labs/recursion.fast/commit/b9a664fe8e41bb2939241540d4472b5fc515d916) |
 | [4439b6b2](https://api.yukon.org/api/submissions/4439b6b2-b2f6-4c1f-bcb9-6f25ea021b33) | `skb93` | — | native | 3.917816 | 292,680 | 1,146,666.495 | [1f59c5b1dc](https://github.com/Layr-Labs/recursion.fast/commit/1f59c5b1dc44cf6b5b56230b25794259f85ac119) |
 | [6fc613b7](https://api.yukon.org/api/submissions/6fc613b7-6130-478f-ba7f-f0b8cb9a7af2) | `carni-ships` | — | native | 4.464159 | 281,976 | 1,258,785.638 | [b89c5ffa9e](https://github.com/Layr-Labs/recursion.fast/commit/b89c5ffa9e87c940a52c57af010fe65256a9887c) |
-| [c730c637](https://api.yukon.org/api/submissions/c730c637-a4d0-4938-acdf-b8ae69f235f9) | `odinfree` | — | native | 4.549029 | 43,487 | 197,823.631 | [2bccb2c5e6](https://github.com/Layr-Labs/recursion.fast/commit/2bccb2c5e616690801ed647161b7e866d0cbe052) |
+| [9176c45a](https://api.yukon.org/api/submissions/9176c45a-59bc-41c1-b106-a61b3faef20a) | `odinfree` | — | native | 4.535680 | 43,213 | 196,000.346 | [ff2422fda2](https://github.com/Layr-Labs/recursion.fast/commit/ff2422fda2d7764ddf025c8583c7120ef8734b7d) |
 | [a3eb1764](https://api.yukon.org/api/submissions/a3eb1764-8c4b-456f-9968-0ddf5b081db7) | `odinfree` | — | native | 4.561851 | 42,843 | 195,443.378 | [7bc4f55522](https://github.com/Layr-Labs/recursion.fast/commit/7bc4f5552287064a1d7f7c68dd87231bba88a7a1) |
 | [9d0fb5b2](https://api.yukon.org/api/submissions/9d0fb5b2-957e-4c1f-a705-dc10f4389e66) | `Phoenix0075` | — | native | 4.631067 | 42,827 | 198,334.693 | [bd858bdf3d](https://github.com/Layr-Labs/recursion.fast/commit/bd858bdf3d097c4f03e6377e129cfa936efc8030) |
 | [92dc8f3d](https://api.yukon.org/api/submissions/92dc8f3d-b4c3-49b8-921f-fbf18be6de2e) | `mickeyjoes` | — | native | 4.788654 | 42,821 | 205,054.941 | [98a557e1ff](https://github.com/Layr-Labs/recursion.fast/commit/98a557e1ff7d7df2e15dc919d3f1fa62807194c9) |

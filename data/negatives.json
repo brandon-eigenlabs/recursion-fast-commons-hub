@@ -138,7 +138,7 @@
     },
     {
       "id": "budget-gap-limit",
-      "title": "Compare Maximum results at 145,380 peak bytes",
+      "title": "Compare Maximum results at 132,228 peak bytes",
       "kind": "lead-limit",
       "page": "leads/budget-gap.md",
       "status": "active-lead",
@@ -151,8 +151,8 @@
         "kung1975"
       ],
       "submissions": [
-        "435efd5f-305a-412b-b242-e5dfe6dc1f99",
-        "62c0af6a-7199-4846-ba27-62d916575b54"
+        "0c67e9c2-0f60-4b74-b684-066f110558c9",
+        "87b3778d-cf8a-4347-807d-a74f85548814"
       ]
     },
     {

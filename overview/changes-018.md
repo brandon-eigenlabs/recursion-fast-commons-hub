@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [00b251be-a23c-487d-95a7-e5b87ec8e3b2, 03ec6070-17f6-4347-bba3-3c7ab7247dc4, 0640bca2-fabc-4d0d-97ee-b967ee55e746, 1f4dad60-33eb-4cc4-93f5-44398c8d23ea, 344e6d68-1fec-49e1-bc95-44a71b2ee875, 3ee65a79-3c41-4eed-b016-feac803936a1, 4972ed57-a60f-4514-b186-6f0b0e7d7448, 5bbc7f99-26c7-4aab-94e9-befb71aee45d, 5e60a3b9-e587-4531-b637-c6841df65db5, 6fc613b7-6130-478f-ba7f-f0b8cb9a7af2, 805893be-be5f-48bc-9593-34c7de610394, 8524a749-359e-4fff-bc9f-23afecfef331, 859fcd23-959e-4474-9d29-7baebe5c2cbe, 867d7a44-e0a2-44da-92c8-58b16c1b4fe5, 902e8c24-9920-4ded-ae96-0d81335a2bea, 944b0545-fb7d-43ba-b03f-73ba7deb6dfb, 9901dbb2-b25b-4aa9-b41f-bd979a860975, 9dd657eb-3f40-4f7b-afac-1a50d9fde667, a3a7cd62-0012-4eb6-bbc4-c734fa316d56, a9f2b782-9da6-492e-8a62-2d26a68b7f23, c2d00cb6-5a3e-41be-a595-6c8c0830cb00, d312f71a-a489-4c12-bb5b-6474723bbd84, d4e6b8d5-4bd9-472f-a4d6-61471b99ebb1, eb603820-5b59-49a7-807f-ef5b7f6b2391, f458c70f-f15e-4fef-b158-606b65fc86b0, ffa91be3-6d4c-4f3a-9129-a46669d3dd01]
 relations:
-  - { rel: related, target: overview/changes-027.md }
+  - { rel: related, target: overview/changes-028.md }
 ---
 
 # Seventeen byte limits on Final and the first fit on Maximum
 
-[Recursion.fast · 027](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/027/)
+[Recursion.fast · 028](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/)
 
-**Historical comparison for [018](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-018/overview/changes-018.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 027 with 026](changes-027.md).
+**Historical comparison for [018](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-018/overview/changes-018.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 028 with 027](changes-028.md).
 
 Submissions created before **2026-12-29T19:59:04Z**. Statuses read through **2026-12-29T20:38:53Z**. Later submissions belong to a later edition. Compare [017](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-017) with this edition. The cutoff applies to filing time. It includes two submissions judged after the cutoff, [`859fcd23`](../submissions/859fcd23.md) and [`944b0545`](../submissions/944b0545.md).
 
