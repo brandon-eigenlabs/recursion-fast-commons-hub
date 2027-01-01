@@ -6,12 +6,14 @@ status: verified
 cites: []
 submissions: [06b7dd78-536d-44e3-b392-fd4836a77ff2, 0c67e9c2-0f60-4b74-b684-066f110558c9, 140b8393-9663-42bc-beef-9fe44f0b676c, 14a232d9-728a-4f8d-91a3-742825d7b25c, 2df930be-95a7-47d2-bc51-0834ffd4b2ea, 30b80ed3-91a8-45d5-9c6b-b5b6b58650a1, 383684f4-af47-4013-be87-204dd6d28288, 3ee65a79-3c41-4eed-b016-feac803936a1, 3f0a02f5-49fe-4ac5-9e10-81db4778bb05, 415d2ac2-cf0a-423e-a127-3e5bdcefc8e2, 4285eff9-c036-4467-9343-4c65e5d089cd, 4439b6b2-b2f6-4c1f-bcb9-6f25ea021b33, 44f15c8d-5ab9-4575-9ee0-77004d9570e9, 475c802b-cb0f-48db-b211-2b020182e88f, 4b896b40-8853-42d8-b45e-1bcbd2909649, 53fa9f86-8544-4f8e-a406-ff70b7d7c0f3, 56d45623-3675-4c8a-897a-3cb9164b9bd3, 5a40d0b7-1dc8-4197-881f-55148bc97e77, 666b1dab-d158-44e2-887f-2c0fb9476d30, 6fc613b7-6130-478f-ba7f-f0b8cb9a7af2, 7045977d-7b83-489a-a9e3-3d69990c8de2, 73cb05e6-543b-445d-baaf-ec3834de334c, 7526fa0f-c66f-4c92-bb90-e7edacedd0d0, 79c50911-c795-469c-83b2-0f4d2bb0d8bc, 8752e226-1a9c-4935-92e2-19c7fec8b704, 92dc8f3d-b4c3-49b8-921f-fbf18be6de2e, 9a6a0066-abca-479f-9533-08e1b0cc6023, 9d0fb5b2-957e-4c1f-a705-dc10f4389e66, a11b984c-1b82-4c58-9375-5c051e2478dd, ba1dc197-90ad-4ae1-af0a-e5c0860e35e4, dff6b441-6c69-4405-9e90-e31b3ba6aeae, e0a4c823-2513-4acb-9ddf-ea7718f47f3e, e501d4cb-4870-48ed-a6ea-01e14c94178a, ee823202-be45-4f68-8dc3-c87039c6807e, f02a6e1f-506a-45a4-86cc-d055a28fdd6f, f2161cf9-5acf-4112-bc0e-13579768dfde, f3281f7b-3fe2-4f57-9992-c2a92f5d6bbe]
 relations:
-  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-026.md }
 ---
 
 # Twelve ranges with a faster fit
 
-[Recursion.fast · 025](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/025/)
+[Recursion.fast · 026](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/026/)
+
+**Historical comparison for [025](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-025/overview/changes-025.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 026 with 025](changes-026.md).
 
 Submissions created before **2026-12-31T19:20:00Z**. Statuses read through **2026-12-31T20:17:50Z**. Later submissions belong to a later edition. Of 21 new filings, 19 were accepted. Nine joined the frontier, five on Final and four on Maximum. Both product minima fell. The fastest fitting result changed in seven ranges on Final and five on Maximum.
 
@@ -20,7 +22,7 @@ Submissions created before **2026-12-31T19:20:00Z**. Statuses read through **202
 * **Maximum.** At [145,360 peak bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/025/?track=maximum&bytes=145360&origin=all) odinfree’s [`44f15c8d`](../submissions/44f15c8d.md) leads at 4.225541 s. Raise the limit to [145,361](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/025/?track=maximum&bytes=145361&origin=all) and carni-ships’ [`f02a6e1f`](../submissions/f02a6e1f.md) fits. Its 4.152549 s is 72.993 ms faster. This is also the lowest product. Counting its last proof of 144,662 bytes would understate the charge by 699 bytes.
 * **Final.** Phoenix0075’s [`9d0fb5b2`](../submissions/9d0fb5b2.md) holds the lowest product at 42,827 final bytes. Its 292,680-byte peak does not enter this score. At [43,002 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/025/?track=final&bytes=43002&origin=all) odinfree’s [`f2161cf9`](../submissions/f2161cf9.md) takes 12.499 ms less. The extra 175 bytes raise the product from 198,334.693480 to 198,607.627251 byte-seconds, about 0.14%. For the fastest fit, switch. For the smaller product, keep the first result.
 
-Compare the [immediate predecessors](01-evidence.md) by publication time. Relative to **edition 024** itself, the new minima took 69.845 ms less on Final and 152.186 ms less on Maximum. The changes from the intervening records were 24.756 ms and 5.288 ms. All differences use full precision before rounding.
+Compare the [immediate predecessors](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-025/overview/01-evidence.md) by publication time. Relative to **edition 024** itself, the new minima took 69.845 ms less on Final and 152.186 ms less on Maximum. The changes from the intervening records were 24.756 ms and 5.288 ms. All differences use full precision before rounding.
 
 ## Every changed range
 
@@ -43,13 +45,13 @@ Each link opens the first limit in an inclusive range. Both origins are in view.
 
 The smallest recorded Final charge is [35,391 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/025/?track=final&bytes=35391&origin=all) for odinfree’s [`3ee65a79`](../submissions/3ee65a79.md). On the other track, [92,903 peak bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/025/?track=maximum&bytes=92903&origin=all) still yields no Maximum result. From [92,904](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/025/?track=maximum&bytes=92904&origin=all) to 92,967, carni-ships’ [`30b80ed3`](../submissions/30b80ed3.md) is fastest. At [92,968](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/025/?track=maximum&bytes=92968&origin=all) the lead returns to [`06b7dd78`](../submissions/06b7dd78.md).
 
-The shortest recorded times now belong to separate filings on each track. These are single measurements. Even the two Maximum filings [`666b1dab`](../submissions/666b1dab.md) and [`3f0a02f5`](../submissions/3f0a02f5.md) by carni-ships with the [same Git tree](../negatives/tree-equality.md) differed by 17.427 ms. This pair does not estimate the noise in any other comparison.
+The shortest recorded times now belong to separate filings on each track. These are single measurements. Even the two Maximum filings [`666b1dab`](../submissions/666b1dab.md) and [`3f0a02f5`](../submissions/3f0a02f5.md) by carni-ships with the [same Git tree](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-025/negatives/tree-equality.md) differed by 17.427 ms. This pair does not estimate the noise in any other comparison.
 
 ## Which filings entered?
 
 The cutoff applies to **creation time**. The measurements for [`f02a6e1f`](../submissions/f02a6e1f.md), [`f2161cf9`](../submissions/f2161cf9.md) and [`4439b6b2`](../submissions/4439b6b2.md) arrived after the cutoff on filings. All 19 accepted additions are native. The frontiers now hold 13 Final and 34 Maximum results. For [`415d2ac2`](../submissions/415d2ac2.md) the Final charge is 35,841 bytes. Its peak is unknown.
 
-On Maximum, odinfree’s [e501d4cb](https://api.yukon.org/api/submissions/e501d4cb-4870-48ed-a6ea-01e14c94178a) was rejected after a timeout. On Final, carni-ships’ [56d45623](https://api.yukon.org/api/submissions/56d45623-3675-4c8a-897a-3cb9164b9bd3) failed at [Certify, verify proofs and measure](https://github.com/Layr-Labs/recursion.fast/actions/runs/53027575487). Neither supplied a score. See the [negative register](../negatives/README.md). Public attribution was unavailable for the failed filing. The other 20 had no verified links. One reported no declaration and the other 19 had 95 pending proposals naming 36 distinct submissions. A dash marks a missing or inapplicable value.
+On Maximum, odinfree’s [e501d4cb](https://api.yukon.org/api/submissions/e501d4cb-4870-48ed-a6ea-01e14c94178a) was rejected after a timeout. On Final, carni-ships’ [56d45623](https://api.yukon.org/api/submissions/56d45623-3675-4c8a-897a-3cb9164b9bd3) failed at [Certify, verify proofs and measure](https://github.com/Layr-Labs/recursion.fast/actions/runs/53027575487). Neither supplied a score. See the [negative register](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-025/negatives/README.md). Public attribution was unavailable for the failed filing. The other 20 had no verified links. One reported no declaration and the other 19 had 95 pending proposals naming 36 distinct submissions. A dash marks a missing or inapplicable value.
 
 | Filed UTC | Submission | Credit | Track | Status | Seconds | Charged bytes | On frontier | Proposed links pending |
 |---|---|---|---|---|---:|---:|---|---:|
@@ -77,6 +79,6 @@ On Maximum, odinfree’s [e501d4cb](https://api.yukon.org/api/submissions/e501d4
 
 ## How to check this comparison
 
-Read the [024 records](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-024/data/records.json) and [025 records](../data/records.json). Filter accepted rows by track and origin. At each distinct charged size in either set, select all results with the least prover time that fit. Keep that choice up to the next distinct size. Merge adjacent ranges only if both editions retain the same respective winners. For products use the published `vector.score` directly. The displayed seconds are rounded.
+Read the [024 records](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-024/data/records.json) and [025 records](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-025/data/records.json). Filter accepted rows by track and origin. At each distinct charged size in either set, select all results with the least prover time that fit. Keep that choice up to the next distinct size. Merge adjacent ranges only if both editions retain the same respective winners. For products use the published `vector.score` directly. The displayed seconds are rounded.
 
-**Signed history.** Edition 006 succeeded public 004. We signed 005 locally and found three nonportable graph identifiers. It failed portability validation and never had a separate public release. Its records remain in signed history. Strict history validation still fails on that graph. Use the selected 025 approval for this edition.
+[Signed history and the 005 limitation](../COMMONS.md).

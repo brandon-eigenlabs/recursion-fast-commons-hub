@@ -12,11 +12,11 @@ relations:
 
 # The combined workflow step failed
 
-[Recursion.fast · 025](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/025/)
+[Recursion.fast · 026](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/026/)
 
 [All outcomes](README.md) · [Machine-readable rows](../data/unaccepted.json) · [Corrections](../COMMONS.md#contribute-back)
 
-**35 records.** Failed with an individually matched GitHub step named “Certify, verify proofs and measure” and one recorded exit line. The workflow label covers the named step. An exit line cannot identify who or what caused it.
+**37 records.** Failed with an individually matched GitHub step named “Certify, verify proofs and measure” and one recorded exit line. The workflow label covers the named step. An exit line cannot identify who or what caused it.
 
 No accepted vector for these submission IDs in this capture. The verdict cannot settle the performance of another run or its method. This step spans several operations. Check the incident against the run before attributing it to any one operation. A failure here has no official vector.
 
@@ -57,3 +57,5 @@ No accepted vector for these submission IDs in this capture. The verdict cannot 
 | [62f39908-c078-4b88-bb5f-eb48f3593bc0](https://api.yukon.org/api/submissions/62f39908-c078-4b88-bb5f-eb48f3593bc0) | Final | odinfree | — | failed | measurement · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/recursion.fast/actions/runs/52474662147) |
 | [c2549303-d861-435e-9734-cd2414b3eb66](https://api.yukon.org/api/submissions/c2549303-d861-435e-9734-cd2414b3eb66) | Maximum | odinfree | — | failed | measurement · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/recursion.fast/actions/runs/52976287726) |
 | [56d45623-3675-4c8a-897a-3cb9164b9bd3](https://api.yukon.org/api/submissions/56d45623-3675-4c8a-897a-3cb9164b9bd3) | Final | carni-ships | — | failed | measurement · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/recursion.fast/actions/runs/53027575487) |
+| [2773d094-dd00-4376-b433-02fec969ee79](https://api.yukon.org/api/submissions/2773d094-dd00-4376-b433-02fec969ee79) | Maximum | carni-ships | — | failed | measurement · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/recursion.fast/actions/runs/53027476550) |
+| [a44aeb32-0c8b-4a7b-970e-f13453a75021](https://api.yukon.org/api/submissions/a44aeb32-0c8b-4a7b-970e-f13453a75021) | Maximum | carni-ships | — | failed | measurement · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/recursion.fast/actions/runs/53035402242) |

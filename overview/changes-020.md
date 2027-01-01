@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [03ec6070-17f6-4347-bba3-3c7ab7247dc4, 1f4dad60-33eb-4cc4-93f5-44398c8d23ea, 1fe54fab-3efe-4581-9689-cb738a98c3a0, 2c40c032-029b-43d3-b91d-76092298e508, 314094fd-f25c-44c4-b869-196baedffba0, 376ece62-7049-4c85-881d-44f2615643de, 3cd63fba-c46e-4fbd-a739-134fe77ddac1, 44ad88b3-e6f6-4a98-b029-cd48d2ae787b, 4546019b-814a-4300-8777-a9e095372f6d, 50f13ef4-4d8a-4834-b981-7be2d0532228, 5b23cf65-da71-49e6-8628-d0c25afba9a2, 5cbecba6-b268-4ca9-b8e9-c0100cc6fe6a, 6fc613b7-6130-478f-ba7f-f0b8cb9a7af2, 7446310c-c6fc-4669-ae09-56dd8a07a993, 84e44895-ff13-4af1-ab0b-2a3ae0a468b5, 867d7a44-e0a2-44da-92c8-58b16c1b4fe5, 96afdef7-d6b3-4228-9e15-4a686cdcd827, 980c7b14-ab71-4752-bfc3-ca4e3182e703, a3a7cd62-0012-4eb6-bbc4-c734fa316d56, c9600309-63b7-4c0b-8df7-048174761509, d0eb70c8-00f7-4c92-88f7-30cb871e8a46, d312f71a-a489-4c12-bb5b-6474723bbd84, d4e6b8d5-4bd9-472f-a4d6-61471b99ebb1, efe0e98b-a8d5-4f48-a81f-671668b31066, faea9219-2741-42a3-b0ee-e6d1f809ce1c]
 relations:
-  - { rel: related, target: overview/changes-025.md }
+  - { rel: related, target: overview/changes-026.md }
 ---
 
 # The 23 bytes between the Final leaders
 
-[Recursion.fast · 025](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/025/)
+[Recursion.fast · 026](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/026/)
 
-**Historical comparison for [020](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-020/overview/changes-020.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 025 with 024](changes-025.md).
+**Historical comparison for [020](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-020/overview/changes-020.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 026 with 025](changes-026.md).
 
 Submissions created before **2026-12-30T07:15:00Z**. Statuses read through **2026-12-30T08:20:35Z**. Later submissions belong to a later edition. Compare [019](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-019) with this edition. The cutoff applies to filings. GumbiiDigital’s [`faea9219`](../submissions/faea9219.md) was filed at 06:35:51 UTC on 30 December. Its evaluation was published at 07:27:59 UTC, after the filing cutoff. This comparison includes that verdict.
 

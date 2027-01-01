@@ -2,22 +2,22 @@
   "schema": "yukon-commons-leads/1",
   "challenge": "eigenlabs/recursion-fast",
   "licence": "CC0-1.0",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "leads": [
     {
       "id": "budget-gap",
-      "title": "Compare Maximum results at 145,360 peak bytes",
+      "title": "Compare Maximum results at 145,349 peak bytes",
       "state": "active-lead",
-      "hypothesis": "The lowest-product entry first fits at 145,361 peak bytes. Its last proof would appear to fit the smaller limit.",
-      "test_protocol": "Compare accepted native Maximum records with peaks of at most 145,360 bytes. Check the fastest fit against 44f15c8d at 4.225541 s and then add one byte of budget. Use full precision and retain ties.",
+      "hypothesis": "The lowest-product entry first fits at 145,350 peak bytes. Its last proof and peak both exceed the tighter limit by one byte.",
+      "test_protocol": "Compare accepted native Maximum records with peaks of at most 145,349 bytes. Check the fastest fit against ce5d4a86 at 4.142209 s and then add one byte of budget. Use full precision and retain ties.",
       "proof_or_resource_obligation": "Preserve track, origin, credit and official verdict. Record the last size and the peak separately.",
       "stop_criteria": "A missing measurement or larger peak rules out the comparison at this limit.",
       "cites": [
         "kung1975"
       ],
       "submissions": [
-        "44f15c8d-5ab9-4575-9ee0-77004d9570e9",
-        "f02a6e1f-506a-45a4-86cc-d055a28fdd6f"
+        "ce5d4a86-0ba3-45c9-8a2e-762dac361e72",
+        "435efd5f-305a-412b-b242-e5dfe6dc1f99"
       ],
       "concepts": [
         "budget-frontier"

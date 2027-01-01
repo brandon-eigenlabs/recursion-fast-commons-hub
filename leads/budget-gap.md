@@ -1,23 +1,23 @@
 ---
 id: budget-gap
-title: "Compare Maximum results at 145,360 peak bytes"
+title: "Compare Maximum results at 145,349 peak bytes"
 role: lead
 status: active-lead
 cites: [kung1975]
-submissions: [44f15c8d-5ab9-4575-9ee0-77004d9570e9, f02a6e1f-506a-45a4-86cc-d055a28fdd6f]
+submissions: [ce5d4a86-0ba3-45c9-8a2e-762dac361e72, 435efd5f-305a-412b-b242-e5dfe6dc1f99]
 relations:
   - { rel: derives-from, target: concepts/budget-frontier.md }
 ---
 
-# Compare Maximum results at 145,360 peak bytes
+# Compare Maximum results at 145,349 peak bytes
 
-[Recursion.fast · 025](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/025/)
+[Recursion.fast · 026](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/026/)
 
-**active-lead** · The lowest-product entry first fits at 145,361 peak bytes. Its last proof would appear to fit the smaller limit.
+**active-lead** · The lowest-product entry first fits at 145,350 peak bytes. Its last proof and peak both exceed the tighter limit by one byte.
 
 ## Run the comparison
 
-Compare accepted native Maximum records with peaks of at most 145,360 bytes. Check the fastest fit against 44f15c8d at 4.225541 s and then add one byte of budget. Use full precision and retain ties.
+Compare accepted native Maximum records with peaks of at most 145,349 bytes. Check the fastest fit against ce5d4a86 at 4.142209 s and then add one byte of budget. Use full precision and retain ties.
 
 **Required evidence.** Preserve track, origin, credit and official verdict. Record the last size and the peak separately.
 
@@ -27,4 +27,4 @@ Compare accepted native Maximum records with peaks of at most 145,360 bytes. Che
 
 A single measurement gives no estimate of repeatability. A result on Final cannot establish the fastest Maximum entry. Refresh after a new qualifying measurement or a change in limit.
 
-[Why this test](../concepts/budget-frontier.md) · [`44f15c8d`](../submissions/44f15c8d.md) · [`f02a6e1f`](../submissions/f02a6e1f.md) · [Report the result](../COMMONS.md#contribute-back)
+[Why this test](../concepts/budget-frontier.md) · [`ce5d4a86`](../submissions/ce5d4a86.md) · [`435efd5f`](../submissions/435efd5f.md) · [Report the result](../COMMONS.md#contribute-back)
