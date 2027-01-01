@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Evidence and coverage](../COMMONS.md) · [Contribute back](../COMMONS.md#contribute-back)
 
-Submissions created before **2027-01-01T14:00:00Z**. Statuses read through **2027-01-01T14:15:51Z**. Later submissions belong to a later edition.
+Submissions created before **2027-01-01T20:00:00Z**. Statuses read through **2027-01-01T20:23:54Z**. Later submissions belong to a later edition.
 
 **198 outside the accepted set.** 127 rejected, 57 failed and 14 cancelled. No row is pending in this cohort. None of these rows has an official score. Start with the verdict. A missing measurement cannot establish that a method is slow.
 
@@ -20,7 +20,7 @@ Submissions created before **2027-01-01T14:00:00Z**. Statuses read through **202
 | [Final output did not pass](../negatives/outcome-rejected-output.md) | `unaccepted-lead` | 8 rows |
 | [A run stopped before scoring](../negatives/outcome-rejected-runtime.md) | `unaccepted-lead` | 76 rows |
 | [A Git tree alone cannot predict an exact result](../negatives/tree-equality.md) | `refuted-negative` | counterexample |
-| [Compare Maximum results at 132,228 peak bytes](../leads/budget-gap.md) | `active-lead` | lead-limit |
+| [Compare Maximum results at 132,156 peak bytes](../leads/budget-gap.md) | `active-lead` | lead-limit |
 | [Check that a results table charges the correct size](../leads/size-accounting.md) | `benchmark-ready` | lead-limit |
 | [Separate a timing difference from a reproducible gain](../leads/repeatability.md) | `proof-obligation` | lead-limit |
 

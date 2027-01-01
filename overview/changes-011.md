@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [0187e50b-85f0-47ff-84d8-65fec1698901, 0fd6e264-99c7-41b0-8787-5614c120c1b0, 2a186eb0-4b19-4b4a-a813-cadb4fd94700, 2a744e60-6fbe-4448-9dfa-2a02d4f1a279, 4dbf46c1-74f7-45ef-b2b0-5c03c1a6d0a5, 597d9536-4685-4b9e-bdf0-d9f26b5488b6, 5a19307d-f741-4ec1-bbfa-7eab6f3d6e4c, 5bbcc5f5-b591-492a-b035-52551d7aeb62, 5beb64e8-617c-465a-a0e4-aaf599695980, 64811113-e276-496c-84eb-be9745cece74, 6bd7659c-f33a-45ad-a812-1626bf3144b2, 7633425b-3cee-4df0-9b58-3a5378c5567c, 7ac9f1da-46ea-4879-96c5-bb7f0623f1b9, 7bbd7b70-23b8-4443-ae31-42cf03e9a731, 8e1f08e2-a97e-432d-92f0-ceb62a611edd, 9998d58f-406b-4f12-8d5f-ee59f6ecec77, a023c1e4-af3d-4c92-b8dd-9d23461653ab, a89c17c3-c1d4-44a9-b8f5-07827422819e, a8d4a08f-7e9f-4995-8b4f-3462c1851188, aa50fc02-6180-4815-8bc1-d1594c16c5f4, ab078bc1-3381-4567-a469-55d56633ddc5, bb140faf-4001-430f-bd03-c3d6e9c67214, c3c342e3-7775-421f-8de8-e57d42cfb175, c7ca55bd-d2af-4b3c-a2f0-3d50acf5f36e, cc2e8734-8b27-458d-b7ed-668c64284077, d111d041-b252-4305-a56c-f077f76b26bc, db6fc781-2bf8-471d-9d2e-3e1fb3477af6, dc17c0d7-54b2-447c-bf45-f2509936d592, e6b1fa67-341f-4965-9ce5-675edbe002ce, edc07871-5133-4494-a365-496e9ba547b8, f89ea8bb-e3ee-48d8-af06-3ee2677d8818, fa775574-c4e9-46cc-a011-4a7c6e20cf0e, fbef59d5-2147-4d88-ae48-b55a2c26977b, ffa91be3-6d4c-4f3a-9129-a46669d3dd01]
 relations:
-  - { rel: related, target: overview/changes-028.md }
+  - { rel: related, target: overview/changes-029.md }
 ---
 
 # Two smaller minimum proofs and six changes under byte limits
 
-[Recursion.fast · 028](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/)
+[Recursion.fast · 029](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/029/)
 
-**Historical comparison for [011](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-011/overview/changes-011.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 028 with 027](changes-028.md).
+**Historical comparison for [011](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-011/overview/changes-011.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 029 with 028](changes-029.md).
 
 Submissions created before **2026-12-27T08:00:00Z**. Statuses read through **2026-12-27T08:55:11Z**. Later submissions belong to a later edition.
 

@@ -4,16 +4,16 @@ title: "How the two current product records were set"
 role: overview
 status: verified
 cites: [hoefler2015]
-submissions: [c730c637-a4d0-4938-acdf-b8ae69f235f9, a3eb1764-8c4b-456f-9968-0ddf5b081db7, 62c0af6a-7199-4846-ba27-62d916575b54, 87b3778d-cf8a-4347-807d-a74f85548814]
+submissions: [c730c637-a4d0-4938-acdf-b8ae69f235f9, a3eb1764-8c4b-456f-9968-0ddf5b081db7, 87b3778d-cf8a-4347-807d-a74f85548814, 5082f018-e118-47d6-bdd3-8e7d07e53e75]
 relations:
   - { rel: derives-from, target: data/records.json }
 ---
 
 # How the two current product records were set
 
-[Recursion.fast · 028](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/028/)
+[Recursion.fast · 029](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/029/)
 
-Both minima used fewer charged bytes and took longer than the previous product record on that track. Only the Maximum minimum changed since 027. Compare the latest product leader on each track with the lowest product published before it. A single timing gap cannot establish repeatability.
+The new Maximum record improved both time and peak size. The Final record held. Its smaller last proof still outweighs a longer time than its predecessor. Compare the latest product leader on each track with the lowest product published before it. A single timing gap cannot establish repeatability.
 
 ## Final proof size
 
@@ -24,17 +24,17 @@ Both minima used fewer charged bytes and took longer than the previous product r
 
 [`c730c637`](../submissions/c730c637.md) was published at **2026-12-31T21:43:20.501+00:00**. [`a3eb1764`](../submissions/a3eb1764.md) followed at **2027-01-01T06:47:54.655+00:00**. The product changed by **-1.2032%**, time by **+0.2819%** and priced size by **-644 bytes**.
 
-This product record stands from 027. It used 644 fewer charged bytes and took 12.822 ms longer than its predecessor. A later result is faster than both at [43,213 bytes](changes-028.md). [See the boundary](final.md).
+The record stands from 027. It used 644 fewer charged bytes and took 12.822 ms longer than its predecessor. A later result is faster than both at [43,213 bytes](changes-029.md). [See the boundary](final.md).
 ## Maximum proof size
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
 |---|---|---|---|---:|---:|---:|---|
-| [62c0af6a](https://api.yukon.org/api/submissions/62c0af6a-7199-4846-ba27-62d916575b54) | `odinfree` | — | native | 4.122869 | 145,381 | 599,386.877 | [5ff67d1703](https://github.com/Layr-Labs/recursion.fast/commit/5ff67d1703a455e16b7f1c892debb24707d6156d) |
 | [87b3778d](https://api.yukon.org/api/submissions/87b3778d-cf8a-4347-807d-a74f85548814) | `odinfree` | — | native | 4.202893 | 132,229 | 555,744.305 | [1b87c3fbfd](https://github.com/Layr-Labs/recursion.fast/commit/1b87c3fbfdd5372abd8513ddb045801f51246d8a) |
+| [5082f018](https://api.yukon.org/api/submissions/5082f018-e118-47d6-bdd3-8e7d07e53e75) | `odinfree` | — | native | 4.177271 | 132,157 | 552,055.557 | [34a3d8fbfe](https://github.com/Layr-Labs/recursion.fast/commit/34a3d8fbfe0c16ae96d6f9398b740742e23ea0e1) |
 
-[`62c0af6a`](../submissions/62c0af6a.md) was published at **2027-01-01T07:00:44.484+00:00**. [`87b3778d`](../submissions/87b3778d.md) followed at **2027-01-01T11:35:54.157+00:00**. The product changed by **-7.2812%**, time by **+1.9410%** and priced size by **-13,152 bytes**.
+[`87b3778d`](../submissions/87b3778d.md) was published at **2027-01-01T11:35:54.157+00:00**. [`5082f018`](../submissions/5082f018.md) followed at **2027-01-01T14:45:59.598+00:00**. The product changed by **-0.6637%**, time by **-0.6096%** and priced size by **-72 bytes**.
 
-The new record used 13,152 fewer peak bytes and took 80.023 ms longer. [Check which run fits at your limit](changes-028.md). [See the boundary](maximum.md).
+The new record used 72 fewer peak bytes and took 25.622 ms less. Its last proof used 131,756 bytes. [Check where the 132,157-byte peak fits](changes-029.md). [See the boundary](maximum.md).
 
 ## How to read the dates
 
