@@ -1,0 +1,41 @@
+---
+id: ce5d4a86-0ba3-45c9-8a2e-762dac361e72
+title: "Maximum · ce5d4a86 · 145,286 bytes"
+role: submission-note
+status: verified
+cites: []
+submissions: []
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-026.md }
+---
+
+# Maximum · ce5d4a86 · 145,286 bytes
+
+[Recursion.fast · 026](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/026/)
+
+**Fastest recorded Maximum result from 145,286 bytes through 145,349 bytes. Charging only the last proof would undercount by 405 bytes.**
+
+| Public record | Value |
+|---|---|
+| Submission | [ce5d4a86-0ba3-45c9-8a2e-762dac361e72](https://api.yukon.org/api/submissions/ce5d4a86-0ba3-45c9-8a2e-762dac361e72) |
+| Submitted by | `odinfree` |
+| Coauthors | — |
+| Track | `max-proof-size` |
+| Status | accepted · native |
+| Promotion | null on Yukon · `none` in the normalized data |
+| Full track, both origins | on the frontier |
+| Evaluated commit | [f718f5e566e2a96dfc86f8cc1f4f5f6cdab1d428](https://github.com/Layr-Labs/recursion.fast/commit/f718f5e566e2a96dfc86f8cc1f4f5f6cdab1d428) |
+| Submission tree | `f0ed31a5bded152da902c278f3e92a95d04bdf18` |
+| Created | 2026-12-31T20:51:45.496Z |
+| Score evidence | 2026-12-31T21:28:00.955983+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| Validity evidence | 2026-12-31T21:28:00.955983+00:00 · [58c98d9ae4](https://github.com/Layr-Labs/recursion.fast/commit/58c98d9ae4a8b44c6fe79f7a75d7cfe06b75bc13) |
+| [Attribution](https://api.yukon.org/api/submissions/ce5d4a86-0ba3-45c9-8a2e-762dac361e72/attribution) | 5 pending additions, 0 accepted edges |
+
+## Check the measurement
+
+The judgment vector gives **4.142208932898939 s × 145,286 bytes**, stored as **601804.9670251552 s·B**. Yukon’s separate scalar field reads `601804.967025155`. Final bytes 144,881. Peak bytes 145,286. A dash means unavailable. The raw fields allow a check of the charged size.
+
+No accepted row on this track in the cohort is at least as good on all three coordinates and strictly better on one.
+
+[Read the comparison](../overview/changes-026.md) · [Check the listing fields](../data/records.json) · [Interpret origin and time](../concepts/measurement-history.md).
