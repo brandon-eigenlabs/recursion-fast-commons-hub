@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "eigenlabs/recursion-fast",
-  "captured_at": "2027-01-01T20:23:54.871243Z",
+  "captured_at": "2027-01-02T02:14:55.151986Z",
   "licence": "CC0-1.0",
   "rights_notice": "CC0 1.0 covers the Hub\u2019s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors\u2019 terms.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
@@ -203,6 +203,7 @@
     {"submission_id": "a44aeb32-0c8b-4a7b-970e-f13453a75021", "status": "failed", "submitted_by": "carni-ships", "coauthors": []},
     {"submission_id": "fbf2225e-0340-4647-ad9d-9ab2a808eb23", "status": "failed", "submitted_by": "carni-ships", "coauthors": []},
     {"submission_id": "ecc306a9-57ad-479a-8681-f26e6c17b905", "status": "failed", "submitted_by": "carni-ships", "coauthors": []},
-    {"submission_id": "f522e629-b138-4955-8bb2-92d332beebad", "status": "failed", "submitted_by": "odinfree", "coauthors": []}
+    {"submission_id": "f522e629-b138-4955-8bb2-92d332beebad", "status": "failed", "submitted_by": "odinfree", "coauthors": []},
+    {"submission_id": "c3e3099f-8414-45f8-96f9-b1bd1ede2290", "status": "failed", "submitted_by": "carni-ships", "coauthors": []}
   ]
 }

@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [03136c5b-d1b8-4d32-8ca5-066a8ab71678, 06b7dd78-536d-44e3-b392-fd4836a77ff2, 0c67e9c2-0f60-4b74-b684-066f110558c9, 2773d094-dd00-4376-b433-02fec969ee79, 2df930be-95a7-47d2-bc51-0834ffd4b2ea, 30b80ed3-91a8-45d5-9c6b-b5b6b58650a1, 3ee65a79-3c41-4eed-b016-feac803936a1, 435efd5f-305a-412b-b242-e5dfe6dc1f99, 4439b6b2-b2f6-4c1f-bcb9-6f25ea021b33, 44f15c8d-5ab9-4575-9ee0-77004d9570e9, 5bbc7f99-26c7-4aab-94e9-befb71aee45d, 6439026f-6702-4562-afac-0b61181c3910, 6fc613b7-6130-478f-ba7f-f0b8cb9a7af2, 7045977d-7b83-489a-a9e3-3d69990c8de2, 73cb05e6-543b-445d-baaf-ec3834de334c, 79c50911-c795-469c-83b2-0f4d2bb0d8bc, 7c843993-d586-40ba-847b-7f471b7f3955, 87feff7d-55c6-4be1-985d-ae85d686ae4e, 92dc8f3d-b4c3-49b8-921f-fbf18be6de2e, 9d0fb5b2-957e-4c1f-a705-dc10f4389e66, a44aeb32-0c8b-4a7b-970e-f13453a75021, a5e528a8-be25-4cc6-bf37-1f792a98e314, c730c637-a4d0-4938-acdf-b8ae69f235f9, cb5b68f1-13cf-4b61-bf32-edfbe629026a, ce5d4a86-0ba3-45c9-8a2e-762dac361e72, dff6b441-6c69-4405-9e90-e31b3ba6aeae, e0a4c823-2513-4acb-9ddf-ea7718f47f3e, f02a6e1f-506a-45a4-86cc-d055a28fdd6f, f2161cf9-5acf-4112-bc0e-13579768dfde, f91858f4-565c-4c1e-b071-9d0458318959]
 relations:
-  - { rel: related, target: overview/changes-029.md }
+  - { rel: related, target: overview/changes-030.md }
 ---
 
 # Eleven ranges with a faster fit
 
-[Recursion.fast · 029](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/029/)
+[Recursion.fast · 030](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/030/)
 
-**Historical comparison for [026](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-026/overview/changes-026.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 029 with 028](changes-029.md).
+**Historical comparison for [026](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-026/overview/changes-026.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 030 with 029](changes-030.md).
 
 Submissions created before **2027-01-01T02:00:00Z**. Statuses read through **2027-01-01T02:22:29Z**. Later submissions belong to a later edition. Ten filings entered after 025. Of eight accepted results, six joined the frontier, three per track. Both products fell. Five ranges on Final and six on Maximum have a faster fit.
 
