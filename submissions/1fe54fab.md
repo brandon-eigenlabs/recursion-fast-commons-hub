@@ -12,7 +12,7 @@ relations:
 
 # Final · 1fe54fab · 43,237 bytes
 
-[Recursion.fast · 031](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/031/)
+[Recursion.fast · 032](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/032/)
 
 **At a 43,237-byte limit on the last proof, 7995d2ad was faster by 512.188 ms on Final.**
 

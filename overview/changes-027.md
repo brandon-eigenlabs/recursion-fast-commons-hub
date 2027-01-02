@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [03136c5b-d1b8-4d32-8ca5-066a8ab71678, 06b7dd78-536d-44e3-b392-fd4836a77ff2, 0c67e9c2-0f60-4b74-b684-066f110558c9, 2df930be-95a7-47d2-bc51-0834ffd4b2ea, 30b80ed3-91a8-45d5-9c6b-b5b6b58650a1, 344e6d68-1fec-49e1-bc95-44a71b2ee875, 3a2a34d9-00a0-4bb5-879b-49ebc4d661a1, 3ee65a79-3c41-4eed-b016-feac803936a1, 435efd5f-305a-412b-b242-e5dfe6dc1f99, 4439b6b2-b2f6-4c1f-bcb9-6f25ea021b33, 4f745ad0-0aec-4983-a794-3d26f7790d85, 5cbecba6-b268-4ca9-b8e9-c0100cc6fe6a, 62c0af6a-7199-4846-ba27-62d916575b54, 6b0ae9cc-778e-494f-b1fd-ec8776cdcdeb, 6fc613b7-6130-478f-ba7f-f0b8cb9a7af2, 7045977d-7b83-489a-a9e3-3d69990c8de2, 740cf856-cb7e-4b1e-8936-37f397f0b979, 79c50911-c795-469c-83b2-0f4d2bb0d8bc, 805893be-be5f-48bc-9593-34c7de610394, 864aed50-049c-4638-bcaf-719dfd5b7454, 980c7b14-ab71-4752-bfc3-ca4e3182e703, 9998d58f-406b-4f12-8d5f-ee59f6ecec77, 9d0fb5b2-957e-4c1f-a705-dc10f4389e66, a3eb1764-8c4b-456f-9968-0ddf5b081db7, c730c637-a4d0-4938-acdf-b8ae69f235f9, cb5b68f1-13cf-4b61-bf32-edfbe629026a, dff6b441-6c69-4405-9e90-e31b3ba6aeae, ecc306a9-57ad-479a-8681-f26e6c17b905, f2161cf9-5acf-4112-bc0e-13579768dfde, f522e629-b138-4955-8bb2-92d332beebad, fbef59d5-2147-4d88-ae48-b55a2c26977b, fbf2225e-0340-4647-ad9d-9ab2a808eb23]
 relations:
-  - { rel: related, target: overview/changes-031.md }
+  - { rel: related, target: overview/changes-032.md }
 ---
 
 # When the previous record still fits best
 
-[Recursion.fast · 031](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/031/)
+[Recursion.fast · 032](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/032/)
 
-**Historical comparison for [027](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-027/overview/changes-027.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 031 with 030](changes-031.md).
+**Historical comparison for [027](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-027/overview/changes-027.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 032 with 031](changes-032.md).
 
 Submissions created before **2027-01-01T08:00:00Z**. Statuses read through **2027-01-01T08:36:06Z**. Later submissions belong to a later edition. Compared with [026](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-026), eight filings entered, five were accepted and three failed. Four accepted additions reached a frontier. The fastest fit changed over five ranges on Final and eleven on Maximum.
 

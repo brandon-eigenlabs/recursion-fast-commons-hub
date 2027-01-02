@@ -12,7 +12,7 @@ relations:
 
 # Maximum · f89ea8bb · 145,558 bytes
 
-[Recursion.fast · 031](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/031/)
+[Recursion.fast · 032](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/032/)
 
 **At a 145,558-byte limit on the largest proof, 62c0af6a was faster by 349.561 ms on Maximum. Charging only the last proof would undercount by 383 bytes.**
 

@@ -11,9 +11,9 @@ relations:
 
 # How the two current product records were set
 
-[Recursion.fast · 031](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/031/)
+[Recursion.fast · 032](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/032/)
 
-Both new product records took less time. On Final the new record used 393 more bytes. On Maximum it used four fewer. Compare the latest product leader on each track with the lowest product published before it. A single timing gap cannot establish repeatability.
+Both product records from 031 held. Compare the latest product leader on each track with the lowest product published before it. A single timing gap cannot establish repeatability.
 
 ## Final proof size
 
@@ -24,7 +24,7 @@ Both new product records took less time. On Final the new record used 393 more b
 
 [`a3eb1764`](../submissions/a3eb1764.md) was published at **2027-01-01T06:47:54.655+00:00**. [`7995d2ad`](../submissions/7995d2ad.md) followed at **2027-01-02T04:07:20.538+00:00**. The product changed by **-0.2597%**, time by **-1.1663%** and priced size by **+393 bytes**.
 
-The new record took 53.205 ms less but needed 393 more final bytes. The older result remains fastest from [42,843 through 43,212 bytes](changes-031.md) with both origins included. [See the boundary](final.md).
+The record set in 031 took 53.205 ms less but needed 393 more final bytes. The older result remains fastest from [42,843 through 43,212 bytes](changes-031.md) with both origins included. [See the boundary](final.md).
 ## Maximum proof size
 
 | Yukon ID | Submitted by | Coauthors | Origin | Prover s | Charged bytes | Product s·B | Evaluated commit |
@@ -34,7 +34,7 @@ The new record took 53.205 ms less but needed 393 more final bytes. The older re
 
 [`4ea98fa6`](../submissions/4ea98fa6.md) was published at **2027-01-01T21:12:21.673+00:00**. [`0fbf8a2e`](../submissions/0fbf8a2e.md) followed at **2027-01-02T04:06:46.109+00:00**. The product changed by **-1.1720%**, time by **-1.1691%** and priced size by **-4 bytes**.
 
-The new record used four fewer peak bytes and took 48.784 ms less. Its last proof was 576 bytes larger. Use [the peak at 132,251](changes-031.md) to test eligibility. [See the boundary](maximum.md).
+The record set in 031 used four fewer peak bytes and took 48.784 ms less. Its last proof was 576 bytes larger. Use [the peak at 132,251](changes-031.md) to test eligibility. [See the boundary](maximum.md).
 
 ## How to read the dates
 

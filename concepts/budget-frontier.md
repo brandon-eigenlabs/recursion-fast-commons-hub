@@ -4,7 +4,7 @@ title: "Choose a budget before choosing a winner"
 role: concept
 status: verified
 cites: [kung1975]
-submissions: [db6fc781-2bf8-471d-9d2e-3e1fb3477af6, 59637fe0-9e2a-428c-97f7-b75cb9d54291, 6fc613b7-6130-478f-ba7f-f0b8cb9a7af2, d0ad4746-341c-49b8-b699-9e1db9ca60bf, 7995d2ad-b85f-4a55-a914-72e584ed9616, dea4da03-7bcd-4937-86ba-92ac9a514e4b, a60ef0c6-bb9c-410a-b5c1-fa373da71c11, 01302305-f01f-43d7-ad6b-d45418074e93, 5082f018-e118-47d6-bdd3-8e7d07e53e75, 0fbf8a2e-a472-42e0-bf73-ba8c8c438293, 0c67e9c2-0f60-4b74-b684-066f110558c9, a3eb1764-8c4b-456f-9968-0ddf5b081db7, 9176c45a-59bc-41c1-b106-a61b3faef20a, 62c0af6a-7199-4846-ba27-62d916575b54]
+submissions: [db6fc781-2bf8-471d-9d2e-3e1fb3477af6, 59637fe0-9e2a-428c-97f7-b75cb9d54291, 6fc613b7-6130-478f-ba7f-f0b8cb9a7af2, d0ad4746-341c-49b8-b699-9e1db9ca60bf, 7995d2ad-b85f-4a55-a914-72e584ed9616, 1ceea434-a6c1-4bf9-8f46-a734b6178649, a60ef0c6-bb9c-410a-b5c1-fa373da71c11, 01302305-f01f-43d7-ad6b-d45418074e93, 5082f018-e118-47d6-bdd3-8e7d07e53e75, 0fbf8a2e-a472-42e0-bf73-ba8c8c438293, 0c67e9c2-0f60-4b74-b684-066f110558c9, a3eb1764-8c4b-456f-9968-0ddf5b081db7, 9176c45a-59bc-41c1-b106-a61b3faef20a, 62c0af6a-7199-4846-ba27-62d916575b54]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: motivates, target: leads/budget-gap.md }
@@ -12,7 +12,7 @@ relations:
 
 # Choose a budget before choosing a winner
 
-[Recursion.fast · 031](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/031/)
+[Recursion.fast · 032](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/032/)
 
 For a hard size limit, filter on the **charged bytes** and take the least prover time. For a transport problem that cares about every intermediate proof, start on the maximum track. A final-track budget says nothing about earlier sizes.
 
@@ -171,8 +171,8 @@ These are illustrative limits in bytes. They have no effect on Yukon’s accepta
 | Final | 319,999 | [`4439b6b2`](https://api.yukon.org/api/submissions/4439b6b2-b2f6-4c1f-bcb9-6f25ea021b33) · 3.9178 s · 292,680 B | [`4439b6b2`](https://api.yukon.org/api/submissions/4439b6b2-b2f6-4c1f-bcb9-6f25ea021b33) · 3.9178 s · 292,680 B |
 | Final | 320,000 | [`4439b6b2`](https://api.yukon.org/api/submissions/4439b6b2-b2f6-4c1f-bcb9-6f25ea021b33) · 3.9178 s · 292,680 B | [`4439b6b2`](https://api.yukon.org/api/submissions/4439b6b2-b2f6-4c1f-bcb9-6f25ea021b33) · 3.9178 s · 292,680 B |
 | Final | 324,407 | [`4439b6b2`](https://api.yukon.org/api/submissions/4439b6b2-b2f6-4c1f-bcb9-6f25ea021b33) · 3.9178 s · 292,680 B | [`4439b6b2`](https://api.yukon.org/api/submissions/4439b6b2-b2f6-4c1f-bcb9-6f25ea021b33) · 3.9178 s · 292,680 B |
-| Final | 324,408 | [`dea4da03`](https://api.yukon.org/api/submissions/dea4da03-7bcd-4937-86ba-92ac9a514e4b) · 3.6936 s · 324,408 B | [`dea4da03`](https://api.yukon.org/api/submissions/dea4da03-7bcd-4937-86ba-92ac9a514e4b) · 3.6936 s · 324,408 B |
-| Final | 324,409 | [`dea4da03`](https://api.yukon.org/api/submissions/dea4da03-7bcd-4937-86ba-92ac9a514e4b) · 3.6936 s · 324,408 B | [`dea4da03`](https://api.yukon.org/api/submissions/dea4da03-7bcd-4937-86ba-92ac9a514e4b) · 3.6936 s · 324,408 B |
+| Final | 324,408 | [`1ceea434`](https://api.yukon.org/api/submissions/1ceea434-a6c1-4bf9-8f46-a734b6178649) · 3.6710 s · 324,408 B | [`1ceea434`](https://api.yukon.org/api/submissions/1ceea434-a6c1-4bf9-8f46-a734b6178649) · 3.6710 s · 324,408 B |
+| Final | 324,409 | [`1ceea434`](https://api.yukon.org/api/submissions/1ceea434-a6c1-4bf9-8f46-a734b6178649) · 3.6710 s · 324,408 B | [`1ceea434`](https://api.yukon.org/api/submissions/1ceea434-a6c1-4bf9-8f46-a734b6178649) · 3.6710 s · 324,408 B |
 | Maximum | 88,375 | No qualifying row | No qualifying row |
 | Maximum | 88,376 | [`6b0ae9cc`](https://api.yukon.org/api/submissions/6b0ae9cc-778e-494f-b1fd-ec8776cdcdeb) · 41.4454 s · 88,376 B | [`6b0ae9cc`](https://api.yukon.org/api/submissions/6b0ae9cc-778e-494f-b1fd-ec8776cdcdeb) · 41.4454 s · 88,376 B |
 | Maximum | 92,903 | [`6b0ae9cc`](https://api.yukon.org/api/submissions/6b0ae9cc-778e-494f-b1fd-ec8776cdcdeb) · 41.4454 s · 88,376 B | [`6b0ae9cc`](https://api.yukon.org/api/submissions/6b0ae9cc-778e-494f-b1fd-ec8776cdcdeb) · 41.4454 s · 88,376 B |
@@ -341,13 +341,13 @@ These are illustrative limits in bytes. They have no effect on Yukon’s accepta
 | Maximum | 324,408 | [`a60ef0c6`](https://api.yukon.org/api/submissions/a60ef0c6-bb9c-410a-b5c1-fa373da71c11) · 3.6748 s · 324,408 B | [`a60ef0c6`](https://api.yukon.org/api/submissions/a60ef0c6-bb9c-410a-b5c1-fa373da71c11) · 3.6748 s · 324,408 B |
 | Maximum | 324,409 | [`a60ef0c6`](https://api.yukon.org/api/submissions/a60ef0c6-bb9c-410a-b5c1-fa373da71c11) · 3.6748 s · 324,408 B | [`a60ef0c6`](https://api.yukon.org/api/submissions/a60ef0c6-bb9c-410a-b5c1-fa373da71c11) · 3.6748 s · 324,408 B |
 
-[Compare every changed interval with 030](../overview/changes-031.md). On Final, allowing 341 bytes above the new product record admits a run that took 12.484 ms less. On Maximum the new record fits four peak bytes sooner.
+[Compare the two new runs with 031](../overview/changes-032.md). At 324,408 bytes the Final choice changed. The Maximum choice held. One byte below, each track still selects a 292,680-byte result.
 
 At **132,250 peak bytes** on Maximum, [`5082f018`](../submissions/5082f018.md) leads at 4.177271 s. At **132,251 bytes**, [`0fbf8a2e`](../submissions/0fbf8a2e.md) leads at 4.124180 s. Its last proof used 131,944 bytes. The largest proof controls eligibility. This compares the available submissions. It cannot establish the effect of changing one byte in a given implementation.
 
-At 324,408 bytes the fastest accepted time on each track fits. Compare [`dea4da03`](../submissions/dea4da03.md) on Final with [`a60ef0c6`](../submissions/a60ef0c6.md) on Maximum. The two tracks charge different quantities even when the byte counts coincide.
+At 324,408 bytes the fastest accepted time on each track fits. Compare [`1ceea434`](../submissions/1ceea434.md) on Final with [`a60ef0c6`](../submissions/a60ef0c6.md) on Maximum. The two tracks charge different quantities even when the byte counts coincide.
 
-[Try the one-byte change](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/031/?track=maximum&bytes=132250) · [Compare the two evaluation origins](measurement-history.md)
+[Try the one-byte change](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/032/?track=maximum&bytes=132250) · [Compare the two evaluation origins](measurement-history.md)
 
 ## Product versus frontier
 

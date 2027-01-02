@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [01302305-f01f-43d7-ad6b-d45418074e93, 03136c5b-d1b8-4d32-8ca5-066a8ab71678, 0c67e9c2-0f60-4b74-b684-066f110558c9, 12f36b67-2775-46a0-96d5-8359c17d2950, 1d720036-f481-4822-895f-7b0c831aa18a, 3a2a34d9-00a0-4bb5-879b-49ebc4d661a1, 3ee65a79-3c41-4eed-b016-feac803936a1, 435efd5f-305a-412b-b242-e5dfe6dc1f99, 5082f018-e118-47d6-bdd3-8e7d07e53e75, 62c0af6a-7199-4846-ba27-62d916575b54, 6b0ae9cc-778e-494f-b1fd-ec8776cdcdeb, 87b3778d-cf8a-4347-807d-a74f85548814, 9176c45a-59bc-41c1-b106-a61b3faef20a, a3eb1764-8c4b-456f-9968-0ddf5b081db7, c730c637-a4d0-4938-acdf-b8ae69f235f9, caecb6b7-c1ed-47a0-87b6-08ccfb83e1b7, cb864195-a800-474d-8ce7-51a2774e5dcd, ce5d4a86-0ba3-45c9-8a2e-762dac361e72, ce6bc61e-ee0d-4668-95fc-53ecbace64d5, dff6b441-6c69-4405-9e90-e31b3ba6aeae, ef3866c6-a888-4128-874f-909be99997f7]
 relations:
-  - { rel: related, target: overview/changes-031.md }
+  - { rel: related, target: overview/changes-032.md }
 ---
 
 # What fits at 132,157 peak bytes?
 
-[Recursion.fast · 031](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/031/)
+[Recursion.fast · 032](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/032/)
 
-**Historical comparison for [029](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-029/overview/changes-029.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 031 with 030](changes-031.md).
+**Historical comparison for [029](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-029/overview/changes-029.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 032 with 031](changes-032.md).
 
 Submissions created before **2027-01-01T20:00:00Z**. Statuses read through **2027-01-01T20:23:54Z**. Later submissions belong to a later edition. All six new filings since [028](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-028) were accepted with native measurements. One reached the Maximum frontier and displaced two older results. The current frontiers contain 12 entries on Final and 16 on Maximum. Only Maximum changed a fastest fit.
 
