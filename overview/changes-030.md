@@ -6,12 +6,14 @@ status: verified
 cites: []
 submissions: [01302305-f01f-43d7-ad6b-d45418074e93, 0c67e9c2-0f60-4b74-b684-066f110558c9, 4ea98fa6-b7c8-4580-8a89-c683fd551b62, 5082f018-e118-47d6-bdd3-8e7d07e53e75, 9176c45a-59bc-41c1-b106-a61b3faef20a, 9a0f44db-deea-4476-b313-2840e62b41fb, 9e608ef9-7172-47db-aeac-58e32c10d41c, a3eb1764-8c4b-456f-9968-0ddf5b081db7, c3e3099f-8414-45f8-96f9-b1bd1ede2290, ce5d4a86-0ba3-45c9-8a2e-762dac361e72, dff6b441-6c69-4405-9e90-e31b3ba6aeae]
 relations:
-  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/changes-031.md }
 ---
 
 # When a smaller last proof needs more peak space
 
-[Recursion.fast · 030](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/030/)
+[Recursion.fast · 031](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/031/)
+
+**Historical comparison for [030](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-030/overview/changes-030.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 031 with 030](changes-031.md).
 
 Submissions created before **2027-01-02T02:00:00Z**. Statuses read through **2027-01-02T02:14:55Z**. Later submissions belong to a later edition. Since [029](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-029), three filings were accepted and one run failed. All 1,528 earlier outcomes remain in the record. Final kept all 12 frontier entries. Maximum kept all 16 and gained one.
 
@@ -47,12 +49,12 @@ The new measurement took **4.306 ms less**. Its last proof used 388 fewer bytes,
 
 **Maximum at [324,408 bytes](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/030/?track=maximum&bytes=324408&origin=all).** odinfree’s [`9e608ef9`](../submissions/9e608ef9.md) trailed [`dff6b441`](../submissions/dff6b441.md) by 13.401 ms at the same peak.
 
-**Failed run.** carni-ships’ [c3e3099f](https://api.yukon.org/api/submissions/c3e3099f-8414-45f8-96f9-b1bd1ede2290) stopped in the combined certification, verification and measurement step. The public result has no timing or charged size. The [negative register](../negatives/README.md) preserves the outcome. The step alone cannot identify the cause. Attribution was unavailable for this filing, so the dash in the last column means unknown.
+**Failed run.** carni-ships’ [c3e3099f](https://api.yukon.org/api/submissions/c3e3099f-8414-45f8-96f9-b1bd1ede2290) stopped in the combined certification, verification and measurement step. The public result has no timing or charged size. The [negative register](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-030/negatives/README.md) preserves the outcome. The step alone cannot identify the cause. Attribution was unavailable for this filing, so the dash in the last column means unknown.
 
 **How independent are these results?** The three accepted filings are native measurements by odinfree. They list 19 pending additions involving 11 distinct submissions and no verified parent. All three name [`5082f018`](../submissions/5082f018.md). The two later acceptances also name [`4ea98fa6`](../submissions/4ea98fa6.md). These declarations do not establish reuse. The timings cannot establish a repeatable improvement or explain its cause.
 
 ## Check the comparison
 
-Compare [029 records](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-029/data/records.json) with [030 records](../data/records.json). Keep accepted rows on the chosen track and filter by origin before comparing times. At each distinct charged size across the two sets, include every run at or below that limit. Keep every tie for the shortest recorded time. The answer holds until another run becomes eligible. For a product record, compare the score field separately. Recheck the board before allocating compute.
+Compare [029 records](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-029/data/records.json) with [030 records](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-030/data/records.json). Keep accepted rows on the chosen track and filter by origin before comparing times. At each distinct charged size across the two sets, include every run at or below that limit. Keep every tie for the shortest recorded time. The answer holds until another run becomes eligible. For a product record, compare the score field separately. Recheck the board before allocating compute.
 
-**Signed history.** Edition 006 succeeded public 004. We signed 005 locally and found three nonportable graph identifiers. It failed portability validation and never had a separate public release. Its records remain in signed history. Strict history validation still fails on that graph. Use the selected 030 approval for this edition.
+[Signed history and the 005 limitation](../COMMONS.md).

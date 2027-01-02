@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [2a186eb0-4b19-4b4a-a813-cadb4fd94700, 4a6b5bf6-8fa3-4750-b37e-49fbecba0ed5, a89c17c3-c1d4-44a9-b8f5-07827422819e, aa50fc02-6180-4815-8bc1-d1594c16c5f4, e2a865ba-eb8f-4f57-a530-bf8c730b6e78, e3d5ddc9-e751-4961-991e-d64f3d734e39, fa775574-c4e9-46cc-a011-4a7c6e20cf0e]
 relations:
-  - { rel: related, target: overview/changes-030.md }
+  - { rel: related, target: overview/changes-031.md }
 ---
 
 # Where does a tighter budget change the choice?
 
-[Recursion.fast · 030](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/030/)
+[Recursion.fast · 031](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/031/)
 
-**Historical comparison for [008](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-008/overview/changes-008.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 030 with 029](changes-030.md).
+**Historical comparison for [008](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-008/overview/changes-008.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 031 with 030](changes-031.md).
 
 Submissions created before **2026-12-26T14:00:00Z**. Statuses read through **2026-12-26T14:28:36Z**. Later submissions belong to a later edition.
 

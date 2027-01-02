@@ -6,14 +6,14 @@ status: verified
 cites: []
 submissions: [0c67e9c2-0f60-4b74-b684-066f110558c9, 16120b17-65c5-4d6c-9985-be11f4b4a33f, 1b9fb7c1-ac92-4151-9bce-22e8dd381aa4, 1f668e09-c2b8-4b48-b505-52ada836d6c3, 1f88ae36-38b1-4cbe-b196-6703a34229e6, 243c8068-d767-48ab-b701-7a7ae9c2b947, 383684f4-af47-4013-be87-204dd6d28288, 404b8f00-7d58-4272-96c8-fcc48a80e887, 47ef3996-ec60-4744-b47e-42f01e93b278, 4b896b40-8853-42d8-b45e-1bcbd2909649, 4fa8c00e-f6cf-447a-948b-688365b9d661, 54221fb3-bf4b-4e57-8b39-0f4deb40dc19, 5cbecba6-b268-4ca9-b8e9-c0100cc6fe6a, 6085e812-1318-4c59-b654-3aec7ae2d0cb, 6fc613b7-6130-478f-ba7f-f0b8cb9a7af2, 7045977d-7b83-489a-a9e3-3d69990c8de2, 740cf856-cb7e-4b1e-8936-37f397f0b979, 7446310c-c6fc-4669-ae09-56dd8a07a993, 7c843993-d586-40ba-847b-7f471b7f3955, 8089702f-f16d-485c-ae99-488e78588434, 81164e88-1652-4218-8a41-2a16be8abfe1, 89cf82ae-62fe-4859-a8c0-306c6d776ae8, 965d137d-3a3b-4062-9427-ad59b95f9ab1, 986e4ff9-b398-470b-8d35-66e46ba77469, 9983b8eb-e6d5-43d5-9b5f-79a9ff667d13, a33ca546-e924-4550-b7cc-10a29c6c4df9, a6fd2e0f-4de7-469b-b38c-56872a806297, a78f5e67-9e07-47c5-8634-ecf2dadc6e67, b7295fea-adf7-4e4d-a354-e015987b46e2, bd146d1d-d420-4446-aa49-b3400a9088de, c3d54ada-9421-4dbd-b92c-72ca902c4483, c48b6391-db61-446d-ac57-16fcaa853cbb, cf1bac4f-25f5-4302-8ebc-a34d7d1c4396, d8521b11-4bd3-45cf-93a5-c7d92089ffd1, dee3eba0-7378-415b-abc3-71e0cb08fa97, e11a0f33-3761-4f1c-a442-4bb19ab8278d, e1779e4a-f555-45b5-893d-d4044ec429a4, eafe5277-5690-410b-8973-13684a1f83d4, f7f50516-61ed-4343-bea9-3480c82ce838]
 relations:
-  - { rel: related, target: overview/changes-030.md }
+  - { rel: related, target: overview/changes-031.md }
 ---
 
 # A lower Maximum product and two faster Final choices
 
-[Recursion.fast · 030](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/030/)
+[Recursion.fast · 031](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/recursion-fast-commons-hub/editions/031/)
 
-**Historical comparison for [022](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-022/overview/changes-022.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 030 with 029](changes-030.md).
+**Historical comparison for [022](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/blob/wiki-022/overview/changes-022.md).** Results and limits below refer to that edition. Local case links open updated accounts. [Compare 031 with 030](changes-031.md).
 
 Submissions created before **2026-12-31T01:30:00Z**. Statuses read through **2026-12-31T02:21:04Z**. Later submissions belong to a later edition. Compare [021](https://github.com/brandon-eigenlabs/recursion-fast-commons-hub/tree/wiki-021) with this edition. Eligibility follows creation time. Four included measurements appeared after the 01:30 UTC cutoff on 31 December, namely [`4b896b40`](../submissions/4b896b40.md), [`965d137d`](../submissions/965d137d.md), [`c3d54ada`](../submissions/c3d54ada.md) and [`4fa8c00e`](../submissions/4fa8c00e.md). The last appeared at 02:04:29.463 UTC.
 

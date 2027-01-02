@@ -6,10 +6,10 @@
   "leads": [
     {
       "id": "budget-gap",
-      "title": "Compare Maximum results at 132,254 peak bytes",
+      "title": "Compare Maximum results at 132,250 peak bytes",
       "state": "active-lead",
-      "hypothesis": "The lowest-product entry first fits at 132,255 peak bytes. Its last proof fits at the tighter limit, but its peak exceeds it by one byte.",
-      "test_protocol": "Compare accepted native Maximum records with peaks of at most 132,254 bytes. Check the fastest fit against 5082f018 at 4.177271 s and then add one byte of budget. Use full precision and retain ties.",
+      "hypothesis": "The lowest-product entry first fits at 132,251 peak bytes. Its last proof fits at the tighter limit, but its peak exceeds it by one byte.",
+      "test_protocol": "Compare accepted native Maximum records with peaks of at most 132,250 bytes. Check the fastest fit against 5082f018 at 4.177271 s and then add one byte of budget. Use full precision and retain ties.",
       "proof_or_resource_obligation": "Preserve track, origin, credit and official verdict. Record the last size and the peak separately.",
       "stop_criteria": "A missing measurement or larger peak rules out the comparison at this limit.",
       "cites": [
@@ -17,7 +17,7 @@
       ],
       "submissions": [
         "5082f018-e118-47d6-bdd3-8e7d07e53e75",
-        "4ea98fa6-b7c8-4580-8a89-c683fd551b62"
+        "0fbf8a2e-a472-42e0-bf73-ba8c8c438293"
       ],
       "concepts": [
         "budget-frontier"
